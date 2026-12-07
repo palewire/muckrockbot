@@ -799,14 +799,14 @@
     "user": 256,
     "agency": 6,
     "slug": "uss-liberty-mdr-of-cia-document-the-israeli-attack-on-the-uss-liberty",
-    "status": "submitted",
+    "status": "processed",
     "embargo_status": "public",
     "datetime_submitted": "2026-12-05T21:35:36.896623",
     "datetime_done": null,
     "datetime_updated": "2026-12-05T21:35:37.679071",
     "date_due": "2027-01-05",
     "date_embargo": null,
-    "date_followup": null,
+    "date_followup": "2027-01-05",
     "days_until_due": null,
     "disable_autofollowups": false,
     "price": "0.00",
@@ -827,10 +827,10 @@
         "thanks": false,
         "full_html": false,
         "communication": "December 5, 2026\r\n\r\nCentral Intelligence Agency\r\nAttn: Mandatory Declassification Review\r\nInformation Management Services\r\nWashington, DC 20505\r\n\r\nSUBJECT: Mandatory Declassification Review (MDR) Request\r\n\r\nI am a survivor of the June 8, 1967 IDF attack on the USS Liberty and serve my shipmates as Vice President and Historian of the USS Liberty Veterans Association [https://ussliberty.org]\r\n\r\nPursuant to Executive Order 13526, Section 3.5\r\n\r\nDear Mandatory Declassification Review Officer:\r\n\r\nThis is a formal request for a Mandatory Declassification Review (MDR) under the provisions of Section 3.5 of Executive Order 13526 (\"Classified National Security Information\"), 32 C.F.R. Part 1908, and all applicable federal declassification directives.\r\n\r\nI am requesting a line-by-line declassification review of the following CIA document, which is currently publicly accessible in the CIA FOIA Electronic Reading Room only in a redacted format:\r\n\r\n1. IDENTIFICATION OF DOCUMENT:\r\n   - Document ID: DOC_0001359216\r\n   - Document URL: https://www.cia.gov/readingroom/docs/DOC_0001359216.pdf\r\n   - Title / Subject: The Israeli Attack on the USS Liberty\r\n   - Originating Office: Central Intelligence Agency, Directorate of Intelligence\r\n   - Document Date: June 13, 1967\r\n   - Page Count: 11 pages (plus cover/index sheets)\r\n   - Current Classification Marking: Declassified with Redactions (Original Classification: SECRET / SENSITIVE)\r\n\r\n2. SPECIFIC SCOPE OF REVIEW:\r\n   This request seeks the declassification of all redacted text, marginalia, paragraph classifications, names, routing symbols, and administrative markings withheld in the current public release of Document DOC_0001359216. \r\n\r\n   Specifically:\r\n\r\n   - Paragraphs and sentences concerning operational assessments of the Israeli reconnaissance overflights on the morning of June 8, 1967.\r\n   - Analysis of Israeli military command, control, and tracking procedures.\r\n   - Any redactions made under Exemptions (b)(1) or (b)(3) where the passage of time (nearly 60 years) renders the underlying intelligence sources and methods no longer vulnerable to unauthorized disclosure.\r\n\r\n3. LEGAL BASIS & PASSAGE OF TIME:\r\n\r\n   Under E.O. 13526, Section 3.5(a), information is subject to mandatory review if the request describes the document with sufficient specificity and the document is not exempt from review under Section 3.5(b). The document specified above meets all criteria for specificity.\r\n   \r\n   Furthermore, given that this document is well beyond the 25-year and 50-year automatic declassification benchmarks, any continued redaction must meet the strict, exceptional withholding standards established under Section 3.3 of the Order. Disclosure of the historical analysis contained in this 1967 memorandum would cause no current identifiable harm to the national security of the United States.\r\n\r\n4. NOTIFICATION & APPEAL:\r\n   Pursuant to 32 C.F.R. \u00a7 1908.23, I look forward to receiving your initial determination within the designated regulatory timeframe. In the event that any portion of this document is denied declassification, please cite the specific exemption claimed under E.O. 13526 for each withheld line or section, and advise me of the administrative appeal procedures available under the Order.\r\n\r\nThank you for your assistance and service in processing this review.\r\n\r\nSincerely,\r\n\r\nJoe Meadors\r\nHistorian & Member, Board of Directors, USS Liberty Veterans Association\r\n4322 Wood River Drive\r\nCorpus Christi, TX 78410-5643\r\nEmail: joe@ussliberty.com\r\nPhone: 361-215-5213",
-        "status": null,
+        "status": "processed",
         "likely_foia": null,
         "files": [],
-        "delivered": "none"
+        "delivered": "portal"
       }
     ]
   },
@@ -2523,14 +2523,14 @@
     "user": 351,
     "agency": 6,
     "slug": "cia-mdr-memorandum-for-the-record-morning-meeting-of-31-january-1969-crest-document-number-cia-rdp80r01284a001800080077-6",
-    "status": "submitted",
+    "status": "processed",
     "embargo_status": "public",
     "datetime_submitted": "2026-12-03T14:31:38.378405",
     "datetime_done": null,
     "datetime_updated": "2026-12-03T14:31:38.470917",
     "date_due": "2027-01-04",
     "date_embargo": null,
-    "date_followup": null,
+    "date_followup": "2027-01-04",
     "days_until_due": null,
     "disable_autofollowups": false,
     "price": "0.00",
@@ -2548,7 +2548,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Freedom of Information Act, I hereby request the following records:\r\n\r\nPursuant to Section 3.5 of Executive Order 13526 and 32 C.F.R. Part 1908, I request a Mandatory Declassification Review of the following document:\r\n\r\n\u2022 Title: Memorandum for the Record, \"Morning Meeting of 31 January 1969,\" signed by L. K. White, Executive Director-Comptroller\r\n\u2022 CREST document number: CIA-RDP80R01284A001800080077-6\r\n\u2022 Date: 31 January 1969\r\n\u2022 Length: 4 pages\r\n\u2022 Current status: Released in part (RIPPUB). The pages are stamped \"Approved For Release 2007/01/17.\" CREST metadata gives a release date of July 10, 2006.\r\n\r\nI attach the released version. I ask for a new, line-by-line review of each of the 14 portions withheld under the \"25X1\" marking, and for the release of every reasonably segregable portion that no longer meets the standards for classification.\r\n\r\n1. The governing standard has changed since the last review.\r\n\r\nThis document is now more than 57 years old. It was last reviewed in 2006\u20132007 under the 25-year automatic declassification exemptions of E.O. 12958. The \"25X1\" marking reflects that era's broad category covering intelligence sources and methods. E.O. 13526 \u00a73.3(h)(1) now requires that information more than 50 years old be declassified unless its release would clearly and demonstrably be expected to reveal (a) the identity of a confidential human source or a human intelligence source, or (b) key design concepts of weapons of mass destruction. Any information still withheld must therefore be justified under 50X1-HUM or 50X2-WMD, or under a 75-year exemption approved by the ISCAP under \u00a73.3(h)(2). The 2007 \"25X1\" determinations cannot simply be carried forward.\r\n\r\n2. Several redactions plainly fall outside any surviving exemption.\r\n\r\n\u2022 The Washington Post passage (p. 1). The memo records that E. Drexel Godfrey, Jr., then Director of Current Intelligence, \"called attention to today's Washington Post article on the 22 January attempted Kremlin assassination.\" Roughly four lines that follow are withheld. The article itself, Anatole Shub's \"Disguised Army Officer Is Described As Attempted Assassin in Kremlin\" (Washington Post, January 31, 1969, pp. A1, A14), is released in full as page 4 of this same document. The January 22, 1969 shooting at the Borovitsky Gate has been publicly documented for decades: the gunman was identified, and the Soviet government itself publicly characterized the incident. A senior analyst's remarks about a published newspaper story, made at a routine staff meeting 57 years ago, cannot plausibly identify a living human source. If any discrete phrase genuinely meets the \u00a73.3(h)(1) standard, I ask that only that phrase be withheld and that the rest of the paragraph be released.\r\n\r\n\u2022 The signature block (p. 3). The box redacted above the typed name \"L. K. White\" appears to hold only his signature. Lawrence K. White was the Agency's publicly acknowledged Executive Director-Comptroller. He died in 2006, and CIA has published an extensive interview with him in Studies in Intelligence. His signature on an internal memo reveals no source or method.\r\n\r\n\u2022 Header and footer boxes (pp. 1\u20133). Six redactions sit in the header and footer margins next to the document control number. They appear to be copy numbers, control numbers, or routing marks. Administrative markings from 1969 reveal no human source.\r\n\r\n\u2022 The briefing reference (p. 1). \"Colonel Abe Lincoln will be briefed this morning [redacted].\" If this hides a program or compartment name, the Agency has long since officially acknowledged and declassified the 1960s overhead reconnaissance and compartmented control systems. If it hides a person's name, see the next point.\r\n\r\n3. Personnel names should be addressed under the correct authority.\r\n\r\nThe name redacted on page 2 (\"Maury observed that he and [redacted] will be briefing Senator Stennis\") almost certainly belongs to a CIA officer, not a human intelligence source. Names of Agency personnel are not classified information under \u00a73.3(h)(1). If CIA intends to withhold a name, it should cite the statutory authority it relies on, such as 50 U.S.C. \u00a73507, rather than a classification exemption. Even under that authority, I ask CIA to consider that a senior official who briefed the chairman of the Senate Armed Services Committee in 1969 is very probably deceased, and that the role was public.\r\n\r\n4. Remaining redactions (p. 2).\r\n\r\nFor the four blocks withheld on page 2, I ask for a line-by-line review. Each block should be released except for the specific words or phrases that meet the current \u00a73.3(h)(1) standard.\r\n\r\n5. Item-by-item explanation.\r\n\r\nFor each portion that remains withheld after review, please identify (a) its page and position, (b) the specific provision of E.O. 13526 or the statute relied on, and (c) a brief explanation of why release would clearly and demonstrably reveal a human source or other protected information, as the 50-year standard requires.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 20 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nRobert Delaware",
-        "status": null,
+        "status": "processed",
         "likely_foia": null,
         "files": [
           {
@@ -2562,7 +2562,7 @@
             "pages": 4
           }
         ],
-        "delivered": "none"
+        "delivered": "portal"
       }
     ]
   },
@@ -2630,14 +2630,14 @@
     "user": 351,
     "agency": 6,
     "slug": "cia-mandatory-declassification-review-information-on-assassinations-c05673382",
-    "status": "submitted",
+    "status": "processed",
     "embargo_status": "public",
     "datetime_submitted": "2026-12-03T14:06:44.402837",
     "datetime_done": null,
     "datetime_updated": "2026-12-03T14:06:44.554401",
     "date_due": "2027-01-04",
     "date_embargo": null,
-    "date_followup": null,
+    "date_followup": "2027-01-04",
     "days_until_due": null,
     "disable_autofollowups": false,
     "price": "0.00",
@@ -2657,7 +2657,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Freedom of Information Act, I hereby request the following records:\r\n\r\nThis is a request for Mandatory Declassification Review (MDR) under Section 3.5 of Executive Order 13526 and 32 C.F.R. Part 1908. It is not a FOIA request. Please do not convert it to one.\r\n\r\nI request declassification review of the redacted portions of the following document:\r\n\r\nTitle: Information on Assassinations\r\nDocument number: C05673382 (2 pages)\r\nReleased: November 2024, in FOIA case F-2016-00959\r\nLocation: https://www.cia.gov/readingroom/document/05673382\r\nDate: undated. Internal evidence (Vlasov is described as current Minister of Internal Affairs) places it in 1986.\r\n\r\nPortions requested:\r\n\r\nPage 1: the text withheld under (b)(1) and (b)(3) after \"...one in Moscow near the Kremlin in 1969 that was observed by many;\". This describes the second attempt on Leonid Brezhnev's life.\r\nPage 1: the bullet withheld under (b)(1) and (b)(3) after the entry on Latvian First Secretary Voss.\r\n\r\nI do not seek the classification control markings next to the page banners.\r\n\r\nGrounds for review:\r\n\r\nAge. This information is about 40 years old. It concerns events of 1969\u20131986 in a state that ceased to exist in 1991. If it remains classified, please identify the specific exemption under Section 3.3(b) of E.O. 13526 that applies.\r\n\r\nThe CIA has already officially released the substance. In \"USSR: Gorbachev Assassination Attempt Rumored\" (25 September 1986; CIA-RDP91B00874R000100280010-1, released 2012), the CIA released a table listing two attempts on Brezhnev, in 1969 and 1977. That table also lists one attempt against the Lithuanian First Secretary, in 1976. The National Intelligence Council memorandum Dimensions of Civil Unrest in the Soviet Union (1983, released 1994) refers to \"two attempts in 1971 and 1977\" on Brezhnev, and names the Lithuanian First Secretary, P. Grishkavichyus, as a target in 1976. The year, the number of attempts and the targets are therefore already public by the CIA's own release.\r\n\r\nRelease of the event would cause no identifiable damage. Every Soviet official named in this document is deceased. That includes Leonid Brezhnev (d. 1982), Boris Yeltsin (d. 2007), Eduard Shevardnadze (d. 2014), Karl Vaino (d. 2022), Augusts Voss (d. 1994) and Aleksandr Vlasov (d. 2002). A Brezhnev-era threat is also described in Russian-language published sources. Former KGB Ninth Directorate deputy chief M. S. Dokuchaev described a planned sniper attack on Brezhnev during his June 1977 Paris visit in Moskva. Kreml'. Okhrana (Moscow: Biznes-Press, 1995; ISBN 5-7004-0004-9). If the withheld text describes that episode, its substance has been public for three decades.\r\n\r\nSegregability. In the released portions, each entry ends with a short note of its sourcing. If any part of the withheld text identifies a source or method that still requires protection, I ask that only that part be redacted. Please release the description of each incident, including the date, location and nature of the attempt.\r\n\r\nPublic interest. I ask that this request be considered under Section 3.1(d) of E.O. 13526. The document is cited in public historical research on political violence in the late Soviet Union.\r\n\r\nIf any portion remains withheld, please give the classification category and exemption authority for each redaction, and tell me my appeal rights, including appeal to the Interagency Security Classification Appeals Panel.\r\n\r\nThank you for the agency's commitment to transparency on historical issues.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 20 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nRobert Delaware",
-        "status": null,
+        "status": "processed",
         "likely_foia": null,
         "files": [
           {
@@ -2671,7 +2671,7 @@
             "pages": 2
           }
         ],
-        "delivered": "none"
+        "delivered": "portal"
       }
     ]
   },

@@ -405,7 +405,7 @@
     "datetime_updated": "2026-12-08T12:17:09.152374",
     "date_due": "2026-12-10",
     "date_embargo": null,
-    "date_followup": "2026-12-11",
+    "date_followup": "2026-12-23",
     "days_until_due": null,
     "disable_autofollowups": false,
     "price": "0.00",
@@ -439,7 +439,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "This is to acknowledge receipt of your below request.  It has been forwarded to the best of our ability in order to identify any responsive records.  We are unable to estimate either the timeline or cost of production at this initial stage.  Further communication regarding this request will come either from this Unit or the City of Savannah Clerk of Council's office.\r\n\r\nJ. Brian Dale, J.D.\r\nOpen Records Response Supervisor\r\nSavannah Police Department\n",
-        "status": null,
+        "status": "processed",
         "likely_foia": null,
         "files": [],
         "delivered": "email"

@@ -456,7 +456,7 @@
     "date_embargo": null,
     "date_followup": "2027-01-12",
     "days_until_due": null,
-    "disable_autofollowups": false,
+    "disable_autofollowups": true,
     "price": "0.00",
     "tracking_id": "",
     "tags": [],

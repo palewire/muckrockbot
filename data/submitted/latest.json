@@ -47,14 +47,14 @@
     "user": 196395,
     "agency": 45286,
     "slug": "ice-communications-with-bozeman-city-commission",
-    "status": "submitted",
+    "status": "processed",
     "embargo_status": "public",
     "datetime_submitted": "2026-12-13T19:26:38.686565",
     "datetime_done": null,
     "datetime_updated": "2026-12-13T19:26:38.777300",
     "date_due": null,
     "date_embargo": null,
-    "date_followup": null,
+    "date_followup": "2027-03-14",
     "days_until_due": null,
     "disable_autofollowups": false,
     "price": "0.00",
@@ -72,10 +72,10 @@
         "thanks": false,
         "full_html": false,
         "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Montana Freedom of Information Act, I hereby request the following records:\r\n\r\nText Messages, Call Logs, Emails, and Memos \r\n\r\nbetween anyone representing the Immigration and Customs Enforcement agency and the city commission of Bozeman:\r\n\r\nJoey Morrison\r\nDouglas Fischer\r\nJennifer Madgic\r\nEmma Bode\r\nAlison Sweeney \r\n\r\nfrom the dates of January 1st 2026 and the date this request is processed.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 business days.\r\n\r\nSincerely,\r\n\r\nShelby Huston",
-        "status": null,
+        "status": "processed",
         "likely_foia": null,
         "files": [],
-        "delivered": "none"
+        "delivered": "portal"
       }
     ]
   },

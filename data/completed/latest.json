@@ -2610,36 +2610,6 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1456155,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982561-complaint_processing_procedures_july2022pdf_2023-05-12_brighton_area_schools_redactedpdf",
-            "pages": 5
-          },
-          {
-            "id": 1456151,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
-            "pages": 2
-          },
-          {
-            "id": 1456152,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
-            "pages": 1
-          },
-          {
             "id": 1456154,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_13_Brighton_Area_Schools_OCR_15-23-1267.pdf",
             "datetime": "2026-12-11T17:00:54.486403",
@@ -2658,6 +2628,36 @@
             "description": "",
             "doc_id": "28982563-2023_5_15_2021-22_crdc_registration_complete__brighton_area_schools_2606870pdf",
             "pages": 1
+          },
+          {
+            "id": 1456152,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
+            "pages": 1
+          },
+          {
+            "id": 1456155,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982561-complaint_processing_procedures_july2022pdf_2023-05-12_brighton_area_schools_redactedpdf",
+            "pages": 5
+          },
+          {
+            "id": 1456151,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
+            "pages": 2
           }
         ],
         "delivered": "web"
@@ -4154,6 +4154,286 @@
     ]
   },
   {
+    "id": 221121,
+    "title": "Historical Investigative Records / Cross-Shared New York State Police Intelligence",
+    "username": "Buffalo",
+    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/historical-investigative-records-cross-shared-new-york-state-police-intelligence-221121/",
+    "user": 109997,
+    "agency": 10,
+    "slug": "historical-investigative-records-cross-shared-new-york-state-police-intelligence",
+    "status": "done",
+    "embargo_status": "public",
+    "datetime_submitted": "2026-09-17T11:46:50.525685",
+    "datetime_done": "2026-12-11T12:43:57.130555",
+    "datetime_updated": "2026-12-11T12:43:57.130555",
+    "date_due": "2026-10-16",
+    "date_embargo": null,
+    "date_followup": null,
+    "days_until_due": null,
+    "disable_autofollowups": false,
+    "price": "0.00",
+    "tracking_id": "1758360-000",
+    "tags": [],
+    "communications": [
+      {
+        "foia": 221121,
+        "from_user": 109997,
+        "to_user": 9555,
+        "subject": "Freedom of Information Act Request: Historical Investigative Records / Cross-Shared New York State Police Intelligence",
+        "datetime": "2026-09-17T11:46:50.644499",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Freedom of Information Act, I hereby request the following records:\r\n\r\nTARGET SUBJECT: Stefano Magaddino (Date of Birth: October 14, 1891 | Date of Death: July 19, 1974)\r\nLOCATION OF RECORDS: FBI Headquarters & FBI Buffalo Field Office\r\n\r\nTo Whom It May Concern,\r\n\r\nThis is a request under the Freedom of Information Act (5 U.S.C. \u00a7 552). \r\n\r\nI am requesting copies of all historical investigative files, intelligence briefs, memos, and indexed records maintained by the FBI Headquarters and the Buffalo Field Office concerning Stefano Magaddino, specifically covering the timeframe of 1957 through 1970.\r\n\r\nI specifically request the inclusion of all cross-shared intelligence, logs, transcripts, translations, and summaries provided to the FBI by the New York State Police Bureau of Criminal Investigation (BCI) / \"Forest Avenue\" undercover squad in Buffalo, New York working as an intelligence unit for the New York State Police. The \"Forest Avenue Boys\" were the NYSP department's precursor to their New York State Police Organized Crime Task Force. \r\n\r\nBecause the subject, Stefano Magaddino, passed away in 1974, individual privacy exemptions under 5 U.S.C. \u00a7 552(b)(7)(C) no longer apply. \r\n\r\nIn addition to conducting this search for records at the FBI Field Office in Buffalo, NY, please conduct an additional search of the Central Records System, including but not limited to the Electronic Surveillance (ELSUR) Indices, the Microphone Surveillance (MISUR) Indices, the Physical Surveillance (FISUR) Indices, and the Technical Surveillance (TESUR) Indices, for both main-file records and cross-reference records for all relevant names, individuals, agencies and companies at FBI Headquarters. \r\n\r\nPlease also conduct a search for records at the Alexandria Records Center.\r\n\r\nIf any potentially responsive records have been destroyed and/or transferred to NARA, then I request copies of the destruction or transfer slips as well as any other documentation relating to, mentioning or describing said transfer or destruction, to include but not be limited to confirmation that the Bureau has no other copies of said records.\r\n\r\nIf previously released records are available, then I request a rolling release consisting of those records while additional records are located and processed for release.\r\n\r\nFEE WAIVER REQUEST:\r\nI request a waiver of all search and duplication fees because the disclosure of this information is in the public interest. It is likely to contribute significantly to public understanding of the historical operations of organized crime and mid-century law enforcement coordination in Western New York. These records are strictly for historical research purposes and not for commercial use.\r\n\r\nIf this request is denied in whole or in part, please justify all deletions by reference to specific exemptions of the Act. Thank you for your assistance.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 20 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nMob",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIPA Authorization Request",
+        "datetime": "2026-09-20T23:36:33.095379",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "You have successfully requested access to FBI's eFOIPA website.\r\n\r\nPlease access the efoia.fbi.gov by following this temporary authorization url:\r\n<https://efoia.fbi.gov/authorize/1cbfb5bde73c8a5fc935929a928a301d9870180ec3c21a3362>.",
+        "status": "submitted",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIA Request Received",
+        "datetime": "2026-09-20T23:40:47.699402",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "# Individual Information\r\n\r\nPrefix\r\n\r\nFirst Name\r\n\r\nMob\r\n\r\nMiddle Name\r\n\r\nLast Name\r\n\r\nMob\r\n\r\nSuffix\r\n\r\nEmail\r\n\r\n221121-14768618@requests.muckrock.com\r\n\r\nPhone\r\n\r\nLocation\r\n\r\nUnited States\r\n\r\n# Domestic Address\r\n\r\nAddress Line 1\r\n\r\nMuckRock News DEPT MR 221121\r\n\r\nAddress Line 2\r\n\r\n263 Huntington Ave\r\n\r\nCity\r\n\r\nBoston\r\n\r\nState\r\n\r\nMassachusetts\r\n\r\nPostal\r\n\r\n02115\r\n\r\n# Agreement to Pay\r\n\r\nHow you will pay\r\n\r\nI am requesting a fee waiver for my request and have reviewed the FOIA\r\nreference guide. If my fee waiver is denied, I would like to limit my request\r\nto the two free hours of searching and 100 duplicated pages.\r\n\r\n# Proof Of Affiliation for Fee Waiver\r\n\r\nWaiver Explanation\r\n\r\nI request a waiver of all search and duplication fees because the disclosure\r\nof this information is in the public interest. It is likely to contribute\r\nsignificantly to public understanding of the historical operations of\r\norganized crime and mid-century law enforcement coordination in Western New\r\nYork. These records are strictly for historical research purposes and not for\r\ncommercial use. If this request is denied in whole or in part, please justify\r\nall deletions by reference to specific exemptions of the Act. Thank you for\r\nyour assistance. The requested documents will be made available to the general\r\npublic, and this request is not being made for commercial purposes.\r\n\r\nDocumentation Files\r\n\r\n# Deceased Individual\r\n\r\nPrefix\r\n\r\nFirst Name\r\n\r\nStefano\r\n\r\nMiddle Name\r\n\r\nLast Name\r\n\r\nMagaddino\r\n\r\nSuffix\r\n\r\nARN\r\n\r\nSSN\r\n\r\nFBI Number\r\n\r\nDate of Birth\r\n\r\n1891/10/14\r\n\r\nPlace of Birth\r\n\r\nDate of Death\r\n\r\n1974/07/19\r\n\r\nAdditional Information\r\n\r\nTo Whom It May Concern: Pursuant to the Freedom of Information Act, I hereby request the following records: TARGET SUBJECT: Stefano Magaddino (Date of Birth: October 14, 1891 | Date of Death: July 19, 1974) LOCATION OF RECORDS: FBI Headquarters & FBI Buffalo Field Office To Whom It May Concern, This is a request under the Freedom of Information Act (5 U.S.C. \u00a7 552). I am requesting copies of all historical investigative files, intelligence briefs, memos, and indexed records maintained by the FBI Headquarters and the Buffalo Field Office concerning Stefano Magaddino, specifically covering the timeframe of 1957 through 1970. I specifically request the inclusion of all cross-shared intelligence, logs, transcripts, translations, and summaries provided to the FBI by the New York State Police Bureau of Criminal Investigation (BCI) / \"Forest Avenue\" undercover squad in Buffalo, New York working as an intelligence unit for the New York State Police. The \"Forest Avenue Boys\" were the NYSP department's precursor to their New York State Police Organized Crime Task Force. Because the subject, Stefano Magaddino, passed away in 1974, individual privacy exemptions under 5 U.S.C. \u00a7 552(b)(7)(C) no longer apply. In addition to conducting this search for records at the FBI Field Office in Buffalo, NY, please conduct an additional search of the Central Records System, including but not limited to the Electronic Surveillance (ELSUR) Indices, the Microphone Surveillance (MISUR) Indices, the Physical Surveillance (FISUR) Indices, and the Technical Surveillance (TESUR) Indices, for both main-file records and cross-reference records for all relevant names, individuals, agencies and companies at FBI Headquarters. Please also conduct a search for records at the Alexandria Records Center. If any potentially responsive records have been destroyed and/or transferred to NARA, then I request copies of the destruction or transfer slips as well as any other documentation relating to, mentioning or describing said transfer or destruction, to include but not be limited to confirmation that the Bureau has no other copies of said records. If previously released records are available, then I request a rolling release consisting of those records while additional records are located and processed for release. FEE WAIVER REQUEST: I request a waiver of all search and duplication fees because the disclosure of this information is in the public interest. It is likely to contribute significantly to public understanding of the historical operations of organized crime and mid-century law enforcement coordination in Western New York. These records are strictly for historical research purposes and not for commercial use. If this request is denied in whole or in part, please justify all deletions by reference to specific exemptions of the Act. Thank you for your assistance. Sincerely, Mob\r\n\r\nSupporting documentation\r\n\r\n**\r\n\r\nPlease be advised that efoia@subscriptions.fbi.gov is a no-reply email\r\naddress. Questions regarding your FOIA request may be directed to\r\nfbi.foia@fbi.gov. If you have received a FOIPA request number, please include\r\nthis in all correspondence concerning your request. Please note eFOIPA\r\nrequests are processed in the order that they are received. If you have not\r\nreceived a FOIPA request number, your request is in the process of being\r\nopened at which time it will be assigned a FOIPA request number and\r\ncorrespondence will be forthcoming.\r\n\r\n**\r\n\r\nUpon receipt of your FOIPA request number, you may check the status of your\r\nFOIPA request on the FBI\u2019s electronic FOIA Library (The Vault) on the FBI\u2019s\r\npublic website, http://vault.fbi.gov by clicking on the \u2018Check Status of Your\r\nFOI/PA Request tool\u2019 link. Status updates are performed on a weekly basis. If\r\nyou receive a comment that your FOIPA request number was not located in the\r\ndatabase, please check back at a later date.\r\n\r\n",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIA files available",
+        "datetime": "2026-09-25T09:09:21.840004",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "There are eFOIA files available for you to download.",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1428200,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/09/25/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_D165966252.pdf",
+            "datetime": "2026-09-25T09:09:22.857335",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_D165966252",
+            "source": "FBI FOIA Portal",
+            "description": "",
+            "doc_id": "28685967-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_d165966252",
+            "pages": 2
+          }
+        ],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIA files available",
+        "datetime": "2026-12-11T09:03:28.034019",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "There are eFOIA files available for you to download.",
+        "status": "done",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1456233,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008906.pdf",
+            "datetime": "2026-12-13T23:04:02.647546",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008906",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984956-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008906",
+            "pages": 5
+          },
+          {
+            "id": 1456234,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008218.pdf",
+            "datetime": "2026-12-13T23:04:09.582140",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008218",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984957-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008218",
+            "pages": 276
+          },
+          {
+            "id": 1456235,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008217.pdf",
+            "datetime": "2026-12-13T23:04:10.733468",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008217",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984958-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008217",
+            "pages": 394
+          },
+          {
+            "id": 1456236,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008215.pdf",
+            "datetime": "2026-12-13T23:04:15.329041",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008215",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984959-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008215",
+            "pages": 694
+          },
+          {
+            "id": 1456237,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008213_rnVMyVp.pdf",
+            "datetime": "2026-12-13T23:04:19.133315",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008213_rnVMyVp",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984960-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008213_rnvmyvp",
+            "pages": 399
+          }
+        ],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIA files available",
+        "datetime": "2026-12-11T09:08:21.039061",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "There are eFOIA files available for you to download.",
+        "status": "done",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1456231,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008214_1.pdf",
+            "datetime": "2026-12-13T22:44:41.232990",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008214_1",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984952-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008214_1",
+            "pages": 226
+          }
+        ],
+        "delivered": "portal"
+      },
+      {
+        "foia": 221121,
+        "from_user": 9555,
+        "to_user": 109997,
+        "subject": "eFOIA files available",
+        "datetime": "2026-12-11T12:43:57.130555",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "There are eFOIA files available for you to download.",
+        "status": "done",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1456224,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008214.pdf",
+            "datetime": "2026-12-13T22:38:20.767389",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008214",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984945-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008214",
+            "pages": 226
+          },
+          {
+            "id": 1456225,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008212.pdf",
+            "datetime": "2026-12-13T22:38:27.453067",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008212",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984946-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008212",
+            "pages": 615
+          },
+          {
+            "id": 1456226,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008211.pdf",
+            "datetime": "2026-12-13T22:38:33.582299",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008211",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984947-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008211",
+            "pages": 515
+          },
+          {
+            "id": 1456227,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008210.pdf",
+            "datetime": "2026-12-13T22:38:40.033981",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008210",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984948-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008210",
+            "pages": 673
+          },
+          {
+            "id": 1456228,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008208.pdf",
+            "datetime": "2026-12-13T22:38:42.865561",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008208",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984949-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008208",
+            "pages": 565
+          },
+          {
+            "id": 1456229,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008206.pdf",
+            "datetime": "2026-12-13T22:38:45.323137",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008206",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984950-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008206",
+            "pages": 280
+          },
+          {
+            "id": 1456230,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/13/E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008213.pdf",
+            "datetime": "2026-12-13T22:38:48.288073",
+            "title": "E13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_Q345619_R483344_D166008213",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28984951-e13813dc43c5a22da40a5bb44deb3a286f184c6210d04c87263_q345619_r483344_d166008213",
+            "pages": 399
+          }
+        ],
+        "delivered": "portal"
+      }
+    ]
+  },
+  {
     "id": 224416,
     "title": "Parole Board Member Terms and Salaries (New York Board Of Parole)",
     "username": "jacobwourms",
@@ -4473,6 +4753,22 @@
         "autogenerated": false,
         "thanks": false,
         "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPlease know we have started processing a check for this request fee. A check will be sent out within the next couple of days to Sandy City, Records Specialist, 10000 S. Centennial Pkwy., Sandy, UT 84070.\r\n\r\nThank you.",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 225229,
+        "from_user": 194233,
+        "to_user": 78599,
+        "subject": "RE: Government Records Access and Management Act Request: Sandy BAM",
+        "datetime": "2026-11-26T04:16:21",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
         "communication": "To Whom It May Concern:\r\n\r\nPlease find enclosed a check for $18.00 to satisfy the fee associated with the attached public records request.\r\n\r\nThank you.",
         "status": null,
         "likely_foia": null,
@@ -4489,22 +4785,6 @@
           }
         ],
         "delivered": "mail"
-      },
-      {
-        "foia": 225229,
-        "from_user": 194233,
-        "to_user": 78599,
-        "subject": "RE: Government Records Access and Management Act Request: Sandy BAM",
-        "datetime": "2026-11-26T04:16:21",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPlease know we have started processing a check for this request fee. A check will be sent out within the next couple of days to Sandy City, Records Specialist, 10000 S. Centennial Pkwy., Sandy, UT 84070.\r\n\r\nThank you.",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
       },
       {
         "foia": 225229,
@@ -10233,13 +10513,13 @@
         "foia": 227286,
         "from_user": null,
         "to_user": null,
-        "subject": "Welcome to Contact Henderson",
+        "subject": "Your request efm 26-900264 has been received - City of Henderson",
         "datetime": "2026-11-18T03:50:07",
         "response": true,
         "autogenerated": false,
         "thanks": false,
         "full_html": false,
-        "communication": "Dear Shawn  Segal, \r\nThank you for becoming a member of Contact Henderson. \r\nBelow, is your \"TEMPORARY\" Username and Password. After\u00a0you log into Contact Henderson, click on \"My Profile\" to change your TEMPORARY password. \r\nAfter you have made the change, you can then use your username and password any time you would like to send additional requests to Contact Henderson through our website,\u00a0cityofhenderson.com or ContactHenderson.com \r\nIn order to login use the following information: \r\nUsername: 227286-88745444@requests.muckrock.com \r\nPassword: darkgreen5038 \r\nYou can use our website 24 hours a day, seven days a week to track the status of your letter and any replies issued. \r\nhttps://clients.comcate.com/login.php?id=90&destination=%2Fmyfeedback.php CSC",
+        "communication": "Dear Shawn  Segal, \r\n\r\nThank you for your Request/Question (ask for service/repair, or inquire about something) received on 11/18/2026 regarding Records Requests>Request Traffic, Incident or Police Reports. It has been assigned ID# efm 26-900264. \r\n\r\nYou will receive a response to your Request/Question (ask for service/repair, or inquire about something) within seven days. If you should have any further questions please feel free to contact us again and refer to the identification number above. \r\n\r\nBelow is a link to your case in Contact Henderson. You may access your case(s) at any time when logging into Contact Henderson. You may add additional information or view any correspondence on the case with the City of Henderson. If you need to retrieve your Username and Password, please click on the \"Lost your password\" link, from the Contact Henderson-City of Henderson Login page (link below), and the information will be sent to your registered email address. \r\n\r\nhttps://clients.comcate.com/myfeedbackView.php?view=2404650&id=90 \r\n\r\nSincerely, \r\nCity of Henderson \r\nhttp://www.cityofhenderson.com",
         "status": "processed",
         "likely_foia": 227286,
         "files": [],
@@ -10249,13 +10529,13 @@
         "foia": 227286,
         "from_user": null,
         "to_user": null,
-        "subject": "Your request efm 26-900264 has been received - City of Henderson",
+        "subject": "Welcome to Contact Henderson",
         "datetime": "2026-11-18T03:50:07",
         "response": true,
         "autogenerated": false,
         "thanks": false,
         "full_html": false,
-        "communication": "Dear Shawn  Segal, \r\n\r\nThank you for your Request/Question (ask for service/repair, or inquire about something) received on 11/18/2026 regarding Records Requests>Request Traffic, Incident or Police Reports. It has been assigned ID# efm 26-900264. \r\n\r\nYou will receive a response to your Request/Question (ask for service/repair, or inquire about something) within seven days. If you should have any further questions please feel free to contact us again and refer to the identification number above. \r\n\r\nBelow is a link to your case in Contact Henderson. You may access your case(s) at any time when logging into Contact Henderson. You may add additional information or view any correspondence on the case with the City of Henderson. If you need to retrieve your Username and Password, please click on the \"Lost your password\" link, from the Contact Henderson-City of Henderson Login page (link below), and the information will be sent to your registered email address. \r\n\r\nhttps://clients.comcate.com/myfeedbackView.php?view=2404650&id=90 \r\n\r\nSincerely, \r\nCity of Henderson \r\nhttp://www.cityofhenderson.com",
+        "communication": "Dear Shawn  Segal, \r\nThank you for becoming a member of Contact Henderson. \r\nBelow, is your \"TEMPORARY\" Username and Password. After\u00a0you log into Contact Henderson, click on \"My Profile\" to change your TEMPORARY password. \r\nAfter you have made the change, you can then use your username and password any time you would like to send additional requests to Contact Henderson through our website,\u00a0cityofhenderson.com or ContactHenderson.com \r\nIn order to login use the following information: \r\nUsername: 227286-88745444@requests.muckrock.com \r\nPassword: darkgreen5038 \r\nYou can use our website 24 hours a day, seven days a week to track the status of your letter and any replies issued. \r\nhttps://clients.comcate.com/login.php?id=90&destination=%2Fmyfeedback.php CSC",
         "status": "processed",
         "likely_foia": 227286,
         "files": [],
@@ -15624,138 +15904,6 @@
           }
         ],
         "delivered": "portal"
-      }
-    ]
-  },
-  {
-    "id": 227584,
-    "title": "OCFS OOTO Emails",
-    "username": "cgelardi",
-    "absolute_url": "https://www.muckrock.com/foi/new-york-16/ocfs-ooto-emails-227584/",
-    "user": 16648,
-    "agency": 4397,
-    "slug": "ocfs-ooto-emails",
-    "status": "done",
-    "embargo_status": "public",
-    "datetime_submitted": "2026-11-20T15:33:55.757934",
-    "datetime_done": "2026-12-09T09:50:39.261172",
-    "datetime_updated": "2026-12-09T09:50:39.261172",
-    "date_due": "2026-11-30",
-    "date_embargo": null,
-    "date_followup": null,
-    "days_until_due": null,
-    "disable_autofollowups": true,
-    "price": "0.00",
-    "tracking_id": "FOIL 140-2026",
-    "tags": [
-      "nyf ocfs"
-    ],
-    "communications": [
-      {
-        "foia": 227584,
-        "from_user": 16648,
-        "to_user": 11023,
-        "subject": "New York Freedom of Information Law Request: OCFS OOTO Emails",
-        "datetime": "2026-11-20T15:33:55.879082",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the New York Freedom of Information Law, I hereby request the following records:\r\n\r\nAll emails, as well as their attachments, between any Offices of the Inspector General staff and any staff of the New York state Office of Children and Family Services' (OCFS's) Office of the Ombudsman (OOTO) sent and received during calendar years 2024, 2025, and 2026.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 5 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nChris Gelardi",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 227584,
-        "from_user": 4420,
-        "to_user": 11023,
-        "subject": "RE: New York Freedom of Information Law Request: OCFS OOTO Emails",
-        "datetime": "2026-11-30T02:13:09.097214",
-        "response": false,
-        "autogenerated": true,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following New York Freedom of Information Law request, copied below, and originally submitted on Nov. 20, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 227584,
-        "from_user": 11023,
-        "to_user": 16648,
-        "subject": "FOIL 140-2026 Acknowledgement",
-        "datetime": "2026-11-30T13:04:50.222627",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "RE: FOIL 140-2026\r\n\r\nDear Chris Gelardi:\r\n\r\nThis email acknowledges receipt of your Freedom of Information Law request made below to the Offices of the New York State Inspector General, which our office has assigned tracking number FOIL 140-2026. Please be advised that you can expect to receive a response to your request within the next twenty (20) business days.\r\n\r\nRespectfully,\r\n\r\nOlivia Calamia and Stephen Del Giacco\r\nRecords Access Officers\r\n\r\nOffices of the New York State Inspector General\r\nEmpire State Plaza, Agency Building 2, 16th Floor, Albany, New York 12223\r\nMain Line: (518) 474-1010 | foil@ig.ny.gov\r\nhttp://ig.ny.gov | LinkedIn<https://www.linkedin.com/company/newyorkstateig> | Instagram<https://www.instagram.com/newyorkstateig/> | X<https://x.com/newyorkstateIG>\r\n\n[cid:ea361740-3e3d-426e-b919-eae5d2597078]",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1451309,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/11/30/Outlook-wernfwjb.png",
-            "datetime": "2026-11-30T13:04:50.316996",
-            "title": "Outlook-wernfwjb",
-            "source": "New York State Office of the Inspector General, New York",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 227584,
-        "from_user": 11023,
-        "to_user": 16648,
-        "subject": "FOIL 140-2026 Response",
-        "datetime": "2026-12-09T09:50:39.261172",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "RE: FOIL 140-2026\r\n\r\n\r\nDear Chris Gelardi:\r\n\r\n\r\nThis email responds to your Freedom of Information Law request made below to the Offices of the New York State Inspector General. Please find attached the records in our possession that are responsive to your request.\r\n\r\n\r\n\r\nRedactions have been made to unlisted cell phone numbers pursuant to New York Public Officers Law Section 87(2)(b), which exempts from disclosure records or portions thereof, which if disclosed, would constitute an unwarranted invasion of personal privacy. See Committee on Open Government FOIL-AO-19656 (issued Apr. 3, 2018).\r\n\r\n\r\nYou may appeal this denial of access by submitting a written appeal to our FOIL Appeals Officer at foil@ig.ny.gov<mailto:foil@ig.ny.gov> or at the below address within 30 days.\r\n\r\nRespectfully,\r\n\r\nOlivia Calamia and Stephen Del Giacco\r\nRecords Access Officers\r\n\r\nOffices of the New York State Inspector General\r\nEmpire State Plaza, Agency Building 2, 16th Floor, Albany, New York 12223\r\nMain Line: (518) 474-1010 | foil@ig.ny.gov\r\nhttp://ig.ny.gov | LinkedIn<https://www.linkedin.com/company/newyorkstateig> | Instagram<https://www.instagram.com/newyorkstateig/> | X<https://x.com/newyorkstateIG>\r\n\r\n[cid:529bee17-dbce-4e92-9f29-d3e18a42da5a]\n",
-        "status": "done",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1455135,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/09/Outlook-wernfwjb.png",
-            "datetime": "2026-12-09T09:50:39.340657",
-            "title": "Outlook-wernfwjb",
-            "source": "New York State Office of the Inspector General, New York",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1455136,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/09/Outlook-r5ebfagc.png",
-            "datetime": "2026-12-09T09:50:39.812189",
-            "title": "Outlook-r5ebfagc",
-            "source": "New York State Office of the Inspector General, New York",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1455137,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/09/FOIL_140-2026_Records_Redacted.pdf",
-            "datetime": "2026-12-09T09:50:39.871285",
-            "title": "FOIL 140-2026 Records (Redacted)",
-            "source": "New York State Office of the Inspector General, New York",
-            "description": "",
-            "doc_id": "28974427-foil-140-2026-records-redacted",
-            "pages": 1
-          }
-        ],
-        "delivered": "email"
       }
     ]
   }

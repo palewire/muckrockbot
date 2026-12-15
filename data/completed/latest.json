@@ -317,6 +317,36 @@
             "pages": 0
           },
           {
+            "id": 1456891,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2023-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_23.pdf",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "2023-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_23.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1456890,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2023_Bylaws__Operating_Plan.pdf",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "2023_Bylaws__Operating_Plan.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1456889,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2022-Financial_Report-Lake_Geneva_BID.pdf",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "2022-Financial_Report-Lake_Geneva_BID.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
             "id": 1456900,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/CC_Minutes_04.28.2025.pdf",
             "datetime": "2026-12-14T17:08:43.471403",
@@ -401,36 +431,6 @@
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2024_Bylaws__Operating_Plan.pdf",
             "datetime": "2026-12-14T17:08:43.471403",
             "title": "2024_Bylaws__Operating_Plan.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1456891,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2023-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_23.pdf",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "2023-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_23.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1456890,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2023_Bylaws__Operating_Plan.pdf",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "2023_Bylaws__Operating_Plan.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1456889,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2022-Financial_Report-Lake_Geneva_BID.pdf",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "2022-Financial_Report-Lake_Geneva_BID.pdf",
             "source": "Lake Geneva City Clerk",
             "description": "",
             "doc_id": "",
@@ -970,7 +970,7 @@
     "status": "done",
     "embargo_status": "public",
     "datetime_submitted": "2025-08-06T09:36:33.085345",
-    "datetime_done": "2026-12-14T12:23:36.881328",
+    "datetime_done": "2026-12-14T12:26:57.804173",
     "datetime_updated": "2026-12-14T12:26:57.804173",
     "date_due": "2025-09-05",
     "date_embargo": null,
@@ -1637,9 +1637,40 @@
         "thanks": false,
         "full_html": false,
         "communication": "*** DO NOT FORWARD ***\r\n\r\nThis is an automated message sent to you by the DOD SAFE service.\r\n\r\n\r\nSTEINFADT.AMY.R <amy.r.steinfadt.civ@mail.mil> has dropped off 3 files for you.\r\nIF YOU TRUST THE SENDER and are expecting to receive a file from them, you may choose to retrieve the Drop-off by clicking the following link (or copying and pasting it into your web browser):\r\n\r\nhttps://safe.apps.mil/pickup.php?claimID=xtfZRhf9YqLJMSaU&recipCode=RFV4Y7\r\n\r\nYou will be required to enter the claim passcode, which is: uYSuPFPfvXCkJMqU\r\n\r\n\r\nYou have 7 days to retrieve the Drop-off; after that the link above will expire. If you wish to contact the sender, just reply to this email.\r\n\r\nThe sender has left you a note:\r\n\r\n    Please see attached documents for FOIA request 25-F-3920. Let me know if you have any issues.\r\n\r\nBest,\r\nAmy Steinfadt\r\nFull information about the Drop-off:\r\nClaim ID:            xtfZRhf9YqLJMSaU\r\nRecipient Code:      RFV4Y7\r\nClaim Passcode:      uYSuPFPfvXCkJMqU\r\nDrop-off Submitted:  2026-12-14 17:26:32 UTCDrop-off Completed:  2026-12-14 17:26:42 UTC\r\n\r\n-- Sender --\r\nName:                STEINFADT.AMY.R\r\nOrganization:        WHS\r\nEmail Address:       amy.r.steinfadt.civ@mail.mil\r\n\r\n-- Files --\r\nName:                25-F-3920 Request Description.pdf\r\nSize:                166508\r\nSHA-256 Checksum:    9C3716FD193A1E87BAC13A8E5B2725C70C3167621DCE3F6EC1390DDAB2660A93Content Type:        application/pdf\r\nName:                25-F-3920_Final.pdf\r\nSize:                149101\r\nSHA-256 Checksum:    3180E01EF76D775136F5D9151025CD70B4C3B0BA65D5362C8D8E170B10CDB07BContent Type:        application/pdf\r\nName:                25-F-3920.pdf\r\nSize:                32995815\r\nSHA-256 Checksum:    00B8DB022C9861B6C46D7D84469A57594402669A959AD97C83D644E7A7534958Content Type:        application/pdf\r\n\r\nNOTICE: This e-mail message is intended solely for the use of the addressee. If the reader of this message is not the intended recipient, you are hereby notified that any reading, dissemination, distribution, copying, or other use of this message or its attachments is strictly prohibited. If you have received this message in error, please notify the sender immediately.\r\n\r\nThank you.\n",
-        "status": null,
+        "status": "done",
         "likely_foia": null,
-        "files": [],
+        "files": [
+          {
+            "id": 1456954,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/14/25-F-3920_Final_PL3CFYf.pdf",
+            "datetime": "2026-12-14T21:27:49.073566",
+            "title": "25-F-3920_Final_PL3CFYf",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28990717-25-f-3920_final_pl3cfyf",
+            "pages": 2
+          },
+          {
+            "id": 1456955,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/14/25-F-3920_Request_Description_SqWpkjf.pdf",
+            "datetime": "2026-12-14T21:27:49.149903",
+            "title": "25-F-3920_Request_Description_SqWpkjf",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28990716-25-f-3920_request_description_sqwpkjf",
+            "pages": 2
+          },
+          {
+            "id": 1456956,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/14/25-F-3920.pdf",
+            "datetime": "2026-12-14T21:27:54.707686",
+            "title": "25-F-3920",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28990718-25-f-3920",
+            "pages": 1419
+          }
+        ],
         "delivered": "email"
       }
     ]
@@ -2058,16 +2089,6 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1395225,
-            "ffile": "https://cdn.muckrock.com/outbound_composer_attachments/Brett-DCF/178861/DoD_supported_TV_and_film_productions_2025.pdf",
-            "datetime": "2026-06-13T19:21:21.957043",
-            "title": "DoD_supported_TV_and_film_productions_2025.pdf",
-            "source": "Brett Carollo",
-            "description": "",
-            "doc_id": "28247054-dod_supported_tv_and_film_productions_2025pdf",
-            "pages": 2
-          },
-          {
             "id": 1395226,
             "ffile": "https://cdn.muckrock.com/outbound_composer_attachments/Brett-DCF/178861/FOIA_waiver_letter_9_25_24.pdf",
             "datetime": "2026-06-13T19:21:21.957043",
@@ -2086,25 +2107,19 @@
             "description": "",
             "doc_id": "28247058-501c3_application_and_approvalpdf",
             "pages": 43
+          },
+          {
+            "id": 1395225,
+            "ffile": "https://cdn.muckrock.com/outbound_composer_attachments/Brett-DCF/178861/DoD_supported_TV_and_film_productions_2025.pdf",
+            "datetime": "2026-06-13T19:21:21.957043",
+            "title": "DoD_supported_TV_and_film_productions_2025.pdf",
+            "source": "Brett Carollo",
+            "description": "",
+            "doc_id": "28247054-dod_supported_tv_and_film_productions_2025pdf",
+            "pages": 2
           }
         ],
         "delivered": "portal"
-      },
-      {
-        "foia": 213365,
-        "from_user": 10975,
-        "to_user": 122968,
-        "subject": "Your PAL account is ready",
-        "datetime": "2026-06-15T01:45:38",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Dear Brett  Carollo, \r\n\r\nYou've successfully created a PAL account. You will receive another email with a link to create your password. \r\n\r\nUsername:\u00a0213365-23870146@requests.muckrock.com \r\n\r\nAny previously submitted requests to OSD/JS or DLA FOIA Requester Service Center have been saved to your profile.\r\nRegards, \r\nOSD/JS or DLA FOIA Requester Service Center",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
       },
       {
         "foia": 213365,
@@ -2117,6 +2132,22 @@
         "thanks": false,
         "full_html": false,
         "communication": "Your temporary sign in link: \r\nhttps://pal.whs.mil/App/SetPassword.aspx?aun=lpaF+krrZRhNBZ/pQBWAl+A/DfDumI45FNveeBrWiwQ= (https://pal.whs.mil/App/SetPassword.aspx?aun=lpaF+krrZRhNBZ/pQBWAl+A/DfDumI45FNveeBrWiwQ=) \r\n\r\nClick the link above to return to\u00a0OSD/JS or DLA FOIA Requester Service Center PAL and create your new password.",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 213365,
+        "from_user": 10975,
+        "to_user": 122968,
+        "subject": "Your PAL account is ready",
+        "datetime": "2026-06-15T01:45:38",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear Brett  Carollo, \r\n\r\nYou've successfully created a PAL account. You will receive another email with a link to create your password. \r\n\r\nUsername:\u00a0213365-23870146@requests.muckrock.com \r\n\r\nAny previously submitted requests to OSD/JS or DLA FOIA Requester Service Center have been saved to your profile.\r\nRegards, \r\nOSD/JS or DLA FOIA Requester Service Center",
         "status": "processed",
         "likely_foia": null,
         "files": [],
@@ -5009,6 +5040,36 @@
         "likely_foia": null,
         "files": [
           {
+            "id": 1456152,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
+            "pages": 1
+          },
+          {
+            "id": 1456155,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982561-complaint_processing_procedures_july2022pdf_2023-05-12_brighton_area_schools_redactedpdf",
+            "pages": 5
+          },
+          {
+            "id": 1456151,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
+            "pages": 2
+          },
+          {
             "id": 1456153,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_15_2021-22_CRDC_Registration_Complete__Brighton_Area_Schools_2606870.pdf",
             "datetime": "2026-12-11T17:00:54.486403",
@@ -5026,36 +5087,6 @@
             "source": "Brighton Area Schools",
             "description": "",
             "doc_id": "28982555-2023_2_13_brighton_area_schools_ocr_15-23-1267pdf",
-            "pages": 1
-          },
-          {
-            "id": 1456151,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
-            "pages": 2
-          },
-          {
-            "id": 1456155,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "Complaint_Processing_Procedures_July2022.pdf_2023-05-12_Brighton_Area_Schools_Redacted.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982561-complaint_processing_procedures_july2022pdf_2023-05-12_brighton_area_schools_redactedpdf",
-            "pages": 5
-          },
-          {
-            "id": 1456152,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
             "pages": 1
           }
         ],
@@ -5075,7 +5106,7 @@
     "embargo_status": "public",
     "datetime_submitted": "2026-11-15T17:10:16.432452",
     "datetime_done": "2026-12-11T16:23:57.123455",
-    "datetime_updated": "2026-12-11T16:23:57.123455",
+    "datetime_updated": "2026-12-14T20:53:43.297728",
     "date_due": "2026-11-20",
     "date_embargo": null,
     "date_followup": null,
@@ -5174,6 +5205,22 @@
             "pages": 35
           }
         ],
+        "delivered": "email"
+      },
+      {
+        "foia": 227118,
+        "from_user": 192707,
+        "to_user": 131789,
+        "subject": "RE: Michigan Freedom of Information Act Request: Flock Policy Compliance - West Bloomfield MI (West Bloomfield Police Department)",
+        "datetime": "2026-12-14T20:53:43.297728",
+        "response": false,
+        "autogenerated": false,
+        "thanks": true,
+        "full_html": false,
+        "communication": "Hi,\r\n\r\nThanks so much for your help with this request! I really appreciate it.\r\n\r\nSincerely,\r\nScott Gifford\r\n                ",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
         "delivered": "email"
       }
     ]
@@ -7152,22 +7199,6 @@
         "autogenerated": false,
         "thanks": false,
         "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPlease know we have started processing a check for this request fee. A check will be sent out within the next couple of days to Sandy City, Records Specialist, 10000 S. Centennial Pkwy., Sandy, UT 84070.\r\n\r\nThank you.",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 225229,
-        "from_user": 194233,
-        "to_user": 78599,
-        "subject": "RE: Government Records Access and Management Act Request: Sandy BAM",
-        "datetime": "2026-11-26T04:16:21",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
         "communication": "To Whom It May Concern:\r\n\r\nPlease find enclosed a check for $18.00 to satisfy the fee associated with the attached public records request.\r\n\r\nThank you.",
         "status": null,
         "likely_foia": null,
@@ -7184,6 +7215,22 @@
           }
         ],
         "delivered": "mail"
+      },
+      {
+        "foia": 225229,
+        "from_user": 194233,
+        "to_user": 78599,
+        "subject": "RE: Government Records Access and Management Act Request: Sandy BAM",
+        "datetime": "2026-11-26T04:16:21",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPlease know we have started processing a check for this request fee. A check will be sent out within the next couple of days to Sandy City, Records Specialist, 10000 S. Centennial Pkwy., Sandy, UT 84070.\r\n\r\nThank you.",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
       },
       {
         "foia": 225229,
@@ -11304,6 +11351,22 @@
         "foia": 222378,
         "from_user": null,
         "to_user": null,
+        "subject": "Edmonds School District - Public Records Request PRR-2026-211: Final Response",
+        "datetime": "2026-12-10T15:10:26",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear /Requester, \r\n  \r\n This letter provides the final response to your request for public records, received 09/29/2026, seeking the following: \r\n  \r\n \u201cPursuant to the Washington Public Records Act, I hereby request the following records: All electronic mail sent to or received from any email address operating under the domain \"mcminimeelaw.com\" (matching the wildcard string *@mcminimeelaw.com), exchanged with any Edmonds School District email account, alias, or internal routing node, acting as either the author, sender, primary recipient, carbon copy (CC), or blind carbon copy (BCC) holder. The chronological scope of this request spans the entirety of the District'savailable archival retention window. TECHNICAL PRE-EXCLUSION OF REPETITIVE SYSTEM DATA: To maximize administrative processing efficiency, accelerate delivery, and eliminate unnecessary review burdens, the requester explicitly waives interest in, pre-excludes, and requests the system-level filtering out of the following non-substantive records categories: 1. Automated calendar invitations, change notifications, or updates. 2. Automated out-of-office or vacation autoreplies generated by either domain. 3. System-generated IT alerts, ticket confirmations, or password actions.\u201d \r\n  \r\n Records responsive to your request are available here: Request Number: PRR-2026-211 \r\n  \r\n We believe the records provided are fully responsive to your request as we have interpreted it and your request is considered fully satisfied and will be closed as of the date of this letter without any further action. Pursuant to RCW 42.56.550, any judicial review of the district\u2019s actions taken or challenged must be filed within one year of the date of this letter. If you have any questions or feel we have misinterpreted your request in any way, please contact us at your earliest convenience so we can work together to resolve any issues. \r\n  \r\n This completes our response to your records request. Thank you for the opportunity to assist you. \r\n  \r\n Edmonds School District\r\n20420 68th Ave W.\r\nLynnwood, Washington 98036\r\n\r\npublicrecordsrequest@edmonds.wednet.edu",
+        "status": "done",
+        "likely_foia": 222378,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 222378,
+        "from_user": null,
+        "to_user": null,
         "subject": "Edmonds School District - Public Records Request PRR-2026-211: Completed",
         "datetime": "2026-12-10T15:10:26",
         "response": true,
@@ -11325,22 +11388,6 @@
             "pages": 0
           }
         ],
-        "delivered": "email"
-      },
-      {
-        "foia": 222378,
-        "from_user": null,
-        "to_user": null,
-        "subject": "Edmonds School District - Public Records Request PRR-2026-211: Final Response",
-        "datetime": "2026-12-10T15:10:26",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Dear /Requester, \r\n  \r\n This letter provides the final response to your request for public records, received 09/29/2026, seeking the following: \r\n  \r\n \u201cPursuant to the Washington Public Records Act, I hereby request the following records: All electronic mail sent to or received from any email address operating under the domain \"mcminimeelaw.com\" (matching the wildcard string *@mcminimeelaw.com), exchanged with any Edmonds School District email account, alias, or internal routing node, acting as either the author, sender, primary recipient, carbon copy (CC), or blind carbon copy (BCC) holder. The chronological scope of this request spans the entirety of the District'savailable archival retention window. TECHNICAL PRE-EXCLUSION OF REPETITIVE SYSTEM DATA: To maximize administrative processing efficiency, accelerate delivery, and eliminate unnecessary review burdens, the requester explicitly waives interest in, pre-excludes, and requests the system-level filtering out of the following non-substantive records categories: 1. Automated calendar invitations, change notifications, or updates. 2. Automated out-of-office or vacation autoreplies generated by either domain. 3. System-generated IT alerts, ticket confirmations, or password actions.\u201d \r\n  \r\n Records responsive to your request are available here: Request Number: PRR-2026-211 \r\n  \r\n We believe the records provided are fully responsive to your request as we have interpreted it and your request is considered fully satisfied and will be closed as of the date of this letter without any further action. Pursuant to RCW 42.56.550, any judicial review of the district\u2019s actions taken or challenged must be filed within one year of the date of this letter. If you have any questions or feel we have misinterpreted your request in any way, please contact us at your earliest convenience so we can work together to resolve any issues. \r\n  \r\n This completes our response to your records request. Thank you for the opportunity to assist you. \r\n  \r\n Edmonds School District\r\n20420 68th Ave W.\r\nLynnwood, Washington 98036\r\n\r\npublicrecordsrequest@edmonds.wednet.edu",
-        "status": "done",
-        "likely_foia": 222378,
-        "files": [],
         "delivered": "email"
       },
       {

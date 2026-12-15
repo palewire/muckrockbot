@@ -486,6 +486,46 @@
         "likely_foia": null,
         "files": [
           {
+            "id": 1456900,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/CC_Minutes_04.28.2025.pdf",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "CC_Minutes_04.28.2025.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "28995992-cc_minutes_04282025pdf",
+            "pages": 4
+          },
+          {
+            "id": 1456895,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2025-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_25.pdf",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "2025-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_25.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "28995993-2025-financial_report-lake_geneva_business_improvement_district_wi_afr_25pdf",
+            "pages": 20
+          },
+          {
+            "id": 1456897,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/FW__Transition_for_BID.msg",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "FW__Transition_for_BID.msg",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1456896,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/RE_Business_Improvement_District_-_Bylaws_-_2025-75095.docx.msg",
+            "datetime": "2026-12-14T17:08:43.471403",
+            "title": "RE_Business_Improvement_District_-_Bylaws_-_2025-75095.docx.msg",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
             "id": 1456894,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2025_Bylaws_Operating_Plan.pdf",
             "datetime": "2026-12-14T17:08:43.471403",
@@ -574,46 +614,6 @@
             "description": "",
             "doc_id": "28995995-2024-financial_report-lake_geneva_business_improvement_district_wi_afr_24pdf",
             "pages": 20
-          },
-          {
-            "id": 1456900,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/CC_Minutes_04.28.2025.pdf",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "CC_Minutes_04.28.2025.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "28995992-cc_minutes_04282025pdf",
-            "pages": 4
-          },
-          {
-            "id": 1456895,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/2025-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_25.pdf",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "2025-Financial_Report-Lake_Geneva_Business_Improvement_District_WI_AFR_25.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "28995993-2025-financial_report-lake_geneva_business_improvement_district_wi_afr_25pdf",
-            "pages": 20
-          },
-          {
-            "id": 1456896,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/RE_Business_Improvement_District_-_Bylaws_-_2025-75095.docx.msg",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "RE_Business_Improvement_District_-_Bylaws_-_2025-75095.docx.msg",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1456897,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/209529/FW__Transition_for_BID.msg",
-            "datetime": "2026-12-14T17:08:43.471403",
-            "title": "FW__Transition_for_BID.msg",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
           }
         ],
         "delivered": "web"
@@ -1004,6 +1004,153 @@
             "description": "",
             "doc_id": "28988954-r023155-111026_segal",
             "pages": 111
+          }
+        ],
+        "delivered": "portal"
+      }
+    ]
+  },
+  {
+    "id": 225022,
+    "title": "Police PROTECT Act Compliance Sept-Oct 2026 (Everett Police Department)",
+    "username": "jadankoff",
+    "absolute_url": "https://www.muckrock.com/foi/everett-375/police-protect-act-compliance-sept-oct-2026-everett-police-department-225022/",
+    "user": 66934,
+    "agency": 7736,
+    "slug": "police-protect-act-compliance-sept-oct-2026-everett-police-department",
+    "status": "done",
+    "embargo_status": "public",
+    "datetime_submitted": "2026-10-23T08:19:50.816142",
+    "datetime_done": "2026-12-14T15:07:05.228212",
+    "datetime_updated": "2026-12-14T15:07:05.228212",
+    "date_due": "2026-11-06",
+    "date_embargo": null,
+    "date_followup": null,
+    "days_until_due": null,
+    "disable_autofollowups": true,
+    "price": "0.00",
+    "tracking_id": "00006-9472-20261207",
+    "tags": [],
+    "communications": [
+      {
+        "foia": 225022,
+        "from_user": 66934,
+        "to_user": 13635,
+        "subject": "Massachusetts Public Records Law Request: Police PROTECT Act Compliance Sept-Oct 2026 (Everett Police Department)",
+        "datetime": "2026-10-23T08:19:54.939798",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear Record Access Officer:\r\n\r\nThis is a request under the Massachusetts Public Records Law (M. G. L. Chapter 66, Section 10). I am requesting the following records:\r\n\r\n1.    All municipal or police department policies, ordinances, or resolutions currently in effect regarding communication and information sharing between departmental employees and federal agents/agencies within the Federal Bureau of Investigation (FBI) or the U.S. Department of Homeland Security (DHS), including but not limited to the U.S. Immigration and Customs Enforcement (ICE). The records request includes, but is not limited to, policies regarding:\r\n\r\n             A. Fingerprint and other data sharing;\r\n             B. Compliance with federal immigration enforcement efforts, including guidance or policies concerning when communication with ICE officers is allowed. This includes how and under what circumstances to respond to ICE detainer requests or when and how department employees can provide a federal immigration authority with nonpublic personal information, custody status, or advance notice of a person\u2019s release from pretrial detention or upcoming court appearances;\r\n             C. Any other records that indicate changes in policy or practice as a result of the passage of the Massachusetts PROTECT Act in August 2026.\r\n\r\n 2.  All departmental and municipal policies, guidance, memos or other records concerning the use of local resources for federal civil immigration enforcement. This includes policies, requests or responses to requests for the use of municipal parking lots, police station interior or exterior areas for immigration enforcement, staging, or the transfer of custody.\r\n\r\n3.    Any records of email, text, or phone conversations between department employees and federal DHS employees working at ICE made from September 4, 2026 until October 31, 2026 (or the date responsive records are collected for review if prior to October 31, 2026), including but not limited to email sent to any \u201c@ice.dhs.gov\u201d email address. This request includes any call logs or transcripts of calls.\r\n\r\nFor each request, I am not seeking identifying information of community members, and I will accept anonymized or redacted data as necessary to protect the identity of the public. Redaction of names of municipal, state, or federal government employees is not necessary.\r\n\r\nPursuant to 950 CMR 32.07(2)(k), I request that your agency waive fees given that these records are in the public interest and I am not requesting this for commercial interests. In the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. The Public Records Law requires a written response within 10 business days. If you cannot comply with my request, you are statutorily required to provide an explanation in writing.\r\n\r\nSincerely,\r\n\r\nJoshua Dankoff\r\nDirector of Strategic Initaitives\r\nCitizens for Juvenile Justice\r\njoshuadankoff@cfjj.org\r\n(submitted via muckrock)",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "mail"
+      },
+      {
+        "foia": 225022,
+        "from_user": 4420,
+        "to_user": 13635,
+        "subject": "RE: Massachusetts Public Records Law Request: Police PROTECT Act Compliance Sept-Oct 2026 (Everett Police Department)",
+        "datetime": "2026-11-06T02:10:17",
+        "response": false,
+        "autogenerated": true,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nI wanted to follow up on the following Massachusetts Public Records Law request, copied below, and originally submitted on Oct. 23, 2026. Please let me know when I can expect to receive a response.\r\n\r\nThanks for your help, and let me know if further clarification is needed.",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "mail"
+      },
+      {
+        "foia": 225022,
+        "from_user": 193987,
+        "to_user": 13635,
+        "subject": "RE: Massachusetts Public Records Law Request: Police PROTECT Act Compliance Sept-Oct 2026 (Everett Police Department)",
+        "datetime": "2026-11-30T12:23:15.576116",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Good afternoon,\r\n\r\nI am following up on a records request made on October 23, 2026 by Citizens for Juvenile Justice to the Everett Police Department. Pursuant to G.L. c. 66, \u00a710(a), we should have received a response no later than 10 business days after the receipt of the request.\r\n\r\nPlease let us know if you would like clarification on any aspect of our request or would like to discuss any aspect of the request further. We would be happy to discuss the request by phone as well.\r\n\r\nWe look forward to reviewing your response to the request.\r\n\r\nThank you for your time and assistance.\r\n\r\nSincerely,\r\nBernard Lin\r\nOn behalf of Citizens for Juvenile Justice",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "mail"
+      },
+      {
+        "foia": 225022,
+        "from_user": null,
+        "to_user": null,
+        "subject": "RequestFOIA: Verify your email address to activate your account",
+        "datetime": "2026-12-07T01:23:41.413897",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Hello Joshua  Dankoff \nClick Here to verify your email address. (https://u33708807.ct.sendgrid.net/ls/click?upn=u001.nMDOVScAUsAEN0chz5w6pJdbOvqe6VKyGAGCQ0T-2Blv-2FKXXqNPxbgNv7nwGmpnHvHlQJ5arwHus4IV5aw9U7bv-2BoS8TU6HavcpTfqAybMt5Of8nb9caAWKerw-2FsUbKP-2FD0mf9_nXS309CTXHVz4G4TRAmZYbDeZSWlOQQBz-2B1deTJ3PsjDL9f8m-2B6MuMbXtyUfeqDAUf1p7vDbcZ9-2BkvCP1D56EdqhSjtDRVwu-2BDrueWn63HtbSJrBSKmyqL3tWBSyZe4Voffq86Rsw7zX-2BsS6LD6qIveXfkpP4kC7peLtsjWgJIJDWhO11uX-2BICMkQQcPwWjq0K2o5WJaB357i9TQIpkGaS9DJaetUt-2BjFXqoP88yuSM-3D) Note: This link is valid for next 24 hours only. \n\nThank You, \nEverett Police Department Records Division \nP.S.: Ignore this email, if you did not make this public records request.\n",
+        "status": "processed",
+        "likely_foia": 225022,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 225022,
+        "from_user": 13635,
+        "to_user": 66934,
+        "subject": "00006-9472-20261207 : Public record request is received",
+        "datetime": "2026-12-07T01:28:30.150478",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear Joshua  Dankoff \r\n\r\nThe Everett Police Department Records division has received your public Records request. The department Information Access Officer will\r\n    review your request and provide you with a timely response. You will be able to track your request by logging into\r\n    the RequestFOIA application with your username and password. \r\n\r\nAs per state law the agency in which you have made the request is allowed up to 10\r\n    business days to respond to a submitted request. \r\n\r\nThe due date of the request may be extended if: \r\n1. Any clarification or additional information is needed from you to successfully provide a response to the\r\n    request. \r\n2. A Payment is required to complete the request and provide responsive documents \r\n3. If the IAO determines that the original due date needs to be extended based on review of the request and the\r\n    time/effort needed to respond appropriately. \r\n\r\nRespectfully, \r\nEverett Police Department Records Division",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "portal"
+      },
+      {
+        "foia": 225022,
+        "from_user": 4420,
+        "to_user": 13635,
+        "subject": "RE: Massachusetts Public Records Law Request: Police PROTECT Act Compliance Sept-Oct 2026 (Everett Police Department)",
+        "datetime": "2026-12-07T01:28:54.160432",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear Record Access Officer:\r\n\r\nThis is a request under the Massachusetts Public Records Law (M. G. L. Chapter 66, Section 10). I am requesting the following records:\r\n\r\n1. All municipal or police department policies, ordinances, or resolutions currently in effect regarding communication and information sharing between departmental employees and federal agents/agencies within the Federal Bureau of Investigation (FBI) or the U.S. Department of Homeland Security (DHS), including but not limited to the U.S. Immigration and Customs Enforcement (ICE). The records request includes, but is not limited to, policies regarding:\r\n\r\nA. Fingerprint and other data sharing;\r\nB. Compliance with federal immigration enforcement efforts, including guidance or policies concerning when communication with ICE officers is allowed. This includes how and under what circumstances to respond to ICE detainer requests or when and how department employees can provide a federal immigration authority with nonpublic personal information, custody status, or advance notice of a person\u2019s release from pretrial detention or upcoming court appearances;\r\nC. Any other records that indicate changes in policy or practice as a result of the passage of the Massachusetts PROTECT Act in August 2026.\r\n\r\n2. All departmental and municipal policies, guidance, memos or other records concerning the use of local resources for federal civil immigration enforcement. This includes policies, requests or responses to requests for the use of municipal parking lots, police station interior or exterior areas for immigration enforcement, staging, or the transfer of custody.\r\n\r\n3. Any records of email, text, or phone conversations between department employees and federal DHS employees working at ICE made from September 4, 2026 until October 31, 2026 (or the date responsive records are collected for review if prior to October 31, 2026), including but not limited to email sent to any \u201c@ice.dhs.gov\u201d email address. This request includes any call logs or transcripts of calls.\r\n\r\nFor each request, I am not seeking identifying information of community members, and I will accept anonymized or redacted data as necessary to protect the identity of the public. Redaction of names of municipal, state, or federal government employees is not necessary.\r\n\r\nPursuant to 950 CMR 32.07(2)(k), I request that your agency waive fees given that these records are in the public interest and I am not requesting this for commercial interests. In the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. The Public Records Law requires a written response within 10 business days. If you cannot comply with my request, you are statutorily required to provide an explanation in writing.\r\n\r\nSincerely,\r\n\r\nJoshua Dankoff\r\nDirector of Strategic Initaitives\r\nCitizens for Juvenile Justice\r\njoshuadankoff@cfjj.org\r\n(submitted via muckrock)",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "portal"
+      },
+      {
+        "foia": 225022,
+        "from_user": 13635,
+        "to_user": 66934,
+        "subject": "00006-9472-20261207 : is completed",
+        "datetime": "2026-12-14T15:07:05.228212",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Dear Joshua  Dankoff: \r\n\r\nRequest 00006-9472-20261207 has been completed by Everett Police Department Records division. Please log into RequestFOIA using you \r\nusername and password to view the response and download any accompanying documents. \r\nYou can access your account at the following link https://everettpdma.requestfoia.com/ \r\n\r\nThank you for your submission. \r\nEverett Police Department Records Division",
+        "status": "done",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1457062,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/Immigration_Policy.docx",
+            "datetime": "2026-12-15T05:24:14.807635",
+            "title": "Immigration_Policy",
+            "source": "Alpha Assistance",
+            "description": "",
+            "doc_id": "28996083-immigration_policy",
+            "pages": 6
           }
         ],
         "delivered": "portal"
@@ -6447,14 +6594,14 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1456151,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "id": 1456152,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
             "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
+            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
             "source": "Brighton Area Schools",
             "description": "",
-            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
-            "pages": 2
+            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
+            "pages": 1
           },
           {
             "id": 1456154,
@@ -6467,24 +6614,14 @@
             "pages": 1
           },
           {
-            "id": 1456153,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_15_2021-22_CRDC_Registration_Complete__Brighton_Area_Schools_2606870.pdf",
+            "id": 1456151,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
             "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_5_15_2021-22_CRDC_Registration_Complete__Brighton_Area_Schools_2606870.pdf",
+            "title": "2023_2_14_RE__Brighton_Area_Schools_OCR_15-23-1267.pdf",
             "source": "Brighton Area Schools",
             "description": "",
-            "doc_id": "28982563-2023_5_15_2021-22_crdc_registration_complete__brighton_area_schools_2606870pdf",
-            "pages": 1
-          },
-          {
-            "id": 1456152,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "datetime": "2026-12-11T17:00:54.486403",
-            "title": "2023_5_12_Office_for_Civil_Rights_15-23-1413.pdf",
-            "source": "Brighton Area Schools",
-            "description": "",
-            "doc_id": "28982562-2023_5_12_office_for_civil_rights_15-23-1413pdf",
-            "pages": 1
+            "doc_id": "28982556-2023_2_14_re__brighton_area_schools_ocr_15-23-1267pdf",
+            "pages": 2
           },
           {
             "id": 1456155,
@@ -6495,6 +6632,16 @@
             "description": "",
             "doc_id": "28982561-complaint_processing_procedures_july2022pdf_2023-05-12_brighton_area_schools_redactedpdf",
             "pages": 5
+          },
+          {
+            "id": 1456153,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/BrightonAreaSchools/221311/2023_5_15_2021-22_CRDC_Registration_Complete__Brighton_Area_Schools_2606870.pdf",
+            "datetime": "2026-12-11T17:00:54.486403",
+            "title": "2023_5_15_2021-22_CRDC_Registration_Complete__Brighton_Area_Schools_2606870.pdf",
+            "source": "Brighton Area Schools",
+            "description": "",
+            "doc_id": "28982563-2023_5_15_2021-22_crdc_registration_complete__brighton_area_schools_2606870pdf",
+            "pages": 1
           }
         ],
         "delivered": "web"
@@ -14142,185 +14289,6 @@
         "likely_foia": null,
         "files": [],
         "delivered": "portal"
-      }
-    ]
-  },
-  {
-    "id": 224726,
-    "title": "Commissioner Terms & Salaries",
-    "username": "jacobwourms",
-    "absolute_url": "https://www.muckrock.com/foi/florida-34/commissioner-terms-salaries-224726/",
-    "user": 102869,
-    "agency": 5449,
-    "slug": "commissioner-terms-salaries",
-    "status": "done",
-    "embargo_status": "public",
-    "datetime_submitted": "2026-10-21T15:46:11.518784",
-    "datetime_done": "2026-12-10T11:46:59.744852",
-    "datetime_updated": "2026-12-10T11:46:59.744852",
-    "date_due": null,
-    "date_embargo": null,
-    "date_followup": null,
-    "days_until_due": null,
-    "disable_autofollowups": false,
-    "price": "0.00",
-    "tracking_id": "",
-    "tags": [],
-    "communications": [
-      {
-        "foia": 224726,
-        "from_user": 102869,
-        "to_user": 194042,
-        "subject": "Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-10-21T15:46:12.296882",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Florida Sunshine Law, I hereby request the following records:\r\n\r\n-the current term expiration date (month, day, and year) for each commissioner (Florida Commission on Offender Review)\r\n-the annual salary / total compensation for each commissioner (Florida Commission on Offender Review) for 2026\r\n\r\nI am making this request for research purposes and am not a journalist.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 business days.\r\n\r\nSincerely,\r\n\r\nJacob Wourms",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 194042,
-        "to_user": 102869,
-        "subject": "Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-10-26T11:52:57.365524",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good morning.\r\n\r\nThe Commission is in receipt of your public records request.\r\n\r\nThank you,\r\n\r\nPublic Records Unit\r\nOffice of the General Counsel\r\nFlorida Commission on Offender Review\r\n4070 Esplanade Way\r\nTallahassee, Florida 32399\r\nP: (850) 488-4460\r\nE: fcorlegal@fcor.state.fl.us<mailto:fcorlegal@fcor.state.fl.us>\n",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 4420,
-        "to_user": 194042,
-        "subject": "RE: Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-11-10T01:18:08.878778",
-        "response": false,
-        "autogenerated": true,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following Florida Sunshine Law request, copied below, and originally submitted on Oct. 21, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 194042,
-        "to_user": 102869,
-        "subject": "RE: Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-11-10T10:36:28.274169",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good morning.\r\n\r\nThe Commission is still processing your request.\r\n\r\nThank you,\r\n\r\nPublic Records Unit\r\nOffice of the General Counsel\r\nFlorida Commission on Offender Review\r\n4070 Esplanade Way\r\nTallahassee, Florida 32399\r\nP: (850) 488-4460\r\nE: fcorlegal@fcor.state.fl.us<mailto:fcorlegal@fcor.state.fl.us>\n",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1445656,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/11/10/WRD0003.jpg",
-            "datetime": "2026-11-10T10:36:28.354278",
-            "title": "~WRD0003",
-            "source": "Florida Commission on Offender Review, Florida",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 4420,
-        "to_user": 194042,
-        "subject": "RE: Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-11-25T01:19:38.084435",
-        "response": false,
-        "autogenerated": true,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following Florida Sunshine Law request, copied below, and originally submitted on Oct. 21, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 194042,
-        "to_user": 102869,
-        "subject": "RE: Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-11-30T08:53:31.882003",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good morning.\r\n\r\nThe Commission is still processing your request.\r\n\r\nThank you,\r\n\r\nPublic Records Unit\r\nOffice of the General Counsel\r\nFlorida Commission on Offender Review\r\n4070 Esplanade Way\r\nTallahassee, Florida 32399\r\nP: (850) 488-4460\r\nE: fcorlegal@fcor.state.fl.us<mailto:fcorlegal@fcor.state.fl.us>\n",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1451046,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/11/30/WRD0000_yPvaNID.jpg",
-            "datetime": "2026-11-30T08:53:31.956873",
-            "title": "~WRD0000",
-            "source": "Florida Commission on Offender Review, Florida",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 224726,
-        "from_user": 194042,
-        "to_user": 102869,
-        "subject": "RE: Florida Sunshine Law Request: Commissioner Terms & Salaries",
-        "datetime": "2026-12-10T11:46:59.744852",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good morning.\r\n\r\nPlease find attached here the response and responsive records related to your public records request.\r\n\r\nThank you,\r\n\r\nPublic Records Unit\r\nOffice of the General Counsel\r\nFlorida Commission on Offender Review\r\n4070 Esplanade Way\r\nTallahassee, Florida 32399\r\nP: (850) 488-4460\r\nE: fcorlegal@fcor.state.fl.us<mailto:fcorlegal@fcor.state.fl.us>\n",
-        "status": "done",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1455576,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/10/WRD0000_Tgb2oIB.jpg",
-            "datetime": "2026-12-10T11:46:59.815557",
-            "title": "~WRD0000",
-            "source": "Florida Commission on Offender Review, Florida",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1455577,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/10/FCOR_PRR_COMMISSIONER_TERMS__SALARIES.pdf",
-            "datetime": "2026-12-10T11:47:00.033311",
-            "title": "FCOR, PRR, COMMISSIONER TERMS & SALARIES",
-            "source": "Florida Commission on Offender Review, Florida",
-            "description": "",
-            "doc_id": "28977517-fcor-prr-commissioner-terms-salaries",
-            "pages": 34
-          }
-        ],
-        "delivered": "email"
       }
     ]
   }

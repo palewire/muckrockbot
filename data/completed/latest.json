@@ -10,7 +10,7 @@
     "status": "done",
     "embargo_status": "public",
     "datetime_submitted": "2026-11-06T17:49:54.863929",
-    "datetime_done": "2026-12-16T17:48:16.670865",
+    "datetime_done": "2026-12-16T17:31:48.087961",
     "datetime_updated": "2026-12-16T17:48:16.670865",
     "date_due": "2026-11-16",
     "date_embargo": null,
@@ -257,7 +257,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "Email # 2.\r\n\nPenny Jeffers\r\nSecretary/Treasurer\r\nFarmington Township",
-        "status": null,
+        "status": "done",
         "likely_foia": null,
         "files": [
           {
@@ -354,7 +354,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "Email # 3.\r\n\nPenny Jeffers\r\nSecretary/Treasurer\r\nFarmington Township",
-        "status": null,
+        "status": "done",
         "likely_foia": null,
         "files": [
           {
@@ -1391,7 +1391,7 @@
         "thanks": false,
         "full_html": false,
         "communication": "BillieJean.Zoller@MarinCounty.gov would like to recall the message, \" Public Records Act Final Response 26-22/23/24 \".\r\nEmail Disclaimer: https://www.marincounty.gov/privacy-policy\n",
-        "status": null,
+        "status": "fix",
         "likely_foia": null,
         "files": [],
         "delivered": "email"

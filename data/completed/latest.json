@@ -2991,16 +2991,6 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1458332,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
-            "datetime": "2026-12-17T17:40:24.147256",
-            "title": "Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "29006432-response_letter-milliette-tourism_recordings_sept__octpdf",
-            "pages": 1
-          },
-          {
             "id": 1458333,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/10_20_2026_Tourism.m4a",
             "datetime": "2026-12-17T17:40:24.147256",
@@ -3009,6 +2999,16 @@
             "description": "",
             "doc_id": "",
             "pages": 0
+          },
+          {
+            "id": 1458332,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
+            "datetime": "2026-12-17T17:40:24.147256",
+            "title": "Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "29006432-response_letter-milliette-tourism_recordings_sept__octpdf",
+            "pages": 1
           }
         ],
         "delivered": "web"
@@ -3797,13 +3797,23 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1458061,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/FLR_Minutes_04.15.2026.pdf",
+            "id": 1458059,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/Response_Letter-Milliette-BID_Records.pdf",
             "datetime": "2026-12-17T16:40:10.163410",
-            "title": "FLR_Minutes_04.15.2026.pdf",
+            "title": "Response_Letter-Milliette-BID_Records.pdf",
             "source": "Lake Geneva City Clerk",
             "description": "",
-            "doc_id": "29006425-flr_minutes_04152026pdf",
+            "doc_id": "29006428-response_letter-milliette-bid_recordspdf",
+            "pages": 3
+          },
+          {
+            "id": 1458060,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/BID_Minutes_04.02.2025.pdf",
+            "datetime": "2026-12-17T16:40:10.163410",
+            "title": "BID_Minutes_04.02.2025.pdf",
+            "source": "Lake Geneva City Clerk",
+            "description": "",
+            "doc_id": "29006429-bid_minutes_04022025pdf",
             "pages": 2
           },
           {
@@ -3817,24 +3827,14 @@
             "pages": 4
           },
           {
-            "id": 1458060,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/BID_Minutes_04.02.2025.pdf",
+            "id": 1458061,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/FLR_Minutes_04.15.2026.pdf",
             "datetime": "2026-12-17T16:40:10.163410",
-            "title": "BID_Minutes_04.02.2025.pdf",
+            "title": "FLR_Minutes_04.15.2026.pdf",
             "source": "Lake Geneva City Clerk",
             "description": "",
-            "doc_id": "29006429-bid_minutes_04022025pdf",
+            "doc_id": "29006425-flr_minutes_04152026pdf",
             "pages": 2
-          },
-          {
-            "id": 1458059,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/223087/Response_Letter-Milliette-BID_Records.pdf",
-            "datetime": "2026-12-17T16:40:10.163410",
-            "title": "Response_Letter-Milliette-BID_Records.pdf",
-            "source": "Lake Geneva City Clerk",
-            "description": "",
-            "doc_id": "29006428-response_letter-milliette-bid_recordspdf",
-            "pages": 3
           }
         ],
         "delivered": "web"
@@ -4977,236 +4977,6 @@
             "description": "",
             "doc_id": "29003207-hughes_alyce_-_docs",
             "pages": 18
-          }
-        ],
-        "delivered": "email"
-      }
-    ]
-  },
-  {
-    "id": 229108,
-    "title": "Annual conflict of interest disclosure/ Professor of Practice Josh Altman",
-    "username": "tkbarnes25",
-    "absolute_url": "https://www.muckrock.com/foi/atlanta-325/annual-conflict-of-interest-disclosure-professor-of-practice-josh-altman-229108/",
-    "user": 136220,
-    "agency": 17242,
-    "slug": "annual-conflict-of-interest-disclosure-professor-of-practice-josh-altman",
-    "status": "done",
-    "embargo_status": "public",
-    "datetime_submitted": "2026-12-10T14:27:04.519830",
-    "datetime_done": "2026-12-17T13:31:26.399886",
-    "datetime_updated": "2026-12-18T14:14:33.536337",
-    "date_due": "2026-12-15",
-    "date_embargo": null,
-    "date_followup": null,
-    "days_until_due": null,
-    "disable_autofollowups": false,
-    "price": "0.00",
-    "tracking_id": "",
-    "tags": [],
-    "communications": [
-      {
-        "foia": 229108,
-        "from_user": 136220,
-        "to_user": 23299,
-        "subject": "Georgia Open Records Act Request: Annual conflict of interest disclosure/ Professor of Practice Josh Altman",
-        "datetime": "2026-12-10T14:27:04.638179",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Georgia Open Records Act, I hereby request the following records:\r\n\r\nAny and all annual conflict of interest disclosures submitted by Josh Altman, professor of the practice at Georgia Tech\u2019s Sam Nunn School of International Affairs.\r\n\r\nAny conflict management plans and/or restrictions forwarded to the conflicted Employee and the Responsible Unit Official(s).  \r\n\r\nIf appropriate, please direct this Open Records Act request to Terry Bridges, the Director of Conflict of Interest, at terry.bridges@gtri.gatech.edu.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 3 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nTaylor Barnes",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 4420,
-        "to_user": 23299,
-        "subject": "RE: Georgia Open Records Act Request: Annual conflict of interest disclosure/ Professor of Practice Josh Altman",
-        "datetime": "2026-12-15T01:07:25.118398",
-        "response": false,
-        "autogenerated": true,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following Georgia Open Records Act request, copied below, and originally submitted on Dec. 10, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 23299,
-        "to_user": 136220,
-        "subject": "Open Records Act Request #122664",
-        "datetime": "2026-12-15T08:17:39.373236",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good morning,\r\n\r\nThe Office of Institute Communications of the Georgia Institute of Technology is in receipt of your request, dated December 10, 2026. Records are currently under review and should be provided to you by close of business on Friday, December 18, 2026.\r\n\r\nThank you for your patience.\r\n\r\n\r\n\nOffice of Institute Communications\r\nOpen Records Division\r\nGeorgia Institute of Technology\r\nopenrecords@gatech.edu\r\n[cid:1116482a-a37e-4651-bef1-ae7b51670c78]",
-        "status": "processed",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1457071,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/image.png",
-            "datetime": "2026-12-15T08:17:39.484573",
-            "title": "image",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 23299,
-        "to_user": 136220,
-        "subject": "Open Records Act Request #122664",
-        "datetime": "2026-12-17T13:31:26.399886",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Greetings,\r\n\r\nThe requested records are attached. Please advise if we can be of further assistance.\r\n\r\nThank you.\r\n\r\n\nOffice of Institute Communications\r\nOpen Records Division\r\nGeorgia Institute of Technology\r\nopenrecords@gatech.edu\r\n[cid:99f24872-9cac-493b-a873-38afd52e5dc1]",
-        "status": "done",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1457919,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image_THxjJnk.png",
-            "datetime": "2026-12-17T13:31:26.482657",
-            "title": "image",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1457920,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/9_4_25_AC.pdf",
-            "datetime": "2026-12-17T13:31:26.742754",
-            "title": "9 4 25 AC",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "29002664-9-4-25-ac",
-            "pages": 5
-          },
-          {
-            "id": 1457921,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/9_17_25_Consulting.pdf",
-            "datetime": "2026-12-17T13:31:26.804307",
-            "title": "9 17 25 Consulting",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "29002662-9-17-25-consulting",
-            "pages": 6
-          },
-          {
-            "id": 1457922,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/9_18_26_AC.pdf",
-            "datetime": "2026-12-17T13:31:26.862788",
-            "title": "9 18 26 AC",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "29002663-9-18-26-ac",
-            "pages": 4
-          },
-          {
-            "id": 1457923,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/9_18_26_Consulting_-_not_yet_approved_by_COI.pdf",
-            "datetime": "2026-12-17T13:31:26.924078",
-            "title": "9 18 26 Consulting - not yet approved by COI",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "29002665-9-18-26-consulting-not-yet-approved-by-coi",
-            "pages": 7
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 136220,
-        "to_user": 23299,
-        "subject": "RE: Georgia Open Records Act Request: Annual conflict of interest disclosure/ Professor of Practice Josh Altman",
-        "datetime": "2026-12-18T10:52:47.776412",
-        "response": false,
-        "autogenerated": false,
-        "thanks": true,
-        "full_html": false,
-        "communication": "Thank you very much for providing these records.\r\n\r\nIn addition to these conflict of interest reports, may I, pursuant to the Georgia Open Records Act, request the following records:\r\n\r\nAny and all course syllabi for courses taught by Prof. Josh Altman, including current, past, and future (ie, 2027 courses in which students can enroll). \r\n\r\nbest\r\n\r\nTaylor Barnes\r\n\r\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 23299,
-        "to_user": 136220,
-        "subject": "Open Records Request No. 1226114",
-        "datetime": "2026-12-18T13:33:18.780613",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Greetings,\r\n\r\nThis will be logged as a new request.  Please note the syllabus for 2027 cannot be shared.  We will contact the records custodian regarding 2025 and 2026 and provide an estimate if needed.\r\n\r\nThank you.\r\n\r\n\r\n\r\n\nOffice of Institute Communications\r\nOpen Records Division\r\nGeorgia Institute of Technology\r\nopenrecords@gatech.edu\r\n[cid:fe2fc16b-23bf-4c2d-84f5-1d1bf9fbd06e]",
-        "status": null,
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1458731,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/18/image_3yN9tc2.png",
-            "datetime": "2026-12-18T13:33:18.854718",
-            "title": "image",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          }
-        ],
-        "delivered": "email"
-      },
-      {
-        "foia": 229108,
-        "from_user": 23299,
-        "to_user": 136220,
-        "subject": "Re: Open Records Request No. 1226114",
-        "datetime": "2026-12-18T14:14:33.536337",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "Good afternoon,\r\n\r\nPlease be advised that there are no records in resp0nse to your request.\r\n\r\nThank you.\r\n\r\n\r\n\r\n\nOffice of Institute Communications\r\nOpen Records Division\r\nGeorgia Institute of Technology\r\nopenrecords@gatech.edu\r\n[cid:f5959c33-b91f-40c3-b4e3-80ed5dfe5276]",
-        "status": null,
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1458751,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/18/image_ffJWUkk.png",
-            "datetime": "2026-12-18T14:14:33.606468",
-            "title": "image",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
-          },
-          {
-            "id": 1458752,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/18/image_lE7cxwH.png",
-            "datetime": "2026-12-18T14:14:33.819504",
-            "title": "image",
-            "source": "Georgia Institute Of Technology, Atlanta, GA",
-            "description": "",
-            "doc_id": "",
-            "pages": 0
           }
         ],
         "delivered": "email"
@@ -7055,6 +6825,16 @@
         "likely_foia": null,
         "files": [
           {
+            "id": 1457465,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Roll_Call_Trainer_The_PROTECT_Act_and_Protected_Places.pdf",
+            "datetime": "2026-12-16T10:10:32.845271",
+            "title": "Roll_Call_Trainer_The_PROTECT_Act_and_Protected_Places.pdf",
+            "source": "Tewksbury Police Department",
+            "description": "",
+            "doc_id": "29001760-roll_call_trainer_the_protect_act_and_protected_placespdf",
+            "pages": 3
+          },
+          {
             "id": 1457466,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Policy_413_Immigration_Violations.pdf",
             "datetime": "2026-12-16T10:10:32.845271",
@@ -7073,16 +6853,6 @@
             "description": "",
             "doc_id": "29001763-legal_advisory_the_protect_act_and_what_it_requires_of_police_departments_and_law_enforcement_ofpdf",
             "pages": 15
-          },
-          {
-            "id": 1457465,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Roll_Call_Trainer_The_PROTECT_Act_and_Protected_Places.pdf",
-            "datetime": "2026-12-16T10:10:32.845271",
-            "title": "Roll_Call_Trainer_The_PROTECT_Act_and_Protected_Places.pdf",
-            "source": "Tewksbury Police Department",
-            "description": "",
-            "doc_id": "29001760-roll_call_trainer_the_protect_act_and_protected_placespdf",
-            "pages": 3
           },
           {
             "id": 1457467,
@@ -7138,16 +6908,6 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1457821,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Joel_Sebastian_Valle_Narvaez_-_Brian_J._Farnum_-_Outlook.pdf",
-            "datetime": "2026-12-17T10:40:43.664137",
-            "title": "Joel_Sebastian_Valle_Narvaez_-_Brian_J._Farnum_-_Outlook.pdf",
-            "source": "Tewksbury Police Department",
-            "description": "",
-            "doc_id": "29006413-joel_sebastian_valle_narvaez_-_brian_j_farnum_-_outlookpdf",
-            "pages": 1
-          },
-          {
             "id": 1457822,
             "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Rudy_Garcia_Navarro_-_Brian_J._Farnum_-_Outlook.pdf",
             "datetime": "2026-12-17T10:40:43.664137",
@@ -7155,6 +6915,16 @@
             "source": "Tewksbury Police Department",
             "description": "",
             "doc_id": "29006414-rudy_garcia_navarro_-_brian_j_farnum_-_outlookpdf",
+            "pages": 1
+          },
+          {
+            "id": 1457821,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/TewksburyPoliceDepartment/224999/Joel_Sebastian_Valle_Narvaez_-_Brian_J._Farnum_-_Outlook.pdf",
+            "datetime": "2026-12-17T10:40:43.664137",
+            "title": "Joel_Sebastian_Valle_Narvaez_-_Brian_J._Farnum_-_Outlook.pdf",
+            "source": "Tewksbury Police Department",
+            "description": "",
+            "doc_id": "29006413-joel_sebastian_valle_narvaez_-_brian_j_farnum_-_outlookpdf",
             "pages": 1
           },
           {
@@ -12200,6 +11970,142 @@
             "description": "",
             "doc_id": "",
             "pages": 0
+          }
+        ],
+        "delivered": "email"
+      }
+    ]
+  },
+  {
+    "id": 220351,
+    "title": "Retraints",
+    "username": "joey1scott",
+    "absolute_url": "https://www.muckrock.com/foi/los-angeles-county-358/retraints-220351/",
+    "user": 136171,
+    "agency": 350,
+    "slug": "retraints",
+    "status": "done",
+    "embargo_status": "public",
+    "datetime_submitted": "2026-09-07T23:48:20.519917",
+    "datetime_done": "2026-12-15T13:47:21.929120",
+    "datetime_updated": "2026-12-15T13:47:21.929120",
+    "date_due": "2026-09-17",
+    "date_embargo": "2026-10-24",
+    "date_followup": null,
+    "days_until_due": null,
+    "disable_autofollowups": false,
+    "price": "0.00",
+    "tracking_id": "26-09096686",
+    "tags": [],
+    "communications": [
+      {
+        "foia": 220351,
+        "from_user": 136171,
+        "to_user": 9837,
+        "subject": "California Public Records Act Request: Retraints",
+        "datetime": "2026-09-07T23:48:20.650455",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the California Public Records Act, I hereby request the following records:\r\n\r\nHello, \r\n\r\nI'm seeking copies of Chief Memorandum's containing incidents about pregnant inmates being restrained. \r\n\r\nSee below police for reference on what I'm looking for: \r\n\r\n\"As soon as practically possible, the facility watch commander shall be notified any time a pregnant inmate has been restrained during labor. The details of the incident shall be documented in a Chief's Memorandum and include:\r\n\r\nReason for the restraints.\r\nReason which summoned the inmate's need for medical attention.\r\nMeasures taken to deescalate the situation.\r\nForce used (if any) and the number of deputies involved to put the inmate in restraints.\r\nDescription of when a supervisor was notified and the actions taken by the supervisor.\r\nAmount of time the inmate remained in restraints.\"\r\n\r\nSearch 2019 to today's date\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 calendar days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nJoey Scott",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 220351,
+        "from_user": 9837,
+        "to_user": 136171,
+        "subject": "Re: California Public Records Act Request: Retraints TRACK:0737000188",
+        "datetime": "2026-09-09T18:40:53.500030",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Good morning,\r\n\r\nYour PRA request was assigned 26-09096656.\r\n\r\nYou will hear from us soon.\n-CSS PRA",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 220351,
+        "from_user": 4420,
+        "to_user": 9837,
+        "subject": "RE: California Public Records Act Request #26-09096656",
+        "datetime": "2026-09-24T01:01:07.350525",
+        "response": false,
+        "autogenerated": true,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following California Public Records Act request, copied below, and originally submitted on Sept. 8, 2026. Please let me know when I can expect to receive a response.  You had assigned it reference number #26-09096656.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 220351,
+        "from_user": 9837,
+        "to_user": 136171,
+        "subject": "FW: California Public Records Act Request #26-09096656",
+        "datetime": "2026-09-24T10:32:05.372079",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Good morning, please see the attached extension letter.\r\n\r\nThank you\nCSS PRA",
+        "status": "partial",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1427881,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/09/24/PRA_26-09096656_45_Day_Extension_Letter_2026-09-24_07.11.16_AM.pdf",
+            "datetime": "2026-09-24T10:32:05.534988",
+            "title": "PRA 26-09096656 45 Day Extension Letter 2026-09-24 07.11.16 AM",
+            "source": "Los Angeles County Sheriff's Department, Los Angeles County, CA",
+            "description": "",
+            "doc_id": "28680582-pra-26-09096656-45-day-extension-letter-2026-09-24-071116-am",
+            "pages": 2
+          }
+        ],
+        "delivered": "email"
+      },
+      {
+        "foia": 220351,
+        "from_user": 9837,
+        "to_user": 136171,
+        "subject": "26-09096656 Response",
+        "datetime": "2026-12-15T13:47:21.929120",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "See attached.\n",
+        "status": "done",
+        "likely_foia": null,
+        "files": [
+          {
+            "id": 1457166,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/WRD3745.jpg",
+            "datetime": "2026-12-15T13:47:22.006228",
+            "title": "~WRD3745",
+            "source": "Los Angeles County Sheriff's Department, Los Angeles County, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457167,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/Response_Redacted.pdf",
+            "datetime": "2026-12-15T13:47:22.275191",
+            "title": "Response_Redacted",
+            "source": "Los Angeles County Sheriff's Department, Los Angeles County, CA",
+            "description": "",
+            "doc_id": "28996669-response_redacted",
+            "pages": 4
           }
         ],
         "delivered": "email"

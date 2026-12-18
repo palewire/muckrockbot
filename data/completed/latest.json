@@ -221,18 +221,7 @@
         "communication": "City of Monterey Park, CA\r\n\r\n************************************************************************\r\n\r\n\r\nA document has been released for record request #26-607:\r\n\r\n\r\n\r\n* 20261217MP - Rahman Response - Final.pdf\r\n\r\n\r\n\r\nDocument links are valid for one month.\r\n                   After January 17, you will need to sign in to view the document(s).\r\n\r\n\r\n************************************************************************                          \r\n<em>Questions about your request?</em> Reply to this email or sign in to contact staff at City of Monterey Park, CA.<br><br><em>Technical support:</em> See our <a href=\"https://www.civicplus.help/nextrequest/docs/requesters\">help page</a>",
         "status": "done",
         "likely_foia": null,
-        "files": [
-          {
-            "id": 1458489,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/20261217MP_-_Response_to_Flock_Letter.pdf",
-            "datetime": "2026-12-17T22:44:55.716108",
-            "title": "20261217MP_-_Response_to_Flock_Letter",
-            "source": "Alpha Assistance",
-            "description": "",
-            "doc_id": "29005796-20261217mp_-_response_to_flock_letter",
-            "pages": 5
-          }
-        ],
+        "files": [],
         "delivered": "portal"
       },
       {
@@ -250,34 +239,14 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1458490,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/Response_to_Monterey_Park_Tender_of_Defense_and_Indemnification_1.pdf",
-            "datetime": "2026-12-17T22:45:04.385753",
-            "title": "Response_to_Monterey_Park_Tender_of_Defense_and_Indemnification_1",
+            "id": 1458493,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/26-607_2026-12-17_19_47_58_-0800.zip",
+            "datetime": "2026-12-17T22:48:27.511706",
+            "title": "26-607_2026-12-17_19_47_58_-0800",
             "source": "Alpha Assistance",
             "description": "",
-            "doc_id": "29005797-response_to_monterey_park_tender_of_defense_and_indemnification_1",
-            "pages": 1
-          },
-          {
-            "id": 1458491,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/20261217MP_-_Rahman_Response_-_Final.pdf",
-            "datetime": "2026-12-17T22:45:04.798373",
-            "title": "20261217MP_-_Rahman_Response_-_Final",
-            "source": "Alpha Assistance",
-            "description": "",
-            "doc_id": "29005798-20261217mp_-_rahman_response_-_final",
-            "pages": 5
-          },
-          {
-            "id": 1458492,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/20261217MP_-_Response_to_Flock_Letter_J57aMfX.pdf",
-            "datetime": "2026-12-17T22:45:08.295311",
-            "title": "20261217MP_-_Response_to_Flock_Letter_J57aMfX",
-            "source": "Alpha Assistance",
-            "description": "",
-            "doc_id": "29005799-20261217mp_-_response_to_flock_letter_j57amfx",
-            "pages": 5
+            "doc_id": "",
+            "pages": 0
           }
         ],
         "delivered": "portal"
@@ -1693,20 +1662,20 @@
         "likely_foia": null,
         "files": [
           {
-            "id": 1458332,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
+            "id": 1458333,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/10_20_2026_Tourism.m4a",
             "datetime": "2026-12-17T17:40:24.147256",
-            "title": "Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
+            "title": "10_20_2026_Tourism.m4a",
             "source": "Lake Geneva City Clerk",
             "description": "",
             "doc_id": "",
             "pages": 0
           },
           {
-            "id": 1458333,
-            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/10_20_2026_Tourism.m4a",
+            "id": 1458332,
+            "ffile": "https://cdn.muckrock.com/inbound_request_attachments/LakeGenevaCityClerk/227457/Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
             "datetime": "2026-12-17T17:40:24.147256",
-            "title": "10_20_2026_Tourism.m4a",
+            "title": "Response_Letter-Milliette-Tourism_Recordings_Sept__Oct.pdf",
             "source": "Lake Geneva City Clerk",
             "description": "",
             "doc_id": "",
@@ -1900,6 +1869,121 @@
             "source": "Santa Rosa County Clerk, Guadalupe County, NM",
             "description": "",
             "doc_id": "29003052-ipra-rsponse",
+            "pages": 1
+          }
+        ],
+        "delivered": "email"
+      }
+    ]
+  },
+  {
+    "id": 227707,
+    "title": "Texoma HIDTA Executive Board employment recommendations",
+    "username": "hcvp",
+    "absolute_url": "https://www.muckrock.com/foi/navarro-31303/texoma-hidta-executive-board-employment-recommendations-227707/",
+    "user": 159539,
+    "agency": 16815,
+    "slug": "texoma-hidta-executive-board-employment-recommendations",
+    "status": "done",
+    "embargo_status": "public",
+    "datetime_submitted": "2026-11-23T11:33:36.722338",
+    "datetime_done": "2026-12-17T17:19:41.570919",
+    "datetime_updated": "2026-12-17T17:19:41.570919",
+    "date_due": "2026-12-09",
+    "date_embargo": null,
+    "date_followup": null,
+    "days_until_due": null,
+    "disable_autofollowups": false,
+    "price": "0.00",
+    "tracking_id": "",
+    "tags": [],
+    "communications": [
+      {
+        "foia": 227707,
+        "from_user": 159539,
+        "to_user": 22594,
+        "subject": "Texas Public Information Act Request: Texoma HIDTA Executive Board employment recommendations",
+        "datetime": "2026-11-23T11:33:36.809369",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Texas Public Information Act, I hereby request the following records:\r\n\r\n1. All records reflecting, transmitting or documenting the Texoma HIDTA Executive Board's vote or recommendation to terminate Rick Milteer's employment, as referenced in the letter of December 28, 2020 from Human Resources Coordinator Julie Wright. This includes the letter itself, any minutes, notes or recordings of the Board meeting at which the vote was taken, and any communication conveying the vote or recommendation to the County.\r\n2. All records, from January 1, 2025 through the date of this request, reflecting any vote, recommendation, approval, direction or request by the Texoma HIDTA Executive Board, or by any of its members or committees, about hiring, terminating, disciplining, promoting, reclassifying or setting the pay of any person employed by the County in a position funded by a HIDTA grant or assigned to the Texoma HIDTA.\r\n\r\nFor both items, \"records\" includes records held by County officers and employees assigned to the Texoma HIDTA, including the Director's office, whether kept on County systems or on other systems used for that work.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nHCvP",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "mail"
+      },
+      {
+        "foia": 227707,
+        "from_user": 4420,
+        "to_user": 22594,
+        "subject": "RE: Texas Public Information Act Request: Texoma HIDTA Executive Board employment recommendations",
+        "datetime": "2026-12-09T02:38:34.632897",
+        "response": false,
+        "autogenerated": true,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following Texas Public Information Act request, copied below, and originally submitted on Nov. 23, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "mail"
+      },
+      {
+        "foia": 227707,
+        "from_user": 159539,
+        "to_user": 22594,
+        "subject": "RE: Texas Public Information Act Request: Texoma HIDTA Executive Board employment recommendations",
+        "datetime": "2026-12-11T12:12:35.056426",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nI wanted to follow up on the following Texas Public Information Act request, copied below, and originally submitted on Nov. 23, 2026. Please let me know when I can expect to receive a response.\r\n\r\nThanks for your help, and let me know if further clarification is needed.\r\n---\r\nTo Whom It May Concern:\r\n\r\nPursuant to the Texas Public Information Act, I hereby request the following records:\r\n\r\n1. All records reflecting, transmitting or documenting the Texoma HIDTA Executive Board's vote or recommendation to terminate Rick Milteer's employment, as referenced in the letter of December 28, 2020 from Human Resources Coordinator Julie Wright. This includes the letter itself, any minutes, notes or recordings of the Board meeting at which the vote was taken, and any communication conveying the vote or recommendation to the County.\r\n2. All records, from January 1, 2025 through the date of this request, reflecting any vote, recommendation, approval, direction or request by the Texoma HIDTA Executive Board, or by any of its members or committees, about hiring, terminating, disciplining, promoting, reclassifying or setting the pay of any person employed by the County in a position funded by a HIDTA grant or assigned to the Texoma HIDTA.\r\n\r\nFor both items, \"records\" includes records held by County officers and employees assigned to the Texoma HIDTA, including the Director's office, whether kept on County systems or on other systems used for that work.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nHCvP",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 227707,
+        "from_user": 22594,
+        "to_user": 159539,
+        "subject": "Re: Texas Public Information Act Request: Texoma HIDTA Executive Board employment recommendations",
+        "datetime": "2026-12-11T15:41:29.610767",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Good afternoon,\r\n\r\nWe are working on your request and will get back to you promptly.\nRegards,\r\nSandy Davis",
+        "status": "processed",
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 227707,
+        "from_user": null,
+        "to_user": null,
+        "subject": "PIA HIDTA",
+        "datetime": "2026-12-17T17:19:41.570919",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "In reference to your Public Information Act request, please see the\r\nattached document.\r\n\r\n\r\n*Kind regards,*\r\n*Julie Wright*\r\nHR Coordinator\r\nNavarro County\r\n300 West 3rd Avenue, Suite 2\r\nCorsicana, Texas  75110\r\np 903-654-3039\r\nf 903-874-6053\r\nc 430-383-5555\r\n*jwright@navarrocounty.org <jwright@navarrocounty.org>*\r\n*Office Hours: 8am - 4:30pm*\r\nWebsite:\r\n*www.co.navarro.tx.us <http://www.co.navarro.tx.us>*\n",
+        "status": "done",
+        "likely_foia": 227707,
+        "files": [
+          {
+            "id": 1458324,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/RMilteer_Separation_Letter.pdf",
+            "datetime": "2026-12-17T17:19:41.641138",
+            "title": "RMilteer Separation Letter",
+            "source": "Navarro County Clerk, Navarro, TX",
+            "description": "",
+            "doc_id": "29005792-rmilteer-separation-letter",
             "pages": 1
           }
         ],
@@ -3829,6 +3913,220 @@
             "description": "",
             "doc_id": "29002637-shipman-legal-invoices-redacted",
             "pages": 94
+          }
+        ],
+        "delivered": "email"
+      }
+    ]
+  },
+  {
+    "id": 229809,
+    "title": "Flock Event Logs - San Luis Obispo Police Deparment",
+    "username": "JasonHunyar",
+    "absolute_url": "https://www.muckrock.com/foi/san-luis-obispo-3422/flock-event-logs-san-luis-obispo-police-deparment-229809/",
+    "user": 174647,
+    "agency": 5490,
+    "slug": "flock-event-logs-san-luis-obispo-police-deparment",
+    "status": "done",
+    "embargo_status": "public",
+    "datetime_submitted": "2026-12-17T08:09:40.284598",
+    "datetime_done": "2026-12-17T12:09:34.307480",
+    "datetime_updated": "2026-12-17T12:09:34.307480",
+    "date_due": "2026-12-27",
+    "date_embargo": null,
+    "date_followup": null,
+    "days_until_due": null,
+    "disable_autofollowups": false,
+    "price": "0.00",
+    "tracking_id": "",
+    "tags": [],
+    "communications": [
+      {
+        "foia": 229809,
+        "from_user": 174647,
+        "to_user": 27945,
+        "subject": "California Public Records Act Request: Flock Event Logs - San Luis Obispo Police Deparment",
+        "datetime": "2026-12-17T08:09:40.415065",
+        "response": false,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the California Public Records Act, I hereby request the following records:\r\n\r\nI am requesting a copy of the following record related to your agency's use of Flock Safety surveillance systems (including automated license plate reader, or \"ALPR,\" cameras):\r\n\r\nEvent Logs (full history)\r\n\r\nSpecifically, I am requesting the complete Flock \"Event Logs\" for your agency's account, covering its full history \u2014 from the date your agency's Flock Safety account was activated through the date of this request. This record documents administrative actions inside the account: granting or changing network sharing, adding users and roles, renaming cameras, and opening live camera streams. Please include all available fields: Timestamp, User, Event Type (create/update/delete), Entity Type, Entity Details, and Event ID. I have attached a screenshot from a Flock presentation on how the admin can access this.\r\n\r\nIf the full history exceeds a size or date range your export tool can produce in a single file, please produce it in sequential increments (e.g., the 31-day increments Flock's own export tool uses) rather than truncating or limiting the record to a shorter period.\r\n\r\nThis record can be exported from the Flock software's \"Insights\" section as a CSV file. Per Flock Safety's own \"Guide to Flock Safety Data for Open Records Laws\" (Sept. 3, 2025): \"The audit logs can be accessed via your agency's Flock admin dashboard on the 'Insights' tab.... Customers may download these logs in the user interface as spreadsheets in 31-day increments. It is recommended that Flock customer support assist customers with the downloads when feasible for timeframes larger than six months and major accounts.\" (Flock Safety, Guide to Flock Safety Data for Open Records Laws, Sept. 3, 2025.) Please provide the record in its original electronic format (CSV or Excel) where possible.\r\n\r\nPlease note that Flock has stated recently that they are going to be deleting these logs come January 1st. Please preserve these records.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 10 calendar days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nJason Hunyar",
+        "status": null,
+        "likely_foia": null,
+        "files": [],
+        "delivered": "email"
+      },
+      {
+        "foia": 229809,
+        "from_user": null,
+        "to_user": null,
+        "subject": "RE: California Public Records Act Request: Flock Event Logs - San Luis Obispo Police Deparment",
+        "datetime": "2026-12-17T11:58:49.478435",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Jason Hunyar,\r\n\r\nBefore we begin processing your request, please note that we have received various similar requests that we believe will satisfy your request. I have linked the requests below.\r\n\r\n\r\n  1.  PRR26296 Segal<https://opengov.slocity.org/WebLink/browse.aspx?id=229670>\r\n  2.  PRR26377 Katz-Lacabe<https://opengov.slocity.org/WebLink/Browse.aspx?id=231956>\r\n  3.  PRR26399 DeFlock SLO<https://opengov.slocity.org/WebLink/Browse.aspx?id=232617>\r\n  4.  PRR26400 DeFlock SLO<https://opengov.slocity.org/WebLink/Browse.aspx?id=232622>\r\n  5.  PRR26405 McGrath<https://opengov.slocity.org/WebLink/Browse.aspx?id=232824>\r\n  6.  PRR26432 Lopez<https://opengov.slocity.org/WebLink/Browse.aspx?id=234028>\r\n  7.  PRR26462 Lane<https://opengov.slocity.org/WebLink/Browse.aspx?id=234930>\r\n  8.  PRR25487 Fessel<https://opengov.slocity.org/WebLink/Browse.aspx?id=235630>\r\n  9.  PRR26643 Spence<https://opengov.slocity.org/WebLink/Browse.aspx?id=239667>\r\n\r\nIf these do not satisfy your request, please let me know and we will begin processing your request. Thank you.\r\n\r\nBest,\r\n\r\nAndrea Colunga-Lopez\r\npronouns she/her/hers\r\nDeputy City Clerk I\r\n[City of San Luis Obispo]<https://www.slocity.org>\r\nCity Administration\r\nE AColunga@slocity.org\r\nT 805.781.7105\r\nslocity.org<https://www.slocity.org>\r\n[Instagram]<https://www.instagram.com/cityofslo>[YouTube]<https://www.youtube.com/@CityofSanLuisObispo>[Facebook]<https://www.facebook.com/cityofslo>[Twitter]<https://www.twitter.com/city_of_slo>[LinkedIn]<https://www.linkedin.com/company/city-of-san-luis-obispo/mycompany/>\r\nStay connected with the City by signing up for e-notifications<https://www.slocity.org/services/how-do-i/register/e-notifications>\n",
+        "status": "done",
+        "likely_foia": 229809,
+        "files": [
+          {
+            "id": 1457858,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image002_dEloLQ5.png",
+            "datetime": "2026-12-17T11:58:49.533994",
+            "title": "image002",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457859,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image003.png",
+            "datetime": "2026-12-17T11:58:49.940823",
+            "title": "image003",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457860,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image004.png",
+            "datetime": "2026-12-17T11:58:49.990840",
+            "title": "image004",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457861,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image005.png",
+            "datetime": "2026-12-17T11:58:50.040752",
+            "title": "image005",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457862,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image006.png",
+            "datetime": "2026-12-17T11:58:50.086230",
+            "title": "image006",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457863,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image007.png",
+            "datetime": "2026-12-17T11:58:50.137373",
+            "title": "image007",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457864,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image001.gif",
+            "datetime": "2026-12-17T11:58:50.188225",
+            "title": "image001",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          }
+        ],
+        "delivered": "email"
+      },
+      {
+        "foia": 229809,
+        "from_user": null,
+        "to_user": null,
+        "subject": "RE: California Public Records Act Request: Flock Event Logs - San Luis Obispo Police Deparment",
+        "datetime": "2026-12-17T12:09:34.307480",
+        "response": true,
+        "autogenerated": false,
+        "thanks": false,
+        "full_html": false,
+        "communication": "Jason Hunyar,\r\n\r\nPlease also see the similar request linked below:\r\n\r\n\r\n  1.  PRR26027 Duncan - ALPR Records<https://opengov.slocity.org/WebLink/Browse.aspx?id=220358>\r\n  2.  PRR26506 Jaramillo - ALPR data 2024 to present<https://opengov.slocity.org/WebLink/Browse.aspx?id=236117>\r\n\r\nIf these additional links do not satisfy your request, please let me know and we will begin processing your request.\r\n\r\nThank you,\r\n\r\nAndrea Colunga-Lopez\r\npronouns she/her/hers\r\nDeputy City Clerk I\r\n[City of San Luis Obispo]<https://www.slocity.org>\r\nCity Administration\r\nE AColunga@slocity.org\r\nT 805.781.7105\r\nslocity.org<https://www.slocity.org>\r\n[Instagram]<https://www.instagram.com/cityofslo>[YouTube]<https://www.youtube.com/@CityofSanLuisObispo>[Facebook]<https://www.facebook.com/cityofslo>[Twitter]<https://www.twitter.com/city_of_slo>[LinkedIn]<https://www.linkedin.com/company/city-of-san-luis-obispo/mycompany/>\r\nStay connected with the City by signing up for e-notifications<https://www.slocity.org/services/how-do-i/register/e-notifications>\n",
+        "status": "done",
+        "likely_foia": 229809,
+        "files": [
+          {
+            "id": 1457865,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image002_MRGgXuJ.png",
+            "datetime": "2026-12-17T12:09:34.362704",
+            "title": "image002",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457866,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image003_AQKeANj.png",
+            "datetime": "2026-12-17T12:09:34.761646",
+            "title": "image003",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457867,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image004_ROiQQq5.png",
+            "datetime": "2026-12-17T12:09:34.887674",
+            "title": "image004",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457868,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image005_ZOxTVBg.png",
+            "datetime": "2026-12-17T12:09:34.981605",
+            "title": "image005",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457869,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image006_e5db1Gk.png",
+            "datetime": "2026-12-17T12:09:35.074503",
+            "title": "image006",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457870,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image007_hnFse5l.png",
+            "datetime": "2026-12-17T12:09:35.158314",
+            "title": "image007",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
+          },
+          {
+            "id": 1457871,
+            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/17/image008.gif",
+            "datetime": "2026-12-17T12:09:35.241746",
+            "title": "image008",
+            "source": "City of San Luis Obispo Police Department, San Luis Obispo, CA",
+            "description": "",
+            "doc_id": "",
+            "pages": 0
           }
         ],
         "delivered": "email"
@@ -10571,156 +10869,6 @@
             "description": "",
             "doc_id": "28996070-12-4-26-mr227061",
             "pages": 7
-          }
-        ],
-        "delivered": "mail"
-      }
-    ]
-  },
-  {
-    "id": 227055,
-    "title": "FOIA US Navy record 9/29",
-    "username": "eric.b425@aol.com",
-    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/foia-us-navy-record-929-227055/",
-    "user": 21558,
-    "agency": 3142,
-    "slug": "foia-us-navy-record-929",
-    "status": "done",
-    "embargo_status": "public",
-    "datetime_submitted": "2026-11-14T15:45:42.972531",
-    "datetime_done": "2026-12-15T02:00:09.984753",
-    "datetime_updated": "2026-12-15T02:00:09.984753",
-    "date_due": "2026-12-14",
-    "date_embargo": null,
-    "date_followup": null,
-    "days_until_due": null,
-    "disable_autofollowups": true,
-    "price": "0.00",
-    "tracking_id": "",
-    "tags": [],
-    "communications": [
-      {
-        "foia": 227055,
-        "from_user": 21558,
-        "to_user": 13082,
-        "subject": "Freedom of Information Act Request: FOIA US Navy record 9/29",
-        "datetime": "2026-11-14T15:45:43.077212",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Freedom of Information Act, I hereby request the following records:\r\n\r\nMilitary service records for subject below;\r\nName: William Woodruff\r\nBranch: United States Navy\r\nDOB - 6/21/1950\r\nDates of Service: Approx yrs 1969 to 1993\r\n\r\nRequest following documents;\r\n1) copy of Bronze Star Medal award citations\r\n2) copy of Navy Commendation Medal award citations\r\n3) History of assignments form NAVPERS 601-5\r\n4) copy of Presidential Unit Citation award certificate \r\n5) Training course/Service Schools attended form NAVPERS 601-4\r\n6) list of awards, date of release from Active Duty, Ratings\r\n7) Purple heart administrative remarks \r\nVietnam War\r\nRedact per 5 U.S.C. \u00a7 552(b)(6).\r\nI request hard copies of paperwork in the file showing this information.\r\nPlease mail hardcopies to:\r\nMUCKROCK NEWS Dept MR#\r\n263 HUNTINGTON AVE\r\nBOSTON, MA 02115\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 20 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nEric Bradley",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "fax"
-      },
-      {
-        "foia": 227055,
-        "from_user": 4420,
-        "to_user": 13082,
-        "subject": "RE: Freedom of Information Act Request: FOIA US Navy record 9/29",
-        "datetime": "2026-12-14T01:49:55.643018",
-        "response": false,
-        "autogenerated": true,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\n\nI wanted to follow up on the following Freedom of Information Act request, copied below, and originally submitted on Nov. 14, 2026. Please let me know when I can expect to receive a response.\n\nThanks for your help, and let me know if further clarification is needed.\n\n\n",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "fax"
-      },
-      {
-        "foia": 227055,
-        "from_user": 13082,
-        "to_user": 21558,
-        "subject": "",
-        "datetime": "2026-12-15T02:00:09.984753",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "A copy of documents responsive to the request.",
-        "status": "done",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1457042,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/12-4-26_MR227055.pdf",
-            "datetime": "2026-12-15T02:00:09.984753",
-            "title": "Responsive Documents",
-            "source": "National Personnel Records Center, Military Personnel Records, United States of America",
-            "description": "",
-            "doc_id": "28996068-12-4-26-mr227055",
-            "pages": 6
-          }
-        ],
-        "delivered": "mail"
-      }
-    ]
-  },
-  {
-    "id": 225069,
-    "title": "FOIA US Army Record 10/5 Lunde",
-    "username": "eric.b425@aol.com",
-    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/foia-us-army-record-105-lunde-225069/",
-    "user": 21558,
-    "agency": 3142,
-    "slug": "foia-us-army-record-105-lunde",
-    "status": "done",
-    "embargo_status": "public",
-    "datetime_submitted": "2026-10-23T14:00:25.862628",
-    "datetime_done": "2026-12-15T02:00:09.449898",
-    "datetime_updated": "2026-12-15T02:00:09.449898",
-    "date_due": "2026-11-23",
-    "date_embargo": null,
-    "date_followup": null,
-    "days_until_due": null,
-    "disable_autofollowups": true,
-    "price": "0.00",
-    "tracking_id": "",
-    "tags": [],
-    "communications": [
-      {
-        "foia": 225069,
-        "from_user": 21558,
-        "to_user": 13082,
-        "subject": "Freedom of Information Act Request: FOIA US Army Record 10/5 Lunde",
-        "datetime": "2026-10-23T14:00:25.970959",
-        "response": false,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "To Whom It May Concern:\r\n\r\nPursuant to the Freedom of Information Act, I hereby request the following records:\r\n\r\nMilitary service records concerning below:\r\nName: Henrik Lunde\r\nBranch: United States Army\r\nDOB: March 16, 1936\r\nDates of Service: Approx yrs 1960 to 1980 Colonel\r\n\r\nPlease provide the following documents \r\n1. Hard copy of Silver Star Medal Award citations\r\n2. Hard copy of Bronze Star medal award citations\r\n3. Hard copy of Meritorious Service Medal citation\r\n4. Section II Military Education/ training courses form\r\n5. Historical Assignments record\r\n6. List of awards, dates of service, date of discharge\r\n7. Hard copy of Legion of Merit award citation\r\n8. Copy of Army commendation award citation\r\nVietnam War\r\nPlease redact per U.S.C. \u00a7 552(b)(6).\r\nI request hard copies of paperwork in the file showing this information. \r\nPlease send copies to following:\r\nMUCKROCK NEWS DEPT MR#\r\n263 HUNTINGTON AVE\r\nBOSTON, MA 02115\r\n\r\nCOL Henrik O. Lunde \u2013  six Silver Stars, a Bronze Star with \u201cV,\u201d a Distinguished Flying Cross, four Bronze Stars with two Oak Leaf Clusters, and a Purple Heart.\r\n\r\nThe requested documents will be made available to the general public, and this request is not being made for commercial purposes.\r\n\r\nIn the event that there are fees, I would be grateful if you would inform me of the total charges in advance of fulfilling my request. I would prefer the request filled electronically, by e-mail attachment if available or CD-ROM if not.\r\n\r\nThank you in advance for your anticipated cooperation in this matter. I look forward to receiving your response to this request within 20 business days, as the statute requires.\r\n\r\nSincerely,\r\n\r\nEric Bradley",
-        "status": null,
-        "likely_foia": null,
-        "files": [],
-        "delivered": "mail"
-      },
-      {
-        "foia": 225069,
-        "from_user": 13082,
-        "to_user": 21558,
-        "subject": "",
-        "datetime": "2026-12-15T02:00:09.449898",
-        "response": true,
-        "autogenerated": false,
-        "thanks": false,
-        "full_html": false,
-        "communication": "A copy of documents responsive to the request.",
-        "status": "done",
-        "likely_foia": null,
-        "files": [
-          {
-            "id": 1457040,
-            "ffile": "https://cdn.muckrock.com/foia_files/2026/12/15/12-4-26_MR225204.pdf",
-            "datetime": "2026-12-15T02:00:09.449898",
-            "title": "Responsive Documents",
-            "source": "National Personnel Records Center, Military Personnel Records, United States of America",
-            "description": "",
-            "doc_id": "28996065-12-4-26-mr225204",
-            "pages": 14
           }
         ],
         "delivered": "mail"

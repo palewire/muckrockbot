@@ -116,7 +116,38 @@ type-check: ## run static type checks
 	@$(UV_RUN) ty check
 
 
-check: lint format-check type-check ## run all quality checks
+check: diff-check lint format-check type-check dependency-check workflow-check suppression-check ## run all quality checks
+
+
+verify: check test ## run every local check, including tests
+
+
+bootstrap: install-dev ## prepare this checkout and install locked dependencies
+
+
+diff-check: ## check the diff for whitespace errors
+	@git diff --check
+
+
+dependency-check: ## check dependency declarations with Deptry
+	@$(UV_RUN) deptry .
+
+
+workflow-check: ## audit GitHub Actions workflows with Zizmor
+	@$(UV_RUN) zizmor .github/workflows
+
+
+suppression-check: ## fail if lint or type-check suppressions grew past the baseline
+	@$(UV_RUN) python scripts/check_suppression_inventory.py
+
+
+link-skills: ## link .claude/skills to .github/skills so Claude Code finds the project skills
+	@if [ -e .claude/skills ] && [ ! -L .claude/skills ]; then \
+		echo ".claude/skills is a real folder, not a link. Move it aside first." >&2; \
+		exit 1; \
+	fi
+	@mkdir -p .claude
+	@ln -sfn ../.github/skills .claude/skills
 
 
 test: ## run all tests
@@ -149,6 +180,13 @@ help: ## Show this help. Example: make help
 
 # Mark all the commands that don't have a target
 .PHONY: all \
+        bootstrap \
+        dependency-check \
+        diff-check \
+        link-skills \
+        suppression-check \
+        verify \
+        workflow-check \
         download \
         check \
         fix \

@@ -1,0 +1,9 @@
+rules:
+  # Keep version-tagged Actions references until the template adopts SHA pinning.
+  unpinned-uses:
+    disable: true
+  # The scheduled bot must keep its checkout credentials: its last step
+  # commits and pushes the new data back to main.
+  artipacked:
+    ignore:
+      - etl.yaml

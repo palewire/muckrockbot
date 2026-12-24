@@ -8,7 +8,7 @@ This project uses Python 3.11 or newer and [uv](https://docs.astral.sh/uv/) for
 dependencies.
 
 ```sh
-make install-dev
+make bootstrap
 make check
 make test
 ```

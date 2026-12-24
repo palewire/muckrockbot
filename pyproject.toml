@@ -28,11 +28,13 @@ classifiers = [
 
 [dependency-groups]
 dev = [
+    "deptry>=0.20",
     "pre-commit>=4.0",
     "pytest>=8.3",
     "pytest-cov>=6.0",
     "ruff>=0.16.3",
     "ty>=0.0.1",
+    "zizmor>=1.0",
 ]
 
 [tool.setuptools.packages.find]

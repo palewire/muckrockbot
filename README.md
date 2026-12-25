@@ -17,37 +17,44 @@ Use `make fix` to apply safe lint and formatting changes. Tests use fake API
 responses and temporary data directories. They never call MuckRock or post to
 social accounts.
 
-## Restore authenticated downloads
+## MuckRock API v2 login
 
-API v1 remains available with a legacy API token. The bot intentionally uses
-`python-muckrock==0.1.1` to preserve its request filters, author credits and
-links. Obtain your token from MuckRock through a secure channel and save it
-as the `MUCKROCK_API_TOKEN` GitHub Actions secret. Do not put tokens in files,
-command arguments, logs or commits.
+MuckRock retired API v1, so the bot uses API v2 through
+[python-muckrock](https://pypi.org/project/python-muckrock/) 2.3.0 or newer. v2 needs
+a MuckRock account login (a username and password) instead of a legacy token. A
+dedicated account for the bot is the safest choice. Save them as the
+`MUCKROCK_USERNAME` and `MUCKROCK_PASSWORD` GitHub Actions secrets. Do not put them in
+files, command arguments, logs or commits. The old `MUCKROCK_API_TOKEN` secret is no
+longer used and can be deleted.
 
-For local use, supply the same environment variable through your secret
-manager. Then check authentication and both response shapes without saving
-anything or posting:
+For local use, supply the same two environment variables through your secret manager.
+Then check the login and both feeds without saving anything or posting:
 
 ```sh
 uv run python -m muckrockbot.download --check
 ```
 
-Downloads request one page of up to 50 public records per feed, ordered newest
-first. Submitted requests must have a submission date. Completed requests must
-have a completion date and status `done`. Both feeds are validated before any
-snapshots are written; invalid credentials, HTTP failures and malformed
-responses fail the command rather than replacing good data with an error.
-This is not a historical download or recovery system: requests outside the
-latest 50 can be missed between runs.
+v2 has no sort option, so each feed asks for the last two days of public requests,
+follows every page, and keeps the newest 50 by date. If the window ever holds more
+than 10 pages the command fails rather than risk missing the newest requests.
+Submitted requests must have a submission date. Completed requests must have a
+completion date and status `done`. Both feeds are validated before any snapshots are
+written; failed logins, HTTP errors and malformed responses fail the command rather
+than replacing good data with an error.
+
+v2 does not return a request's web address or its author's name. After finding new
+requests, `make enrich` builds each link from the request's agency and jurisdiction
+(`/foi/<jurisdiction>-<id>/<slug>-<id>/`), and posts no longer name the author:
+MuckRock only lets non-staff accounts look up users in their own organizations.
+If any link lookup fails, nothing is posted.
 
 ### Public-record approval and restarting posts
 
 Authentication changes which records the API can return. The bot explicitly
 requests and checks `embargo_status=public` and excludes authenticated-only
-account fields from snapshots. However, v1 does not identify public records
+account fields from snapshots. However, the API does not identify public records
 marked `noindex`, which were excluded from the previous anonymous feed.
-Token access alone does **not** resolve that difference.
+Logging in does **not** resolve that difference.
 
 Until you approve including all records marked public, or MuckRock provides
 a supported way to preserve the old exclusions, leave the repository variable
@@ -76,11 +83,3 @@ uv run python -m muckrockbot.download --allow-public-feed --data-dir /tmp/muckro
 
 This saves data but does not post. Use a fresh temporary directory for manual
 experiments rather than changing the checked-in snapshots.
-
-## Later API v2 migration
-
-A production move to API v2 remains separate: v2 requires a bot account
-with JWT authentication and does not provide the public author name or
-`noindex` visibility information that this bot needs to preserve its existing
-posts and public-only feed. Do not update `python-muckrock` beyond `0.1.1` or
-enable v2 downloads until MuckRock provides supported access to those fields.

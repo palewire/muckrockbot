@@ -83,6 +83,11 @@ transform: ## Transforming data
 	@$(PYTHON) muckrockbot.transform
 
 
+enrich: ## Add web addresses to new requests
+	$(call banner,       🔗 Adding links 🔗)
+	@$(PYTHON) muckrockbot.enrich
+
+
 tweet: ## Tweet new data
 	$(call banner,       🐦 Tweeting 🐦)
 	@$(PYTHON) muckrockbot.tweet
@@ -188,6 +193,7 @@ help: ## Show this help. Example: make help
         verify \
         workflow-check \
         download \
+        enrich \
         check \
         fix \
         format-check \

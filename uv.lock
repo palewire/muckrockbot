@@ -463,7 +463,7 @@ requires-dist = [
     { name = "click", specifier = ">=8.1.3" },
     { name = "mastodon-py", specifier = ">=1.8.1" },
     { name = "python-dateutil", specifier = ">=2.8.2" },
-    { name = "python-muckrock", specifier = "==0.1.1" },
+    { name = "python-muckrock", specifier = ">=2.3.0,<3" },
     { name = "python-twitter", specifier = ">=3.5" },
     { name = "pytz", specifier = ">=2022.6" },
     { name = "requests", specifier = ">=2.32" },
@@ -607,14 +607,33 @@ wheels = [
 
 [[package]]
 name = "python-muckrock"
-version = "0.1.1"
+version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "python-dateutil" },
+    { name = "python-squarelet" },
+    { name = "ratelimit" },
     { name = "requests" },
+    { name = "token-bucket" },
+    { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/92/ef/23ad51611f59f789014b82b8eccdf2afabfdbe0022999b54b740b30e1160/python-muckrock-0.1.1.tar.gz", hash = "sha256:51f0fd61826707d8171bba7e97eb7af29c29a6972fb0a172ad8b9747c6ad6103", size = 26733, upload-time = "2022-05-02T11:09:28.657Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/59/a24bc5de1ba0f83faa75105e695e3bc6e88576f7e18624aa181dc188034a/python_muckrock-2.3.0.tar.gz", hash = "sha256:a7833bac051255c7953abd0dcad9a04813136c5b0a8ee9022740c92e96f782e0", size = 44197, upload-time = "2026-06-15T23:45:21.385Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ee/88/471bc39fae919e18ef260f1268dc4278b0b58ef5160325097dafcbbe248e/python_muckrock-0.1.1-py2.py3-none-any.whl", hash = "sha256:6f5d6a5071e712a18f809bcbc857460917ba214977e74a7bbf26d4c3e26c73fa", size = 5141, upload-time = "2022-05-02T11:09:27.351Z" },
+    { url = "https://files.pythonhosted.org/packages/14/61/70e618bf0cc4f3a833180fbeb7c779a01cbfa38adbeda7eb6698291ee343/python_muckrock-2.3.0-py3-none-any.whl", hash = "sha256:88c4715699059245af01f97adbbd65fa93273adf3d3855c24955726dc1a9f922", size = 33653, upload-time = "2026-06-15T23:45:20.349Z" },
+]
+
+[[package]]
+name = "python-squarelet"
+version = "0.6.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "ratelimit" },
+    { name = "requests" },
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e9/77/6de7efec3c8b857406d4a4f7f8899ebbafd20f62ab8674a8e9e7b0bbda14/python_squarelet-0.6.1.tar.gz", hash = "sha256:1a03b97d827e0ea36dc38fe27968dd8f5b1d8bcc156544cb60045ecb82bc4ba8", size = 19686, upload-time = "2026-12-11T15:21:07.628Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/62/c1/6567cb54844e3cdfc3034131df0d7c63dd05a1d2fc668fb2477a9b1d52cc/python_squarelet-0.6.1-py3-none-any.whl", hash = "sha256:eb7b847881f6df5d33f600903eeff779518be72e50845924e1c61359ba7a2f2e", size = 21062, upload-time = "2026-12-11T15:21:06.704Z" },
 ]
 
 [[package]]
@@ -696,6 +715,12 @@ wheels = [
 ]
 
 [[package]]
+name = "ratelimit"
+version = "2.2.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ab/38/ff60c8fc9e002d50d48822cc5095deb8ebbc5f91a6b8fdd9731c87a147c9/ratelimit-2.2.1.tar.gz", hash = "sha256:af8a9b64b821529aca09ebaf6d8d279100d766f19e90b5059ac6a718ca6dee42", size = 5251, upload-time = "2018-12-17T18:55:49.675Z" }
+
+[[package]]
 name = "requests"
 version = "2.34.2"
 source = { registry = "https://pypi.org/simple" }
@@ -771,6 +796,15 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/2e/09/28329441dfa2c463e2d377a69d4ebbe4d51665e9dbd49fb421f3bc80d775/ruff-0.17.6-py3-none-win32.whl", hash = "sha256:c2f4af6670b7a0501904e881bb3f1f24bd0d964dec1eedbd85f0eb73786e1128", size = 9966266, upload-time = "2026-11-19T15:56:21.581Z" },
     { url = "https://files.pythonhosted.org/packages/4b/9d/18ba9730addfc7554c70d6f171fb8dc2c08e774d9fb2b98e7946ef845c59/ruff-0.17.6-py3-none-win_amd64.whl", hash = "sha256:9cd2fd9923e9806b8b6b67a3469e2258e84bd4d21e45d5a1a690afdfb9c8e57d", size = 10365847, upload-time = "2026-11-19T15:56:23.582Z" },
     { url = "https://files.pythonhosted.org/packages/70/8a/59c33e2a64a4f9672f7f842a0dc522915cfbbaffd13d37d0cec57d1c5c5d/ruff-0.17.6-py3-none-win_arm64.whl", hash = "sha256:d8b14e1473dc86ab9069cf7a2ba5041dc012f59110201844ed04cfddf07055a0", size = 9926224, upload-time = "2026-11-19T15:56:25.269Z" },
+]
+
+[[package]]
+name = "token-bucket"
+version = "0.4.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/8d/17/bf09fd3373ff3098151978ca2abde0b125589459a4724885731f7f877c0c/token_bucket-0.4.0.tar.gz", hash = "sha256:80f94bbe85be8f5adccd51330c26d07e6efdf6e154657cf107f7e65ce510d886", size = 11998, upload-time = "2026-06-12T19:32:43.692Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c6/85/0a9e1f712f1be611f6ca9db2849925c483bcda41674412013e27e3fcd0a0/token_bucket-0.4.0-py3-none-any.whl", hash = "sha256:16a90125a696b9e22e3e2f20ea9060a5abf07572bf91500142e3b3747d30e568", size = 9869, upload-time = "2026-06-12T19:32:42.569Z" },
 ]
 
 [[package]]

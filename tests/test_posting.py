@@ -12,13 +12,10 @@ from muckrockbot import toot, tweet
 ADDITIONS = [
     {
         "title": "Police reports",
-        "username": "reporter",
         "absolute_url": "https://www.muckrock.com/foi/example-1/",
     }
 ]
-EXPECTED_TEXT = (
-    "Police reports by reporter \n\n https://www.muckrock.com/foi/example-1/"
-)
+EXPECTED_TEXT = "Police reports\n\nhttps://www.muckrock.com/foi/example-1/"
 
 
 def _write_additions(tmp_path, monkeypatch, module):

@@ -1,473 +1,261 @@
-"""Offline regression tests for authenticated MuckRock v1 downloads."""
+from datetime import UTC, datetime
 
 import pytest
-import requests
+from muckrock.exceptions import APIError, CredentialsFailedError
 
-from muckrockbot import client
-from tests.helpers import make_response, request_row
+from muckrockbot import client as client_module
+from muckrockbot.client import DownloadError, PublicFoiaClient
+from tests.helpers import FakeApi, make_response, page, request_row
+
+NOW = datetime(2026, 9, 3, 12, 0, tzinfo=UTC)
 
 
-@pytest.mark.parametrize(
-    ("method", "expected_params"),
-    [
-        (
-            "submitted",
-            {
-                "ordering": "-datetime_submitted",
-                "has_datetime_submitted": 2,
-                "has_datetime_done": 1,
-                "embargo_status": "public",
-                "page_size": 50,
-            },
-        ),
-        (
-            "completed",
-            {
-                "ordering": "-datetime_done",
-                "has_datetime_submitted": 1,
-                "has_datetime_done": 2,
-                "status": "done",
-                "embargo_status": "public",
-                "page_size": 50,
-            },
-        ),
-    ],
-)
-def test_legacy_filter_encodes_public_feed_queries(
-    method: str, expected_params: dict[str, str | int], monkeypatch: pytest.MonkeyPatch
-) -> None:
-    """Use the inherited filter encoding with the hardened v1 transport.
+def build(routes: dict) -> tuple[PublicFoiaClient, FakeApi]:
+    """Build a client over a fake API.
 
     Args:
-        method: Public feed method to call.
-        expected_params: Exact query encoding expected from the legacy filter.
-        monkeypatch: Pytest helper for replacing the request seam.
+        routes: Queued responses for the fake API.
 
     Returns:
-        None. Assertions confirm query, authentication, and timeout values.
+        The client and its fake API.
 
     Example:
-        Run with ``pytest tests/test_client.py::test_legacy_filter_encodes_public_feed_queries``.
+        ``build({"requests/": [make_response(page())]})``.
     """
-    calls: list[tuple[str, dict[str, object]]] = []
-    completed = method == "completed"
-
-    def capture_get(url: str, **kwargs: object) -> requests.Response:
-        """Capture one expected legacy request and return a valid page.
-
-        Args:
-            url: Requested endpoint URL.
-            **kwargs: Request arguments passed by the client.
-
-        Returns:
-            A synthetic one-record response.
-
-        Example:
-            ``capture_get("https://www.muckrock.com/api_v1/foia/")``.
-        """
-        calls.append((url, kwargs))
-        return make_response({"results": [request_row(1, completed=completed)]})
-
-    monkeypatch.setattr(client.requests, "get", capture_get)
-
-    records = getattr(client.PublicFoiaClient("test-token"), method)()
-
-    assert records[0]["id"] == 1
-    assert calls == [
-        (
-            "https://www.muckrock.com/api_v1/foia/",
-            {
-                "params": expected_params,
-                "headers": {
-                    "Authorization": "Token test-token",
-                    "Accept": "application/json",
-                },
-                "timeout": 20,
-            },
-        )
-    ]
+    api = FakeApi(routes)
+    return PublicFoiaClient(api, now=NOW), api
 
 
-@pytest.mark.parametrize("records", [[], [request_row(1)]])
-def test_client_accepts_empty_and_short_public_pages(
-    records: list[dict[str, object]], monkeypatch: pytest.MonkeyPatch
-) -> None:
-    """Accept valid first pages that contain fewer than the requested 50 records.
+def test_submitted_asks_for_a_public_window_and_sorts_newest_first() -> None:
+    """Send the v2 filters and order the records itself, since v2 has no ordering."""
+    rows = [request_row(1), request_row(3), request_row(2)]
+    client, api = build({"requests/": [make_response(page(*rows))]})
 
-    Args:
-        records: Valid result rows for the synthetic page.
-        monkeypatch: Pytest helper for replacing the request seam.
+    result = client.submitted()
 
-    Returns:
-        None. Assertions confirm valid responses are returned unchanged.
+    assert [row["id"] for row in result] == [3, 2, 1]
+    _, kwargs = api.calls[0]
+    assert kwargs["params"] == {
+        "datetime_submitted__gte": "2026-09-01T12:00:00+00:00",
+        "embargo_status": "public",
+        "page_size": 50,
+    }
 
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_accepts_empty_and_short_public_pages``.
-    """
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response({"results": records}),
+
+def test_completed_filters_on_done_status() -> None:
+    """Ask only for finished requests and order by completion time."""
+    rows = [request_row(1, completed=True), request_row(2, completed=True)]
+    client, api = build({"requests/": [make_response(page(*rows))]})
+
+    result = client.completed()
+
+    assert [row["id"] for row in result] == [2, 1]
+    assert api.calls[0][1]["params"]["status"] == "done"
+    assert api.calls[0][1]["params"]["datetime_done__gte"] == (
+        "2026-09-01T12:00:00+00:00"
     )
 
-    assert client.PublicFoiaClient("test-token").submitted() == records
 
-
-def test_client_ignores_next_page_link(
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Download only the initial 50-record page even when a next link is supplied.
-
-    Args:
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm no second request is issued.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_ignores_next_page_link``.
-    """
-    calls = 0
-    rows = [request_row(index) for index in range(50, 0, -1)]
-
-    def page_with_next(url: str, **kwargs: object) -> requests.Response:
-        """Return one page that advertises a next URL.
-
-        Args:
-            url: Requested endpoint URL.
-            **kwargs: Request arguments passed by the client.
-
-        Returns:
-            A synthetic response containing a ``next`` link.
-
-        Example:
-            ``page_with_next("https://www.muckrock.com/api_v1/foia/")``.
-        """
-        nonlocal calls
-        calls += 1
-        return make_response(
-            {
-                "next": "https://www.muckrock.com/api_v1/foia/?page=2",
-                "results": rows,
-            }
-        )
-
-    monkeypatch.setattr(client.requests, "get", page_with_next)
-
-    assert client.PublicFoiaClient("test-token").submitted() == rows
-    assert calls == 1
-
-
-@pytest.mark.parametrize(
-    ("payload", "raw_content", "expected_message"),
-    [
-        ({}, None, "missing a results list"),
-        ({"results": {}}, None, "missing a results list"),
-        (None, b"<html>login page</html>", "invalid JSON"),
-    ],
-)
-def test_client_rejects_invalid_response_envelopes(
-    payload: object,
-    raw_content: bytes | None,
-    expected_message: str,
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Reject missing results lists and non-JSON response bodies safely.
-
-    Args:
-        payload: JSON payload for the response.
-        raw_content: Optional invalid response content.
-        expected_message: Safe error text expected from the client.
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm response bodies are not exposed.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_rejects_invalid_response_envelopes``.
-    """
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response(payload, raw_content=raw_content),
-    )
-
-    with pytest.raises(client.DownloadError, match=expected_message) as error:
-        client.PublicFoiaClient("test-token").submitted()
-
-    assert "login page" not in str(error.value)
-
-
-@pytest.mark.parametrize(
-    ("status_code", "expected_message"),
-    [
-        (401, "rejected access"),
-        (403, "rejected access"),
-        (404, "HTTP 404"),
-        (429, "rate limit"),
-        (500, "HTTP 500"),
-    ],
-)
-def test_client_reports_safe_http_errors(
-    status_code: int, expected_message: str, monkeypatch: pytest.MonkeyPatch
-) -> None:
-    """Convert API HTTP failures into messages that expose no response details.
-
-    Args:
-        status_code: Synthetic HTTP response status.
-        expected_message: Safe error text expected from the client.
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm status-specific safe errors are raised.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_reports_safe_http_errors``.
-    """
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response(
-            {"detail": "token-secret and response body must not be shown"}, status_code
-        ),
-    )
-
-    with pytest.raises(client.DownloadError, match=expected_message) as error:
-        client.PublicFoiaClient("test-token").submitted()
-
-    assert "token-secret" not in str(error.value)
-
-
-def test_client_reports_timeout_without_network_details(
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Convert transport failures to a generic actionable download error.
-
-    Args:
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm timeout internals are not exposed.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_reports_timeout_without_network_details``.
-    """
-
-    def raise_timeout(*args: object, **kwargs: object) -> requests.Response:
-        """Raise a synthetic timeout from the request seam.
-
-        Args:
-            *args: Positional arguments passed to ``requests.get``.
-            **kwargs: Keyword arguments passed to ``requests.get``.
-
-        Returns:
-            This function does not return.
-
-        Raises:
-            requests.Timeout: Always.
-
-        Example:
-            ``raise_timeout()``.
-        """
-        raise requests.Timeout("private connection detail")
-
-    monkeypatch.setattr(client.requests, "get", raise_timeout)
-
-    with pytest.raises(client.DownloadError, match="Could not reach MuckRock") as error:
-        client.PublicFoiaClient("test-token").submitted()
-
-    assert "private connection detail" not in str(error.value)
-
-
-def test_client_rejects_pages_larger_than_fifty(
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Reject a response that violates the one-page record limit.
-
-    Args:
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm oversized pages are not accepted.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_rejects_pages_larger_than_fifty``.
-    """
-    rows = [request_row(index) for index in range(1, 52)]
-    monkeypatch.setattr(
-        client.requests, "get", lambda *args, **kwargs: make_response({"results": rows})
-    )
-
-    with pytest.raises(client.DownloadError, match="more than the requested 50"):
-        client.PublicFoiaClient("test-token").submitted()
-
-
-@pytest.mark.parametrize(
-    "field", ["title", "username", "absolute_url", "status", "datetime_submitted"]
-)
-def test_client_rejects_missing_required_submitted_fields(
-    field: str, monkeypatch: pytest.MonkeyPatch
-) -> None:
-    """Reject submitted rows that omit a required public snapshot field.
-
-    Args:
-        field: Required field removed from the valid fixture.
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm the field-specific validation failure.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_rejects_missing_required_submitted_fields``.
-    """
-    row = request_row(1)
-    row.pop(field)
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response({"results": [row]}),
-    )
-
-    with pytest.raises(client.DownloadError, match=f"valid {field}"):
-        client.PublicFoiaClient("test-token").submitted()
-
-
-@pytest.mark.parametrize(
-    ("row", "method", "expected_message"),
-    [
-        ("not a request object", "submitted", "not an object"),
-        (request_row(1, id=True), "submitted", "valid integer ID"),
-        (request_row(1, id="1"), "submitted", "valid integer ID"),
-        (request_row(0), "submitted", "valid integer ID"),
-        (request_row(1, username=" "), "submitted", "valid username"),
-        (request_row(1, embargo_status="private"), "submitted", "non-public"),
-        (request_row(1, embargo_status=None), "submitted", "non-public"),
-        (
-            request_row(1, datetime_submitted=None),
-            "submitted",
-            "valid datetime_submitted",
-        ),
-        (
-            request_row(1, datetime_submitted="yesterday"),
-            "submitted",
-            "invalid request date or URL",
-        ),
-        (
-            request_row(1, absolute_url="https://example.com/foi/request"),
-            "submitted",
-            "outside its public site",
-        ),
-        (
-            request_row(1, completed=True, status="processing"),
-            "completed",
-            "status done",
-        ),
-        (
-            request_row(1, completed=True, datetime_done=None),
-            "completed",
-            "valid datetime_done",
-        ),
-    ],
-)
-def test_client_rejects_malformed_or_nonpublic_records(
-    row: object,
-    method: str,
-    expected_message: str,
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Reject malformed IDs, public status violations, invalid links, and bad dates.
-
-    Args:
-        row: Synthetic invalid result row.
-        method: Feed method through which to validate the row.
-        expected_message: Validation text expected from the client.
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm invalid rows cannot become snapshots.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_rejects_malformed_or_nonpublic_records``.
-    """
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response({"results": [row]}),
-    )
-
-    with pytest.raises(client.DownloadError, match=expected_message):
-        getattr(client.PublicFoiaClient("test-token"), method)()
-
-
-def test_client_rejects_duplicate_ids(
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Reject a first page containing the same request identifier twice.
-
-    Args:
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm duplicate records are not returned.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_rejects_duplicate_ids``.
-    """
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response(
-            {"results": [request_row(1), request_row(1, title="Repeated")]}
-        ),
-    )
-
-    with pytest.raises(client.DownloadError, match="duplicate request IDs"):
-        client.PublicFoiaClient("test-token").submitted()
-
-
-def test_client_drops_authenticated_only_top_level_fields(
-    monkeypatch: pytest.MonkeyPatch,
-) -> None:
-    """Keep existing snapshot fields while removing account-only response metadata.
-
-    Args:
-        monkeypatch: Pytest helper for replacing the request seam.
-
-    Returns:
-        None. Assertions confirm private top-level fields never leave the client.
-
-    Example:
-        Run with ``pytest tests/test_client.py::test_client_drops_authenticated_only_top_level_fields``.
-    """
-    row = request_row(
-        1,
-        agency="Example agency",
-        tags=["transparency"],
-        notes="private note",
-        email="private@example.com",
-        mail_id=3,
-        read_collaborators=["staff"],
-        edit_collaborators=["staff"],
-    )
-    monkeypatch.setattr(
-        client.requests,
-        "get",
-        lambda *args, **kwargs: make_response({"results": [row]}),
-    )
-
-    records = client.PublicFoiaClient("test-token").submitted()
-
-    assert records == [
+def test_pages_are_followed_and_trimmed_to_fifty() -> None:
+    """Follow the next link, then keep only the newest 50."""
+    first = [request_row(i) for i in range(1, 41)]
+    second = [request_row(i) for i in range(41, 59)]
+    client, api = build(
         {
-            key: value
-            for key, value in row.items()
-            if key
-            not in {
-                "notes",
-                "email",
-                "mail_id",
-                "read_collaborators",
-                "edit_collaborators",
-            }
+            "requests/": [make_response(page(*first, next_url="https://x.test/p2"))],
+            "https://x.test/p2": [make_response(page(*second))],
         }
-    ]
+    )
+
+    result = client.submitted()
+
+    assert len(result) == 50
+    assert result[0]["id"] == 58
+    assert api.calls[1][1] == {"full_url": True}
+
+
+def test_too_many_pages_is_an_error_not_a_silent_gap() -> None:
+    """Fail when the window holds more pages than the cap, since newest could be missed."""
+    routes = {
+        "requests/": [make_response(page(request_row(1), next_url="https://x.test/0"))]
+    }
+    for index in range(PublicFoiaClient.MAX_PAGES):
+        routes[f"https://x.test/{index}"] = [
+            make_response(
+                page(
+                    request_row(100 + index),
+                    next_url=f"https://x.test/{index + 1}",
+                )
+            )
+        ]
+    client, _ = build(routes)
+
+    with pytest.raises(DownloadError, match="more pages"):
+        client.submitted()
+
+
+def test_snapshot_drops_fields_outside_the_allowlist() -> None:
+    """Keep private account fields out of the saved data."""
+    row = request_row(1, edit_collaborators=[4], read_collaborators=[5], notes="x")
+    client, _ = build({"requests/": [make_response(page(row))]})
+
+    (record,) = client.submitted()
+
+    assert "edit_collaborators" not in record
+    assert "read_collaborators" not in record
+    assert "notes" not in record
+    assert record["slug"] == "request-title-1"
+
+
+@pytest.mark.parametrize(
+    "overrides",
+    [
+        {"embargo_status": "embargo"},
+        {"id": 0},
+        {"id": "1"},
+        {"title": ""},
+        {"slug": None},
+        {"datetime_submitted": None},
+        {"datetime_submitted": "yesterday"},
+    ],
+)
+def test_invalid_submitted_records_fail(overrides: dict) -> None:
+    """Reject malformed or non-public records so no bad snapshot is written."""
+    client, _ = build({"requests/": [make_response(page(request_row(1, **overrides)))]})
+
+    with pytest.raises(DownloadError):
+        client.submitted()
+
+
+def test_completed_record_must_have_status_done() -> None:
+    """Reject a completed-feed record that is not done."""
+    row = request_row(1, completed=True, status="rejected")
+    client, _ = build({"requests/": [make_response(page(row))]})
+
+    with pytest.raises(DownloadError, match="status done"):
+        client.completed()
+
+
+def test_duplicate_ids_fail() -> None:
+    """Reject a feed that repeats a request."""
+    client, _ = build(
+        {"requests/": [make_response(page(request_row(1), request_row(1)))]}
+    )
+
+    with pytest.raises(DownloadError, match="duplicate"):
+        client.submitted()
+
+
+@pytest.mark.parametrize(
+    ("error", "message"),
+    [
+        (CredentialsFailedError(), "rejected access"),
+        (APIError(), "Could not reach"),
+        (OSError("boom"), "Could not reach"),
+    ],
+)
+def test_errors_become_safe_messages(error: Exception, message: str) -> None:
+    """Turn library and network errors into short messages without details."""
+    client, _ = build({"requests/": [error]})
+
+    with pytest.raises(DownloadError, match=message):
+        client.submitted()
+
+
+@pytest.mark.parametrize(
+    "response",
+    [
+        make_response(None, raw_content=b"<html>"),
+        make_response([]),
+        make_response({"results": "nope", "next": None}),
+    ],
+)
+def test_bad_responses_fail(response) -> None:
+    """Reject non-JSON and wrongly shaped pages."""
+    client, _ = build({"requests/": [response]})
+
+    with pytest.raises(DownloadError):
+        client.submitted()
+
+
+def test_request_url_follows_agency_to_jurisdiction_and_caches() -> None:
+    """Build the public link from the agency's jurisdiction, once per agency."""
+    client, api = build(
+        {
+            "agencies/20/": [make_response({"id": 20, "jurisdiction": 7})],
+            "jurisdictions/7/": [make_response({"id": 7, "slug": "new-york"})],
+        }
+    )
+
+    first = client.request_url(request_row(5, slug="my-request"))
+    second = client.request_url(request_row(6, slug="other"))
+
+    assert first == "https://www.muckrock.com/foi/new-york-7/my-request-5/"
+    assert second == "https://www.muckrock.com/foi/new-york-7/other-6/"
+    assert len(api.calls) == 2
+
+
+@pytest.mark.parametrize(
+    "routes",
+    [
+        {"agencies/20/": [make_response({"jurisdiction": None})]},
+        {
+            "agencies/20/": [make_response({"jurisdiction": 7})],
+            "jurisdictions/7/": [make_response({"slug": ""})],
+        },
+    ],
+)
+def test_request_url_fails_without_jurisdiction_data(routes: dict) -> None:
+    """Fail rather than post a link with a missing piece."""
+    client, _ = build(routes)
+
+    with pytest.raises(DownloadError):
+        client.request_url(request_row(5))
+
+
+def test_request_url_needs_an_agency_id() -> None:
+    """Fail when the request has no agency ID."""
+    client, _ = build({})
+
+    with pytest.raises(DownloadError, match="agency"):
+        client.request_url(request_row(5, agency=None))
+
+
+def test_login_requires_both_values() -> None:
+    """Reject empty logins before any network call."""
+    with pytest.raises(DownloadError, match="MUCKROCK_USERNAME"):
+        PublicFoiaClient.login("", "")
+    with pytest.raises(DownloadError, match="MUCKROCK_USERNAME"):
+        PublicFoiaClient.login("user", "")
+
+
+def test_login_sets_an_identifiable_user_agent(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Replace the library's generic user agent with one that names the bot."""
+
+    class FakeMuckRock:
+        """Login stand-in with the one attribute the client sets."""
+
+        def __init__(self, username: str, password: str) -> None:
+            self.session = type("Session", (), {"headers": {}})()
+
+    monkeypatch.setattr(client_module, "MuckRock", FakeMuckRock)
+
+    client = PublicFoiaClient.login(" user ", "pw")
+
+    assert "github.com/palewire/muckrockbot" in client.api.session.headers["User-Agent"]
+
+
+def test_login_failure_is_a_safe_message(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Hide the password and server details when the login is rejected."""
+
+    def reject(username: str, password: str) -> None:
+        raise CredentialsFailedError()
+
+    monkeypatch.setattr(client_module, "MuckRock", reject)
+
+    with pytest.raises(DownloadError, match="rejected the username") as info:
+        PublicFoiaClient.login("user", "secret-pw")
+
+    assert "secret-pw" not in str(info.value)

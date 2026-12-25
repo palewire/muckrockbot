@@ -18,7 +18,7 @@ jobs:
   run:
     name: Run
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -34,31 +34,13 @@ jobs:
       - name: Install dependencies
         run: uv sync --locked
 
-      - id: preflight
-        name: Check API v1 access with requests
-        run: |
-          uv run python - <<'PY'
-          import os
-
-          import requests
-
-          response = requests.get(
-              "https://www.muckrock.com/api_v1/foia/",
-              headers={"Authorization": f"Token {os.environ['MUCKROCK_API_TOKEN']}"},
-              timeout=30,
-          )
-          response.raise_for_status()
-          print(f"Authenticated MuckRock API v1 access succeeded ({response.status_code}).")
-          PY
-        env:
-          MUCKROCK_API_TOKEN: ${{ secrets.MUCKROCK_API_TOKEN }}
-
       - id: check
         name: Check authenticated access without saving or posting
         if: vars.MUCKROCK_PUBLIC_FEED_APPROVED != 'true' && !inputs.baseline
         run: uv run python -m muckrockbot.download --check
         env:
-          MUCKROCK_API_TOKEN: ${{ secrets.MUCKROCK_API_TOKEN }}
+          MUCKROCK_USERNAME: ${{ secrets.MUCKROCK_USERNAME }}
+          MUCKROCK_PASSWORD: ${{ secrets.MUCKROCK_PASSWORD }}
 
       - id: download
         name: Download
@@ -66,7 +48,8 @@ jobs:
         run: make download
         shell: bash
         env:
-          MUCKROCK_API_TOKEN: ${{ secrets.MUCKROCK_API_TOKEN }}
+          MUCKROCK_USERNAME: ${{ secrets.MUCKROCK_USERNAME }}
+          MUCKROCK_PASSWORD: ${{ secrets.MUCKROCK_PASSWORD }}
           MUCKROCK_PUBLIC_FEED_APPROVED: "true"
 
       - id: transform
@@ -74,6 +57,15 @@ jobs:
         if: vars.MUCKROCK_PUBLIC_FEED_APPROVED == 'true' && !inputs.baseline
         run: make transform
         shell: bash
+
+      - id: enrich
+        name: Add links to new requests
+        if: vars.MUCKROCK_PUBLIC_FEED_APPROVED == 'true' && !inputs.baseline
+        run: make enrich
+        shell: bash
+        env:
+          MUCKROCK_USERNAME: ${{ secrets.MUCKROCK_USERNAME }}
+          MUCKROCK_PASSWORD: ${{ secrets.MUCKROCK_PASSWORD }}
 
 #       - id: twitter
 #         name: Send tweets

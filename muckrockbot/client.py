@@ -1,74 +1,133 @@
-"""Authenticated, public-only downloads through MuckRock's v1 client."""
+"""Authenticated, public-only downloads through MuckRock's API v2."""
 
-from datetime import datetime
-from typing import ClassVar
-from urllib.parse import urlsplit
+from datetime import UTC, datetime, timedelta
+from typing import ClassVar, Protocol, cast
 
 import requests
-from muckrock import FoiaEndpoint
+from muckrock import MuckRock
+from muckrock.exceptions import APIError, CredentialsFailedError, MuckRockError
 
 RequestRecord = dict[str, object]
+
+USER_AGENT = (
+    "muckrockbot (+https://github.com/palewire/muckrockbot; "
+    "contact: https://github.com/palewire/muckrockbot/issues)"
+)
 
 
 class DownloadError(ValueError):
     """A download failed without producing a usable snapshot."""
 
 
-class PublicFoiaClient(FoiaEndpoint):
-    """Keep legacy query encoding while validating HTTP responses and records."""
+class ApiTransport(Protocol):
+    """The part of the MuckRock client that this bot uses."""
 
-    endpoint = "foia/"
+    def get(self, url: str, **kwargs: object) -> requests.Response:
+        """Send a GET request and return an HTTP response.
+
+        Args:
+            url: Endpoint path, or a full URL when ``full_url=True`` is passed.
+            **kwargs: Request options such as ``params`` and ``full_url``.
+
+        Returns:
+            A response object with ``json()``.
+        """
+        ...
+
+
+class PublicFoiaClient:
+    """Download public requests from API v2 and validate every record.
+
+    API v2 has no ordering option for requests, so each feed asks for a recent
+    time window, follows every page, then sorts and trims the result itself.
+
+    Example:
+        ``client = PublicFoiaClient.login("user", "password")``
+    """
+
     SNAPSHOT_FIELDS: ClassVar[tuple[str, ...]] = (
         "id",
         "title",
-        "username",
-        "absolute_url",
-        "user",
-        "agency",
         "slug",
         "status",
+        "agency",
+        "composer",
         "embargo_status",
+        "user",
         "datetime_submitted",
-        "datetime_done",
         "datetime_updated",
-        "date_due",
-        "date_embargo",
-        "date_followup",
-        "days_until_due",
-        "disable_autofollowups",
-        "price",
+        "datetime_done",
         "tracking_id",
+        "price",
         "tags",
-        "communications",
+        "date_due",
     )
+    FEED_SIZE: ClassVar[int] = 50
+    PAGE_SIZE: ClassVar[int] = 50
+    MAX_PAGES: ClassVar[int] = 10
+    WINDOW: ClassVar[timedelta] = timedelta(days=2)
+    SITE: ClassVar[str] = "https://www.muckrock.com"
 
-    def __init__(self, token: str) -> None:
-        """Create a client using a legacy API token.
+    def __init__(self, api: ApiTransport, now: datetime | None = None) -> None:
+        """Wrap an already logged-in API client.
 
         Args:
-            token: Token supplied through the MUCKROCK_API_TOKEN environment variable.
+            api: Client whose ``get`` method talks to MuckRock API v2.
+            now: Fixed current time, used by tests. Defaults to the real time.
 
         Returns:
             None.
-
-        Raises:
-            DownloadError: The token is empty or contains invalid header characters.
 
         Example:
-            ``client = PublicFoiaClient(token_from_environment)``
+            ``PublicFoiaClient(api, now=datetime(2026, 1, 1, tzinfo=UTC))``
         """
-        if not token.strip() or any(character in token for character in "\r\n"):
-            raise DownloadError("Set MUCKROCK_API_TOKEN to a valid legacy API token.")
-        super().__init__(token=token.strip())
+        self.api = api
+        self.now = now
+        self._jurisdictions: dict[int, tuple[int, str]] = {}
+
+    @classmethod
+    def login(cls, username: str, password: str) -> "PublicFoiaClient":
+        """Log in to MuckRock and return a client.
+
+        Args:
+            username: MuckRock account username.
+            password: MuckRock account password.
+
+        Returns:
+            A client holding a logged-in session with an identifiable user agent.
+
+        Raises:
+            DownloadError: The login is empty, rejected or unreachable.
+
+        Example:
+            ``PublicFoiaClient.login(os.environ["MUCKROCK_USERNAME"], password)``
+        """
+        if not username.strip() or not password:
+            raise DownloadError(
+                "Set MUCKROCK_USERNAME and MUCKROCK_PASSWORD to a MuckRock login."
+            )
+        try:
+            api = MuckRock(username=username.strip(), password=password)
+        except CredentialsFailedError:
+            raise DownloadError(
+                "MuckRock rejected the username and password. Check "
+                "MUCKROCK_USERNAME and MUCKROCK_PASSWORD."
+            ) from None
+        except (MuckRockError, OSError):
+            raise DownloadError(
+                "Could not log in to MuckRock. Try again later."
+            ) from None
+        api.session.headers["User-Agent"] = USER_AGENT
+        return cls(cast(ApiTransport, api))
 
     def submitted(self) -> list[RequestRecord]:
-        """Fetch the first page of submitted public requests.
+        """Fetch the newest submitted public requests.
 
         Args:
             None.
 
         Returns:
-            At most 50 JSON-compatible requests, newest first.
+            At most 50 requests, newest submission first.
 
         Raises:
             DownloadError: The download or response validation fails.
@@ -76,16 +135,19 @@ class PublicFoiaClient(FoiaEndpoint):
         Example:
             ``submitted = client.submitted()``
         """
-        return self.filter(ordering="-datetime_submitted", has_datetime_submitted=True)
+        return self._feed(
+            {"datetime_submitted__gte": self._cutoff()},
+            date_field="datetime_submitted",
+        )
 
     def completed(self) -> list[RequestRecord]:
-        """Fetch the first page of successfully completed public requests.
+        """Fetch the newest successfully completed public requests.
 
         Args:
             None.
 
         Returns:
-            At most 50 JSON-compatible requests with status ``done``, newest first.
+            At most 50 requests with status ``done``, newest completion first.
 
         Raises:
             DownloadError: The download or response validation fails.
@@ -93,98 +155,175 @@ class PublicFoiaClient(FoiaEndpoint):
         Example:
             ``completed = client.completed()``
         """
-        return self.filter(
-            ordering="-datetime_done", has_datetime_done=True, status="done"
+        return self._feed(
+            {"status": "done", "datetime_done__gte": self._cutoff()},
+            date_field="datetime_done",
         )
 
-    def _get_request(
+    def request_url(self, record: RequestRecord) -> str:
+        """Build the public web address of a request.
+
+        MuckRock's addresses look like ``/foi/<jurisdiction>-<id>/<slug>-<id>/``.
+        The jurisdiction comes from the request's agency, so this makes up to two
+        extra API calls per new agency. Results are remembered.
+
+        Args:
+            record: A request from ``submitted()``.
+
+        Returns:
+            The request's address on muckrock.com.
+
+        Raises:
+            DownloadError: The agency or jurisdiction cannot be read.
+
+        Example:
+            ``client.request_url(record)``
+        """
+        agency_id = record.get("agency")
+        if type(agency_id) is not int:
+            raise DownloadError(f"Request {record.get('id')} has no agency ID.")
+        if agency_id not in self._jurisdictions:
+            agency = self._get_json(f"agencies/{agency_id}/")
+            jurisdiction_id = agency.get("jurisdiction")
+            if type(jurisdiction_id) is not int:
+                raise DownloadError(f"Agency {agency_id} has no jurisdiction ID.")
+            jurisdiction = self._get_json(f"jurisdictions/{jurisdiction_id}/")
+            slug = jurisdiction.get("slug")
+            if not isinstance(slug, str) or not slug:
+                raise DownloadError(f"Jurisdiction {jurisdiction_id} has no slug.")
+            self._jurisdictions[agency_id] = (jurisdiction_id, slug)
+        jurisdiction_id, jurisdiction_slug = self._jurisdictions[agency_id]
+        return (
+            f"{self.SITE}/foi/{jurisdiction_slug}-{jurisdiction_id}/"
+            f"{record['slug']}-{record['id']}/"
+        )
+
+    def _cutoff(self) -> str:
+        """Return the start of the download window.
+
+        Args:
+            None.
+
+        Returns:
+            An ISO timestamp, two days before now.
+
+        Example:
+            ``client._cutoff()``
+        """
+        now = self.now or datetime.now(UTC)
+        return (now - self.WINDOW).isoformat()
+
+    def _feed(self, filters: dict[str, str], date_field: str) -> list[RequestRecord]:
+        """Download, validate, sort and trim one feed.
+
+        Args:
+            filters: Extra query parameters that select the feed.
+            date_field: Timestamp used to order and check the feed.
+
+        Returns:
+            At most ``FEED_SIZE`` validated records, newest first.
+
+        Raises:
+            DownloadError: A page fails, a record is invalid, or the window holds
+                more pages than ``MAX_PAGES`` (the newest records could be missed).
+
+        Example:
+            ``client._feed({"status": "done"}, "datetime_done")``
+        """
+        params: dict[str, str | int] = {
+            **filters,
+            "embargo_status": "public",
+            "page_size": self.PAGE_SIZE,
+        }
+        records: list[RequestRecord] = []
+        payload = self._get_json("requests/", params=params)
+        for page in range(1, self.MAX_PAGES + 1):
+            results = payload.get("results")
+            if not isinstance(results, list):
+                raise DownloadError("MuckRock's response is missing a results list.")
+            records.extend(self._validate_record(item, date_field) for item in results)
+            next_url = payload.get("next")
+            if not next_url:
+                break
+            if page == self.MAX_PAGES:
+                raise DownloadError(
+                    "MuckRock returned more pages than expected for the time window."
+                )
+            if not isinstance(next_url, str):
+                raise DownloadError("MuckRock returned an invalid next page link.")
+            payload = self._get_json(next_url, full_url=True)
+
+        ids = [record["id"] for record in records]
+        if len(set(ids)) != len(ids):
+            raise DownloadError("MuckRock returned duplicate request IDs.")
+        records.sort(key=lambda record: _parse_date(record[date_field]), reverse=True)
+        return records[: self.FEED_SIZE]
+
+    def _get_json(
         self,
         url: str,
         params: dict[str, str | int] | None = None,
-        headers: dict[str, str] | None = None,
-    ) -> dict[str, list[RequestRecord]]:
-        """Replace the legacy transport's unchecked JSON response.
+        full_url: bool = False,
+    ) -> dict[str, object]:
+        """Send a GET request and decode a JSON object.
 
         Args:
-            url: Legacy endpoint URL supplied by FoiaEndpoint.
-            params: Query parameters already encoded by the legacy client.
-            headers: Additional HTTP headers supplied by the legacy client.
+            url: Endpoint path, or a full URL when ``full_url`` is true.
+            params: Query parameters.
+            full_url: Whether ``url`` already includes the API address.
 
         Returns:
-            A results envelope containing validated snapshot records.
+            The decoded JSON object.
 
         Raises:
-            DownloadError: Authentication, HTTP, JSON, or record validation fails.
+            DownloadError: HTTP, login or JSON problems, with no secrets in the text.
 
         Example:
-            ``client.submitted()`` calls this transport through ``filter()``.
+            ``client._get_json("requests/", params={"page_size": 50})``
         """
-        query = {**(params or {}), "embargo_status": "public", "page_size": 50}
-        request_headers = {
-            **(headers or {}),
-            "Authorization": f"Token {self.token}",
-            "Accept": "application/json",
-        }
+        kwargs: dict[str, object] = {}
+        if params:
+            kwargs["params"] = params
+        if full_url:
+            kwargs["full_url"] = True
         try:
-            response = requests.get(
-                url, params=query, headers=request_headers, timeout=20
-            )
-            response.raise_for_status()
-        except requests.HTTPError as error:
-            status = error.response.status_code if error.response is not None else None
-            if status in (401, 403):
-                raise DownloadError(
-                    "MuckRock rejected access. Check MUCKROCK_API_TOKEN; "
-                    "if it is valid, contact MuckRock about the access restriction."
-                ) from None
-            if status == 429:
-                raise DownloadError(
-                    "MuckRock's rate limit was reached. Wait before trying again."
-                ) from None
-            raise DownloadError(f"MuckRock returned HTTP {status}.") from None
-        except requests.RequestException:
-            raise DownloadError(
-                "Could not reach MuckRock within the request timeout. Try again later."
-            ) from None
-
-        try:
+            response = self.api.get(url, **kwargs)
             payload = response.json()
+        except CredentialsFailedError:
+            raise DownloadError(
+                "MuckRock rejected access. Check MUCKROCK_USERNAME and "
+                "MUCKROCK_PASSWORD."
+            ) from None
+        except APIError as error:
+            if error.status_code is None:
+                raise DownloadError(
+                    "Could not reach MuckRock. Try again later."
+                ) from None
+            raise DownloadError(
+                f"MuckRock returned HTTP {error.status_code}."
+            ) from None
+        except (MuckRockError, OSError):
+            raise DownloadError("Could not reach MuckRock. Try again later.") from None
         except ValueError:
             raise DownloadError(
                 "MuckRock returned invalid JSON, not a results page."
             ) from None
-        if not isinstance(payload, dict) or not isinstance(
-            payload.get("results"), list
-        ):
-            raise DownloadError("MuckRock's response is missing a results list.")
-        if len(payload["results"]) > 50:
-            raise DownloadError("MuckRock returned more than the requested 50 records.")
-
-        date_field = (
-            "datetime_done"
-            if query.get("ordering") == "-datetime_done"
-            else "datetime_submitted"
-        )
-        records = [
-            self._validate_record(item, date_field) for item in payload["results"]
-        ]
-        ids = [record["id"] for record in records]
-        if len(set(ids)) != len(ids):
-            raise DownloadError("MuckRock returned duplicate request IDs.")
-        return {"results": records}
+        if not isinstance(payload, dict):
+            raise DownloadError("MuckRock returned something other than an object.")
+        return payload
 
     def _validate_record(self, item: object, date_field: str) -> RequestRecord:
-        """Validate a public request and exclude authenticated-only metadata.
+        """Validate a public request and keep only its snapshot fields.
 
         Args:
             item: A decoded JSON result.
             date_field: Timestamp required for the requested feed.
 
         Returns:
-            The request's existing snapshot fields, without private account metadata.
+            The request's snapshot fields, without private account metadata.
 
         Raises:
-            DownloadError: A required field, public status, date, or link is invalid.
+            DownloadError: A required field, public status, or date is invalid.
 
         Example:
             ``client._validate_record(api_row, "datetime_submitted")``
@@ -195,7 +334,7 @@ class PublicFoiaClient(FoiaEndpoint):
             raise DownloadError(
                 "MuckRock returned a request without a valid integer ID."
             )
-        for field in ("title", "username", "absolute_url", "status", date_field):
+        for field in ("title", "slug", "status", date_field):
             value = item.get(field)
             if not isinstance(value, str) or not value.strip():
                 raise DownloadError(
@@ -209,22 +348,29 @@ class PublicFoiaClient(FoiaEndpoint):
             raise DownloadError(
                 "MuckRock returned a completed request without status done."
             )
+        _parse_date(item[date_field])
 
-        try:
-            datetime.fromisoformat(item[date_field])
-            link = urlsplit(item["absolute_url"])
-        except ValueError:
-            raise DownloadError(
-                "MuckRock returned an invalid request date or URL."
-            ) from None
-        if (
-            link.scheme != "https"
-            or link.netloc != "www.muckrock.com"
-            or not link.path.startswith("/foi/")
-        ):
-            raise DownloadError(
-                "MuckRock returned a request URL outside its public site."
-            )
-
-        # Staff and owner responses can contain fields that must never reach git.
+        # Owner responses can contain fields that must never reach git.
         return {field: item[field] for field in self.SNAPSHOT_FIELDS if field in item}
+
+
+def _parse_date(value: object) -> datetime:
+    """Parse an ISO timestamp from the API.
+
+    Args:
+        value: Timestamp text from a record.
+
+    Returns:
+        A timezone-aware datetime. Times without a zone are read as UTC.
+
+    Raises:
+        DownloadError: The value is not an ISO timestamp.
+
+    Example:
+        ``_parse_date("2026-12-25T09:00:00-05:00")``
+    """
+    try:
+        parsed = datetime.fromisoformat(str(value))
+    except ValueError:
+        raise DownloadError("MuckRock returned an invalid request date.") from None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=UTC)

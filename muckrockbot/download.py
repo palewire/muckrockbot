@@ -52,7 +52,10 @@ def cli(check: bool, allow_public_feed: bool, data_dir: Path | None) -> None:
             "set MUCKROCK_PUBLIC_FEED_APPROVED=true only after approving that change."
         )
     try:
-        client = PublicFoiaClient(os.environ.get("MUCKROCK_API_TOKEN", ""))
+        client = PublicFoiaClient.login(
+            os.environ.get("MUCKROCK_USERNAME", ""),
+            os.environ.get("MUCKROCK_PASSWORD", ""),
+        )
         submitted_list = client.submitted()
         completed_list = client.completed()
     except DownloadError as error:

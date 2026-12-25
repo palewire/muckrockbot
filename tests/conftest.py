@@ -36,7 +36,8 @@ def isolate_external_services(monkeypatch: pytest.MonkeyPatch) -> None:
         """
         raise AssertionError("Tests must explicitly mock HTTP requests.")
 
-    monkeypatch.delenv("MUCKROCK_API_TOKEN", raising=False)
+    monkeypatch.delenv("MUCKROCK_USERNAME", raising=False)
+    monkeypatch.delenv("MUCKROCK_PASSWORD", raising=False)
     monkeypatch.delenv("MUCKROCK_PUBLIC_FEED_APPROVED", raising=False)
     monkeypatch.setattr(requests, "get", fail_outbound_request)
     monkeypatch.setattr(requests.sessions.Session, "send", fail_outbound_request)

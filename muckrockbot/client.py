@@ -11,10 +11,10 @@ from muckrock.exceptions import APIError, CredentialsFailedError, MuckRockError
 
 RequestRecord = dict[str, object]
 
-USER_AGENT = (
-    "muckrockbot (+https://github.com/palewire/muckrockbot; "
-    "contact: https://github.com/palewire/muckrockbot/issues)"
-)
+# MuckRock asks for a user agent that identifies the automation and a contact.
+# Cloudflare in front of muckrock.com returns 403 for any agent containing
+# "muckrockbot", so the name avoids that word and the contact is Ben's site.
+USER_AGENT = "palewire-muckrock-etl/1.0 (+https://palewi.re)"
 
 
 class DownloadError(ValueError):

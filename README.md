@@ -42,6 +42,10 @@ completion date and status `done`. Both feeds are validated before any snapshots
 written; failed logins, HTTP errors and malformed responses fail the command rather
 than replacing good data with an error.
 
+Requests identify themselves as `palewire-muckrock-etl/1.0 (+https://palewi.re)`, as
+MuckRock requires. Do not put the word `muckrockbot` in the user agent: Cloudflare
+answers those requests with a 403 block page.
+
 v2 does not return a request's web address or its author's name. After finding new
 requests, `make enrich` builds each link from the request's agency and jurisdiction
 (`/foi/<jurisdiction>-<id>/<slug>-<id>/`), and posts no longer name the author:

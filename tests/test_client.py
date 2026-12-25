@@ -244,7 +244,9 @@ def test_login_sets_an_identifiable_user_agent(
 
     client = PublicFoiaClient.login(" user ", "pw")
 
-    assert "github.com/palewire/muckrockbot" in client.api.session.headers["User-Agent"]
+    agent = client.api.session.headers["User-Agent"]
+    assert "palewi.re" in agent
+    assert "muckrockbot" not in agent  # Cloudflare blocks agents with this word.
 
 
 def test_login_failure_is_a_safe_message(monkeypatch: pytest.MonkeyPatch) -> None:

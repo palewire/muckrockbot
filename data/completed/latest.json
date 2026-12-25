@@ -206,22 +206,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-22"
-  },
-  {
-    "id": 228389,
-    "title": "Town Communications Regarding Financial and Budgetary Impact of Superintendent Coss's Leave and Separation",
-    "slug": "town-communications-regarding-financial-and-budgetary-impact-of-superintendent-cosss-leave-and-separation",
-    "status": "done",
-    "agency": 42276,
-    "composer": 192206,
-    "embargo_status": "public",
-    "user": 160729,
-    "datetime_submitted": "2026-12-01T14:16:45.481080-05:00",
-    "datetime_updated": "2026-12-23T07:58:06.196752-05:00",
-    "datetime_done": "2026-12-23T07:58:06.196752-05:00",
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-07"
   }
 ]

@@ -1,5 +1,7 @@
 """Authenticated, public-only downloads through MuckRock's API v2."""
 
+import json
+import re
 from datetime import UTC, datetime, timedelta
 from typing import ClassVar, Protocol, cast
 
@@ -300,7 +302,8 @@ class PublicFoiaClient:
                     "Could not reach MuckRock. Try again later."
                 ) from None
             raise DownloadError(
-                f"MuckRock returned HTTP {error.status_code}."
+                f"MuckRock returned HTTP {error.status_code}"
+                f"{_error_detail(error.error)}."
             ) from None
         except (MuckRockError, OSError):
             raise DownloadError("Could not reach MuckRock. Try again later.") from None
@@ -374,3 +377,34 @@ def _parse_date(value: object) -> datetime:
     except ValueError:
         raise DownloadError("MuckRock returned an invalid request date.") from None
     return parsed if parsed.tzinfo else parsed.replace(tzinfo=UTC)
+
+
+def _error_detail(body: str | None) -> str:
+    """Summarize an error response so the cause is visible in logs.
+
+    Args:
+        body: Raw response text, which may be JSON, an HTML page, or empty.
+
+    Returns:
+        ``": <short reason>"``, or an empty string when there is nothing useful.
+        Uses the JSON ``detail`` field or an HTML title when present, and never
+        returns more than 120 characters.
+
+    Example:
+        ``_error_detail('{"detail": "Not allowed"}')`` returns ``": Not allowed"``.
+    """
+    if not body:
+        return ""
+    text = ""
+    try:
+        parsed = json.loads(body)
+    except ValueError:
+        match = re.search(r"<title>(.*?)</title>", body, re.IGNORECASE | re.DOTALL)
+        text = match.group(1) if match else body
+    else:
+        if isinstance(parsed, dict) and parsed.get("detail"):
+            text = str(parsed["detail"])
+        elif isinstance(parsed, dict):
+            text = json.dumps(parsed)
+    text = " ".join(text.split())[:120].rstrip(".")
+    return f": {text}" if text else ""

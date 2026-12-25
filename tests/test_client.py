@@ -244,7 +244,9 @@ def test_login_sets_an_identifiable_user_agent(
 
     client = PublicFoiaClient.login(" user ", "pw")
 
-    assert "github.com/palewire/muckrockbot" in client.api.session.headers["User-Agent"]
+    agent = client.api.session.headers["User-Agent"]
+    assert "palewi.re" in agent
+    assert "muckrockbot" not in agent  # Cloudflare blocks agents with this word.
 
 
 def test_login_failure_is_a_safe_message(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -259,3 +261,25 @@ def test_login_failure_is_a_safe_message(monkeypatch: pytest.MonkeyPatch) -> Non
         PublicFoiaClient.login("user", "secret-pw")
 
     assert "secret-pw" not in str(info.value)
+
+
+@pytest.mark.parametrize(
+    ("body", "expected"),
+    [
+        (
+            '{"detail": "Authentication credentials were not provided."}',
+            "HTTP 403: Authentication credentials were not provided.",
+        ),
+        ("<html><title>Just a moment...</title></html>", "HTTP 403: Just a moment."),
+        ("", "HTTP 403."),
+    ],
+)
+def test_http_errors_include_a_short_reason(body: str, expected: str) -> None:
+    """Show why MuckRock refused, without dumping the whole page."""
+    response = make_response(None, status_code=403, raw_content=body.encode())
+    client, _ = build({"requests/": [APIError(response=response)]})
+
+    with pytest.raises(DownloadError) as info:
+        client.submitted()
+
+    assert str(info.value) == f"MuckRock returned {expected}"

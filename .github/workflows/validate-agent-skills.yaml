@@ -29,6 +29,11 @@ jobs:
         uses: actions/checkout@v7
         with:
           persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/data/completed/
+          sparse-checkout-cone-mode: false
 
       - name: Check the skills (dry run, publishes nothing)
         env:

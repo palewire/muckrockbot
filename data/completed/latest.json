@@ -1,5 +1,22 @@
 [
   {
+    "id": 227428,
+    "title": "CORA Request - Easement (Denver City Council)",
+    "slug": "cora-request-easement-denver-city-council",
+    "status": "done",
+    "agency": 890,
+    "composer": 191338,
+    "embargo_status": "public",
+    "user": 10450,
+    "datetime_submitted": "2026-11-18T21:48:29.535583-05:00",
+    "datetime_updated": "2026-12-28T13:40:13.635257-05:00",
+    "datetime_done": "2026-12-28T13:40:13.635257-05:00",
+    "tracking_id": "",
+    "price": "144.80",
+    "tags": [],
+    "date_due": "2026-12-03"
+  },
+  {
     "id": 227537,
     "title": "Iowa lead governor",
     "slug": "iowa-lead-governor",

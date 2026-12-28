@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "id": 230785,
+    "title": "Preliminary IRC \u00a7 6108(b) consultation: foreign-address returns, income tax and \u00a7 911",
+    "slug": "preliminary-irc-6108b-consultation-foreign-address-returns-income-tax-and-911",
+    "status": "submitted",
+    "agency": 237,
+    "composer": 194461,
+    "embargo_status": "public",
+    "user": 87355,
+    "datetime_submitted": "2026-12-28T05:36:08.008996-05:00",
+    "datetime_updated": "2026-12-28T05:36:08.123666-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-27",
+    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/preliminary-irc-6108b-consultation-foreign-address-returns-income-tax-and-911-230785/"
+  },
+  {
+    "id": 230784,
+    "title": "How IRS classified \u201cOther Areas\u201d in tax year 2023 Historic Table 2",
+    "slug": "how-irs-classified-other-areas-in-tax-year-2023-historic-table-2",
+    "status": "submitted",
+    "agency": 237,
+    "composer": 194460,
+    "embargo_status": "public",
+    "user": 87355,
+    "datetime_submitted": "2026-12-28T05:07:38.461293-05:00",
+    "datetime_updated": "2026-12-28T05:07:38.567828-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-27",
+    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/how-irs-classified-other-areas-in-tax-year-2023-historic-table-2-230784/"
+  },
+  {
+    "id": 230782,
+    "title": "Overseas filers: source tables for the 2025 National Taxpayer Advocate report, MSP #9",
+    "slug": "overseas-filers-source-tables-for-the-2025-national-taxpayer-advocate-report-msp-9",
+    "status": "submitted",
+    "agency": 237,
+    "composer": 194457,
+    "embargo_status": "public",
+    "user": 87355,
+    "datetime_submitted": "2026-12-28T05:04:25.461884-05:00",
+    "datetime_updated": "2026-12-28T05:04:25.610380-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-27",
+    "absolute_url": "https://www.muckrock.com/foi/united-states-of-america-10/overseas-filers-source-tables-for-the-2025-national-taxpayer-advocate-report-msp-9-230782/"
+  }
+]

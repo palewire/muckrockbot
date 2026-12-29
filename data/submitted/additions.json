@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 231060,
+    "title": "ALPR Audit Logs",
+    "slug": "alpr-audit-logs",
+    "status": "submitted",
+    "agency": 7002,
+    "composer": 194550,
+    "embargo_status": "public",
+    "user": 184880,
+    "datetime_submitted": "2026-12-29T13:33:18.425916-05:00",
+    "datetime_updated": "2026-12-29T13:33:18.549048-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-08",
+    "absolute_url": "https://www.muckrock.com/foi/bloomfield-6818/alpr-audit-logs-231060/"
+  },
+  {
+    "id": 231059,
+    "title": "Communications",
+    "slug": "communications",
+    "status": "submitted",
+    "agency": 6125,
+    "composer": 194197,
+    "embargo_status": "public",
+    "user": 32384,
+    "datetime_submitted": "2026-12-29T13:26:25.868904-05:00",
+    "datetime_updated": "2026-12-29T13:26:25.962926-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-13",
+    "absolute_url": "https://www.muckrock.com/foi/rhode-island-82/communications-231059/"
+  }
+]

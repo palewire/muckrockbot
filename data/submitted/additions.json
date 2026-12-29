@@ -1,6 +1,24 @@
 [
   {
-    "id": 231063,
+    "id": 231065,
+    "title": "DC DOC - VINE Contract (ICE Data Sharing Review via LexisNexis/Appriss)",
+    "slug": "dc-doc-vine-contract-ice-data-sharing-review-via-lexisnexisappriss",
+    "status": "submitted",
+    "agency": 2547,
+    "composer": 194557,
+    "embargo_status": "public",
+    "user": 184880,
+    "datetime_submitted": "2026-12-29T14:57:38.894405-05:00",
+    "datetime_updated": "2026-12-29T14:57:39.033475-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-21",
+    "absolute_url": "https://www.muckrock.com/foi/washington-48/dc-doc-vine-contract-ice-data-sharing-review-via-lexisnexisappriss-231065/"
+  },
+  {
+    "id": 231064,
     "title": "Flock PR Emails Dunwoody",
     "slug": "flock-pr-emails-dunwoody",
     "status": "submitted",
@@ -8,31 +26,13 @@
     "composer": 194553,
     "embargo_status": "public",
     "user": 174647,
-    "datetime_submitted": "2026-12-29T14:26:52.657844-05:00",
-    "datetime_updated": "2026-12-29T14:26:52.748599-05:00",
+    "datetime_submitted": "2026-12-29T14:38:13.266804-05:00",
+    "datetime_updated": "2026-12-29T14:38:13.344274-05:00",
     "datetime_done": null,
     "tracking_id": "",
     "price": "0.00",
     "tags": [],
     "date_due": "2027-01-04",
-    "absolute_url": "https://www.muckrock.com/foi/dunwoody-5142/flock-pr-emails-dunwoody-231063/"
-  },
-  {
-    "id": 231062,
-    "title": "Georgia Department of Driver Services Data Sales",
-    "slug": "georgia-department-of-driver-services-data-sales",
-    "status": "submitted",
-    "agency": 17317,
-    "composer": 194552,
-    "embargo_status": "public",
-    "user": 174647,
-    "datetime_submitted": "2026-12-29T14:18:11.381061-05:00",
-    "datetime_updated": "2026-12-29T14:18:11.499578-05:00",
-    "datetime_done": null,
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2027-01-04",
-    "absolute_url": "https://www.muckrock.com/foi/georgia-230/georgia-department-of-driver-services-data-sales-231062/"
+    "absolute_url": "https://www.muckrock.com/foi/dunwoody-5142/flock-pr-emails-dunwoody-231064/"
   }
 ]

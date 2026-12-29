@@ -54,6 +54,23 @@
     "date_due": "2026-12-17"
   },
   {
+    "id": 230059,
+    "title": "Budget Priority Survey Data for the FY2027 Budget (City Manager)",
+    "slug": "budget-priority-survey-data-for-the-fy2027-budget-city-manager",
+    "status": "done",
+    "agency": 46875,
+    "composer": 194021,
+    "embargo_status": "public",
+    "user": 189070,
+    "datetime_submitted": "2026-12-19T01:37:15.288494-05:00",
+    "datetime_updated": "2026-12-28T17:03:14.464459-05:00",
+    "datetime_done": "2026-12-28T17:03:14.464459-05:00",
+    "tracking_id": "ORR-3377-2026",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-12-23"
+  },
+  {
     "id": 217466,
     "title": "DPD Search logs/audit logs from Axon ALPR System (Denver Police Department)",
     "slug": "dpd-search-logsaudit-logs-from-axon-alpr-system-denver-police-department",
@@ -105,6 +122,23 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-15"
+  },
+  {
+    "id": 227967,
+    "title": "Georgia Open Records Act Request: Draft ALPR Policy Described by the City Manager at the November 24, 2026 Council Meeting",
+    "slug": "georgia-open-records-act-request-draft-alpr-policy-described-by-the-city-manager-at-the-november-24-2026-council-meeting",
+    "status": "done",
+    "agency": 46875,
+    "composer": 191388,
+    "embargo_status": "public",
+    "user": 189070,
+    "datetime_submitted": "2026-11-24T23:24:05.986179-05:00",
+    "datetime_updated": "2026-12-28T15:37:53.046384-05:00",
+    "datetime_done": "2026-12-28T15:37:53.046384-05:00",
+    "tracking_id": "ORR-3135-2026",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-11-30"
   },
   {
     "id": 221692,

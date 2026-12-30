@@ -119,6 +119,27 @@
     "date_due": "2026-12-10"
   },
   {
+    "id": 83204,
+    "title": "Records - Vito Joseph Lopez",
+    "slug": "records-vito-joseph-lopez",
+    "status": "done",
+    "agency": 10,
+    "composer": 77325,
+    "embargo_status": "public",
+    "user": 14585,
+    "datetime_submitted": "2019-11-13T07:25:45.265699-05:00",
+    "datetime_updated": "2026-12-29T13:52:39-05:00",
+    "datetime_done": "2026-12-29T13:52:39-05:00",
+    "tracking_id": "1234567-000",
+    "price": "730.00",
+    "tags": [
+      "brooklyn democrats",
+      "kings county democratic county committee",
+      "vito lopez"
+    ],
+    "date_due": null
+  },
+  {
     "id": 229557,
     "title": "MO Office of Admin, Division of Budget & Planning - Custodian of Records",
     "slug": "mo-office-of-admin-division-of-budget-planning-custodian-of-records",
@@ -151,6 +172,23 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-11-25"
+  },
+  {
+    "id": 220814,
+    "title": "Public Information Request: Amit Dharmani (Baytown Police Department)",
+    "slug": "public-information-request-amit-dharmani-baytown-police-department",
+    "status": "done",
+    "agency": 27565,
+    "composer": 185366,
+    "embargo_status": "public",
+    "user": 106540,
+    "datetime_submitted": "2026-09-13T15:08:45.807607-04:00",
+    "datetime_updated": "2026-12-29T12:03:57.067736-05:00",
+    "datetime_done": "2026-12-29T12:03:57.067736-05:00",
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": null
   },
   {
     "id": 228898,

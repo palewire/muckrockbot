@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": 231074,
+    "title": "Trash Vehicles",
+    "slug": "trash-vehicles",
+    "status": "submitted",
+    "agency": 2388,
+    "composer": 194564,
+    "embargo_status": "public",
+    "user": 119691,
+    "datetime_submitted": "2026-12-30T02:27:39.440952-05:00",
+    "datetime_updated": "2026-12-30T02:27:39.565194-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-07",
+    "absolute_url": "https://www.muckrock.com/foi/seattle-69/trash-vehicles-231074/"
+  }
+]

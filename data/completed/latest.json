@@ -689,29 +689,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-11-30"
-  },
-  {
-    "id": 221692,
-    "title": "Agency Axon ALPR Records (City of Fort Lauderdale Police Department)",
-    "slug": "agency-axon-alpr-records-city-of-fort-lauderdale-police-department",
-    "status": "done",
-    "agency": 891,
-    "composer": 186158,
-    "embargo_status": "public",
-    "user": 192266,
-    "datetime_submitted": "2026-09-23T09:10:01.774876-04:00",
-    "datetime_updated": "2026-12-28T14:57:10.916839-05:00",
-    "datetime_done": "2026-12-28T14:57:10.916839-05:00",
-    "tracking_id": "PD-2026-5405",
-    "price": "0.00",
-    "tags": [
-      "alpr",
-      "axon",
-      "broward sheriff's office",
-      ", south florida",
-      "fort lauderdale",
-      "boca raton"
-    ],
-    "date_due": null
   }
 ]

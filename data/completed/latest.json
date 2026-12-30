@@ -140,6 +140,28 @@
     "date_due": null
   },
   {
+    "id": 224025,
+    "title": "National HIDTA Assistance Center desk audit summaries and financial reports",
+    "slug": "national-hidta-assistance-center-desk-audit-summaries-and-financial-reports",
+    "status": "done",
+    "agency": 419,
+    "composer": 188296,
+    "embargo_status": "public",
+    "user": 159539,
+    "datetime_submitted": "2026-10-16T12:33:22.298261-04:00",
+    "datetime_updated": "2026-12-29T13:46:25.117357-05:00",
+    "datetime_done": "2026-12-29T13:46:25.117357-05:00",
+    "tracking_id": "PRR-7428-2026",
+    "price": "0.00",
+    "tags": [
+      "surveillance",
+      "florida",
+      "hidta",
+      "nlprp"
+    ],
+    "date_due": null
+  },
+  {
     "id": 229557,
     "title": "MO Office of Admin, Division of Budget & Planning - Custodian of Records",
     "slug": "mo-office-of-admin-division-of-budget-planning-custodian-of-records",
@@ -189,6 +211,23 @@
     "price": "0.00",
     "tags": [],
     "date_due": null
+  },
+  {
+    "id": 217654,
+    "title": "Request for Lexipol correspondence (Watsonville Police Department)",
+    "slug": "request-for-lexipol-correspondence-watsonville-police-department",
+    "status": "done",
+    "agency": 19597,
+    "composer": 182672,
+    "embargo_status": "public",
+    "user": 79529,
+    "datetime_submitted": "2026-08-06T15:14:32.226315-04:00",
+    "datetime_updated": "2026-12-29T11:31:19.075856-05:00",
+    "datetime_done": "2026-12-29T11:31:19.075856-05:00",
+    "tracking_id": "26-434",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-08-16"
   },
   {
     "id": 228898,
@@ -257,6 +296,23 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-11-06"
+  },
+  {
+    "id": 230059,
+    "title": "Budget Priority Survey Data for the FY2027 Budget (City Manager)",
+    "slug": "budget-priority-survey-data-for-the-fy2027-budget-city-manager",
+    "status": "done",
+    "agency": 46875,
+    "composer": 194021,
+    "embargo_status": "public",
+    "user": 189070,
+    "datetime_submitted": "2026-12-19T01:37:15.288494-05:00",
+    "datetime_updated": "2026-12-29T08:51:27.827893-05:00",
+    "datetime_done": "2026-12-29T08:51:27.827893-05:00",
+    "tracking_id": "ORR-3377-2026",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-12-23"
   },
   {
     "id": 81767,
@@ -583,23 +639,6 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-17"
-  },
-  {
-    "id": 230059,
-    "title": "Budget Priority Survey Data for the FY2027 Budget (City Manager)",
-    "slug": "budget-priority-survey-data-for-the-fy2027-budget-city-manager",
-    "status": "done",
-    "agency": 46875,
-    "composer": 194021,
-    "embargo_status": "public",
-    "user": 189070,
-    "datetime_submitted": "2026-12-19T01:37:15.288494-05:00",
-    "datetime_updated": "2026-12-29T08:51:27.827893-05:00",
-    "datetime_done": "2026-12-28T17:03:14.464459-05:00",
-    "tracking_id": "ORR-3377-2026",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-23"
   },
   {
     "id": 217466,

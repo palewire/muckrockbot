@@ -191,23 +191,6 @@
     "date_due": null
   },
   {
-    "id": 217654,
-    "title": "Request for Lexipol correspondence (Watsonville Police Department)",
-    "slug": "request-for-lexipol-correspondence-watsonville-police-department",
-    "status": "done",
-    "agency": 19597,
-    "composer": 182672,
-    "embargo_status": "public",
-    "user": 79529,
-    "datetime_submitted": "2026-08-06T15:14:32.226315-04:00",
-    "datetime_updated": "2026-12-29T11:31:19.075856-05:00",
-    "datetime_done": "2026-12-29T11:31:19.075856-05:00",
-    "tracking_id": "26-434",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-08-16"
-  },
-  {
     "id": 228898,
     "title": "Laptop Purchases and Fund Transfers, Police (SPD)",
     "slug": "laptop-purchases-and-fund-transfers-police-spd",
@@ -217,7 +200,7 @@
     "embargo_status": "public",
     "user": 189070,
     "datetime_submitted": "2026-12-07T21:41:50.999874-05:00",
-    "datetime_updated": "2026-12-29T11:15:34.503343-05:00",
+    "datetime_updated": "2026-12-30T12:30:23.104996-05:00",
     "datetime_done": "2026-12-29T11:15:34.503343-05:00",
     "tracking_id": "ORR-3297-2026",
     "price": "185.69",

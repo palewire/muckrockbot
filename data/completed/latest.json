@@ -745,22 +745,5 @@
     "price": "144.80",
     "tags": [],
     "date_due": "2026-12-03"
-  },
-  {
-    "id": 227537,
-    "title": "Iowa lead governor",
-    "slug": "iowa-lead-governor",
-    "status": "done",
-    "agency": 4812,
-    "composer": 191427,
-    "embargo_status": "public",
-    "user": 155467,
-    "datetime_submitted": "2026-11-20T09:56:46.559255-05:00",
-    "datetime_updated": "2026-12-28T12:37:12.833832-05:00",
-    "datetime_done": "2026-12-28T12:37:12.833832-05:00",
-    "tracking_id": "R562",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-04"
   }
 ]

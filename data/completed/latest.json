@@ -140,28 +140,6 @@
     "date_due": null
   },
   {
-    "id": 224025,
-    "title": "National HIDTA Assistance Center desk audit summaries and financial reports",
-    "slug": "national-hidta-assistance-center-desk-audit-summaries-and-financial-reports",
-    "status": "done",
-    "agency": 419,
-    "composer": 188296,
-    "embargo_status": "public",
-    "user": 159539,
-    "datetime_submitted": "2026-10-16T12:33:22.298261-04:00",
-    "datetime_updated": "2026-12-29T13:46:25.117357-05:00",
-    "datetime_done": "2026-12-29T13:46:25.117357-05:00",
-    "tracking_id": "PRR-7428-2026",
-    "price": "0.00",
-    "tags": [
-      "surveillance",
-      "florida",
-      "hidta",
-      "nlprp"
-    ],
-    "date_due": null
-  },
-  {
     "id": 229557,
     "title": "MO Office of Admin, Division of Budget & Planning - Custodian of Records",
     "slug": "mo-office-of-admin-division-of-budget-planning-custodian-of-records",
@@ -801,22 +779,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-04"
-  },
-  {
-    "id": 230203,
-    "title": "Flock ALPR audit logs (time-sensitive: Flock deletes pre-2025 logs on January 1, 2027) (Union City Police Department)",
-    "slug": "flock-alpr-audit-logs-time-sensitive-flock-deletes-pre-2025-logs-on-january-1-2027-union-city-police-department",
-    "status": "done",
-    "agency": 12235,
-    "composer": 194085,
-    "embargo_status": "public",
-    "user": 188402,
-    "datetime_submitted": "2026-12-21T04:24:32.890273-05:00",
-    "datetime_updated": "2026-12-28T11:11:02.226092-05:00",
-    "datetime_done": "2026-12-28T11:11:02.226092-05:00",
-    "tracking_id": "26-744",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-31"
   }
 ]

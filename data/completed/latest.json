@@ -599,25 +599,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-23"
-  },
-  {
-    "id": 226547,
-    "title": "Jail booking fields and 30-day booking log (Pierce County Sheriff's Department)",
-    "slug": "jail-booking-fields-and-30-day-booking-log-pierce-county-sheriffs-department",
-    "status": "done",
-    "agency": 888,
-    "composer": 190321,
-    "embargo_status": "public",
-    "user": 194557,
-    "datetime_submitted": "2026-11-09T20:06:12.148224-05:00",
-    "datetime_updated": "2026-12-28T18:09:28.942653-05:00",
-    "datetime_done": "2026-12-28T18:09:28.942653-05:00",
-    "tracking_id": "P049217-111026",
-    "price": "0.00",
-    "tags": [
-      "multido",
-      "rr-r12bfz"
-    ],
-    "date_due": "2026-11-17"
   }
 ]

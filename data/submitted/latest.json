@@ -474,39 +474,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2027-01-04"
-  },
-  {
-    "id": 231060,
-    "title": "ALPR Audit Logs",
-    "slug": "alpr-audit-logs",
-    "status": "ack",
-    "agency": 7002,
-    "composer": 194550,
-    "embargo_status": "public",
-    "user": 184880,
-    "datetime_submitted": "2026-12-29T13:33:18.425916-05:00",
-    "datetime_updated": "2026-12-29T13:33:18.549048-05:00",
-    "datetime_done": null,
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2027-01-08"
-  },
-  {
-    "id": 231059,
-    "title": "Communications",
-    "slug": "communications",
-    "status": "fix",
-    "agency": 6125,
-    "composer": 194197,
-    "embargo_status": "public",
-    "user": 32384,
-    "datetime_submitted": "2026-12-29T13:26:25.868904-05:00",
-    "datetime_updated": "2026-12-29T15:43:18.793569-05:00",
-    "datetime_done": null,
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": null
   }
 ]

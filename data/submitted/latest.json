@@ -406,39 +406,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2027-01-28"
-  },
-  {
-    "id": 231069,
-    "title": "Israel Payment For Damage to USS Liberty During June 8, 1967 IDF Attack.",
-    "slug": "israel-payment-for-damage-to-uss-liberty-during-june-8-1967-idf-attack",
-    "status": "abandoned",
-    "agency": 14,
-    "composer": 194561,
-    "embargo_status": "public",
-    "user": 256,
-    "datetime_submitted": "2026-12-29T15:52:51.242508-05:00",
-    "datetime_updated": "2026-12-30T12:53:59-05:00",
-    "datetime_done": null,
-    "tracking_id": "F-2027-07584",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2027-01-28"
-  },
-  {
-    "id": 231068,
-    "title": "Body-Worn Camera Footage - Chantel Williams Search (Dec 13-18, 2025)",
-    "slug": "body-worn-camera-footage-chantel-williams-search-dec-13-18-2025",
-    "status": "processed",
-    "agency": 14472,
-    "composer": 194559,
-    "embargo_status": "public",
-    "user": 197462,
-    "datetime_submitted": "2026-12-29T15:40:44.860010-05:00",
-    "datetime_updated": "2026-12-31T06:09:10.994042-05:00",
-    "datetime_done": null,
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2027-01-04"
   }
 ]

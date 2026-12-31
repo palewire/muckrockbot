@@ -457,22 +457,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2027-01-04"
-  },
-  {
-    "id": 231062,
-    "title": "Georgia Department of Driver Services Data Sales",
-    "slug": "georgia-department-of-driver-services-data-sales",
-    "status": "rejected",
-    "agency": 17317,
-    "composer": 194552,
-    "embargo_status": "public",
-    "user": 174647,
-    "datetime_submitted": "2026-12-29T14:18:11.381061-05:00",
-    "datetime_updated": "2026-12-30T13:42:09.140984-05:00",
-    "datetime_done": "2026-12-30T13:42:09.140984-05:00",
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2027-01-04"
   }
 ]

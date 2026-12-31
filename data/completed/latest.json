@@ -427,43 +427,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-17"
-  },
-  {
-    "id": 228549,
-    "title": "Records Request - Verra Mobility Contract (Broome County)",
-    "slug": "records-request-verra-mobility-contract-broome-county",
-    "status": "done",
-    "agency": 37564,
-    "composer": 192369,
-    "embargo_status": "public",
-    "user": 166792,
-    "datetime_submitted": "2026-12-03T00:40:15.093758-05:00",
-    "datetime_updated": "2026-12-29T14:19:41.525449-05:00",
-    "datetime_done": "2026-12-29T14:19:41.525449-05:00",
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-10"
-  },
-  {
-    "id": 83204,
-    "title": "Records - Vito Joseph Lopez",
-    "slug": "records-vito-joseph-lopez",
-    "status": "done",
-    "agency": 10,
-    "composer": 77325,
-    "embargo_status": "public",
-    "user": 14585,
-    "datetime_submitted": "2019-11-13T07:25:45.265699-05:00",
-    "datetime_updated": "2026-12-29T13:52:39-05:00",
-    "datetime_done": "2026-12-29T13:52:39-05:00",
-    "tracking_id": "1234567-000",
-    "price": "730.00",
-    "tags": [
-      "brooklyn democrats",
-      "kings county democratic county committee",
-      "vito lopez"
-    ],
-    "date_due": null
   }
 ]

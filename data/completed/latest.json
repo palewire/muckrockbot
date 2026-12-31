@@ -497,22 +497,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": null
-  },
-  {
-    "id": 224745,
-    "title": "NC Parole Commissioner Terms & Salaries",
-    "slug": "nc-parole-commissioner-terms-salaries",
-    "status": "done",
-    "agency": 48060,
-    "composer": 188847,
-    "embargo_status": "public",
-    "user": 102869,
-    "datetime_submitted": "2026-10-21T19:45:55.231405-04:00",
-    "datetime_updated": "2026-12-29T09:43:24.390051-05:00",
-    "datetime_done": "2026-12-29T09:43:24.390051-05:00",
-    "tracking_id": "",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-12-08"
   }
 ]

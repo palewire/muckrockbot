@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": 231298,
+    "title": "Menifee police body cam footage 12/26/26 - 4 am",
+    "slug": "menifee-police-body-cam-footage-122626-4-am",
+    "status": "submitted",
+    "agency": 33370,
+    "composer": 194612,
+    "embargo_status": "public",
+    "user": 197571,
+    "datetime_submitted": "2026-12-31T09:43:58.330230-05:00",
+    "datetime_updated": "2026-12-31T09:43:58.413201-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-10",
+    "absolute_url": "https://www.muckrock.com/foi/menifee-3320/menifee-police-body-cam-footage-122626-4-am-231298/"
+  },
+  {
+    "id": 231297,
+    "title": "Georgia Department of Revenue Data Sales",
+    "slug": "georgia-department-of-revenue-data-sales",
+    "status": "ack",
+    "agency": 4047,
+    "composer": 194613,
+    "embargo_status": "public",
+    "user": 174647,
+    "datetime_submitted": "2026-12-31T09:42:52.606153-05:00",
+    "datetime_updated": "2026-12-31T09:42:52.739913-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-01-06",
+    "absolute_url": "https://www.muckrock.com/foi/georgia-230/georgia-department-of-revenue-data-sales-231297/"
+  }
+]

@@ -34,6 +34,23 @@
     "date_due": "2026-12-27"
   },
   {
+    "id": 229001,
+    "title": "Sacramento Police Department Crime Data Open Records Request",
+    "slug": "sacramento-police-department-crime-data-open-records-request",
+    "status": "done",
+    "agency": 631,
+    "composer": 192755,
+    "embargo_status": "public",
+    "user": 182489,
+    "datetime_submitted": "2026-12-09T17:15:18.517912-05:00",
+    "datetime_updated": "2026-12-30T17:22:27.233685-05:00",
+    "datetime_done": "2026-12-30T17:22:27.233685-05:00",
+    "tracking_id": "26-5608",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-12-19"
+  },
+  {
     "id": 178290,
     "title": "Lake Washington School District - Dale Cote, Associate Superintendent of School Support Services (2023-2024)",
     "slug": "lake-washington-school-district-dale-cote-associate-superintendent-of-school-support-services-2023-2024",
@@ -119,6 +136,23 @@
     "date_due": "2025-01-31"
   },
   {
+    "id": 230162,
+    "title": "Flock ALPR audit logs (time-sensitive: Flock deletes pre-2025 logs on January 1, 2027) (Petaluma Police Department)",
+    "slug": "flock-alpr-audit-logs-time-sensitive-flock-deletes-pre-2025-logs-on-january-1-2027-petaluma-police-department",
+    "status": "done",
+    "agency": 527,
+    "composer": 194085,
+    "embargo_status": "public",
+    "user": 188402,
+    "datetime_submitted": "2026-12-21T04:24:32.890273-05:00",
+    "datetime_updated": "2026-12-30T15:48:24.090374-05:00",
+    "datetime_done": "2026-12-30T15:48:24.090374-05:00",
+    "tracking_id": "26-1356",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-12-31"
+  },
+  {
     "id": 229988,
     "title": "Calhoun County Clerk of the District Court",
     "slug": "calhoun-county-clerk-of-the-district-court",
@@ -134,6 +168,40 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-12-28"
+  },
+  {
+    "id": 212758,
+    "title": "E12 Sweep Documentation",
+    "slug": "e12-sweep-documentation",
+    "status": "done",
+    "agency": 2610,
+    "composer": 178357,
+    "embargo_status": "public",
+    "user": 69813,
+    "datetime_submitted": "2026-06-04T19:37:14.009085-04:00",
+    "datetime_updated": "2026-12-30T15:34:22.291710-05:00",
+    "datetime_done": "2026-12-30T15:34:22.291710-05:00",
+    "tracking_id": "26-6219",
+    "price": "0.00",
+    "tags": [],
+    "date_due": null
+  },
+  {
+    "id": 212759,
+    "title": "Mosswood Park Abatement Records",
+    "slug": "mosswood-park-abatement-records",
+    "status": "done",
+    "agency": 2610,
+    "composer": 178358,
+    "embargo_status": "public",
+    "user": 69813,
+    "datetime_submitted": "2026-06-04T19:40:40.136834-04:00",
+    "datetime_updated": "2026-12-30T15:34:15.466521-05:00",
+    "datetime_done": "2026-12-30T15:34:15.466521-05:00",
+    "tracking_id": "26-6220",
+    "price": "0.00",
+    "tags": [],
+    "date_due": null
   },
   {
     "id": 220755,
@@ -204,6 +272,23 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2023-10-26"
+  },
+  {
+    "id": 224427,
+    "title": "Permission to Occupy Project Mortgages for Project Number: 064-35680",
+    "slug": "permission-to-occupy-project-mortgages-for-project-number-064-35680",
+    "status": "done",
+    "agency": 80,
+    "composer": 188628,
+    "embargo_status": "public",
+    "user": 10736,
+    "datetime_submitted": "2026-10-20T18:27:34.787930-04:00",
+    "datetime_updated": "2026-12-30T07:21:27-05:00",
+    "datetime_done": "2026-12-30T07:21:27-05:00",
+    "tracking_id": "27-FI-HQ-00195",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2026-11-18"
   },
   {
     "id": 202827,

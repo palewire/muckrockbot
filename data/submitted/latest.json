@@ -1,5 +1,22 @@
 [
   {
+    "id": 231296,
+    "title": "FOIA US Navy record 06/05 Vietnam Barth",
+    "slug": "foia-us-navy-record-0605-vietnam-barth",
+    "status": "submitted",
+    "agency": 3142,
+    "composer": 194611,
+    "embargo_status": "public",
+    "user": 21558,
+    "datetime_submitted": "2026-12-31T02:09:10.229965-05:00",
+    "datetime_updated": "2026-12-31T02:09:10.380273-05:00",
+    "datetime_done": null,
+    "tracking_id": "",
+    "price": "0.00",
+    "tags": [],
+    "date_due": "2027-02-01"
+  },
+  {
     "id": 231239,
     "title": "FOIA US Navy record 07/08 Vietnam",
     "slug": "foia-us-navy-record-0708-vietnam",
@@ -164,7 +181,7 @@
     "datetime_submitted": "2026-12-30T10:27:36.460402-05:00",
     "datetime_updated": "2026-12-30T23:38:15.042564-05:00",
     "datetime_done": null,
-    "tracking_id": "",
+    "tracking_id": "2027-EPA-02402",
     "price": "0.00",
     "tags": [],
     "date_due": "2027-01-29"

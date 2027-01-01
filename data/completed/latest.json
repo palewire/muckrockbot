@@ -308,39 +308,5 @@
       "flock"
     ],
     "date_due": "2026-09-18"
-  },
-  {
-    "id": 228898,
-    "title": "Laptop Purchases and Fund Transfers, Police (SPD)",
-    "slug": "laptop-purchases-and-fund-transfers-police-spd",
-    "status": "done",
-    "agency": 33564,
-    "composer": 192676,
-    "embargo_status": "public",
-    "user": 189070,
-    "datetime_submitted": "2026-12-07T21:41:50.999874-05:00",
-    "datetime_updated": "2026-12-30T12:30:23.104996-05:00",
-    "datetime_done": "2026-12-30T12:30:23.104996-05:00",
-    "tracking_id": "ORR-3297-2026",
-    "price": "185.69",
-    "tags": [],
-    "date_due": "2026-12-10"
-  },
-  {
-    "id": 212620,
-    "title": "Library Contract Request: Watermark (University of Texas Arlington)",
-    "slug": "library-contract-request-watermark-university-of-texas-arlington",
-    "status": "done",
-    "agency": 34093,
-    "composer": 178245,
-    "embargo_status": "public",
-    "user": 185895,
-    "datetime_submitted": "2026-06-03T13:29:24.789838-04:00",
-    "datetime_updated": "2026-12-30T11:52:13.059804-05:00",
-    "datetime_done": "2026-12-30T11:52:11.164363-05:00",
-    "tracking_id": "PIR-2026-425",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-06-18"
   }
 ]

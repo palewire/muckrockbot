@@ -1,20 +1,20 @@
 [
   {
-    "id": 231338,
-    "title": "University of Michigan SSRP grant (Project L): unredacted R000144 records, grant agreement attachments and records since January 2026",
-    "slug": "university-of-michigan-ssrp-grant-project-l-unredacted-r000144-records-grant-agreement-attachments-and-records-since-january-2026",
+    "id": 231339,
+    "title": "Federal Agency Emails",
+    "slug": "agency-emails",
     "status": "submitted",
-    "agency": 5432,
-    "composer": 194649,
+    "agency": 45615,
+    "composer": 194651,
     "embargo_status": "public",
-    "user": 195102,
-    "datetime_submitted": "2026-12-31T21:33:50.672627-05:00",
-    "datetime_updated": "2026-12-31T21:33:50.783080-05:00",
+    "user": 174647,
+    "datetime_submitted": "2026-12-31T22:08:28.096382-05:00",
+    "datetime_updated": "2026-12-31T22:08:28.210205-05:00",
     "datetime_done": null,
     "tracking_id": "",
     "price": "0.00",
     "tags": [],
-    "date_due": "2027-01-08",
-    "absolute_url": "https://www.muckrock.com/foi/michigan-117/university-of-michigan-ssrp-grant-project-l-unredacted-r000144-records-grant-agreement-attachments-and-records-since-january-2026-231338/"
+    "date_due": "2027-01-06",
+    "absolute_url": "https://www.muckrock.com/foi/dunwoody-5142/agency-emails-231339/"
   }
 ]

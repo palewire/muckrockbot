@@ -359,22 +359,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-06-18"
-  },
-  {
-    "id": 152535,
-    "title": "Signalling System 7 (SS7) on mobile phone networks",
-    "slug": "signalling-system-7-ss7-on-mobile-phone-networks",
-    "status": "done",
-    "agency": 46,
-    "composer": 127114,
-    "embargo_status": "public",
-    "user": 123244,
-    "datetime_submitted": "2023-09-27T15:16:31.518739-04:00",
-    "datetime_updated": "2026-12-30T07:49:31.614132-05:00",
-    "datetime_done": "2026-12-30T07:49:31.614132-05:00",
-    "tracking_id": "2022-649",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2023-10-26"
   }
 ]

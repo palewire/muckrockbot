@@ -342,22 +342,5 @@
     "price": "0.00",
     "tags": [],
     "date_due": "2026-11-18"
-  },
-  {
-    "id": 202827,
-    "title": "Los Angeles Police Department Chef",
-    "slug": "los-angeles-police-department-chef",
-    "status": "done",
-    "agency": 265,
-    "composer": 170692,
-    "embargo_status": "public",
-    "user": 100432,
-    "datetime_submitted": "2026-01-20T22:35:45.799277-05:00",
-    "datetime_updated": "2026-12-29T19:58:07.604593-05:00",
-    "datetime_done": "2026-12-29T19:58:07.604593-05:00",
-    "tracking_id": "26-1013",
-    "price": "0.00",
-    "tags": [],
-    "date_due": "2026-01-30"
   }
 ]
